@@ -206,7 +206,10 @@ publish_site() {
         # WHY: the site contains large static research assets. Let rsync set
         # public-readable permissions while copying instead of doing a second
         # recursive chmod pass over the whole release and shared image cache.
-        local rsync_args=(-a --delete --chmod=Du=rwx,Dgo=rx,Fu=rw,Fgo=r)
+        # WHY: every build rewrites mtimes, and --link-dest only hardlinks files whose
+        # preserved attributes match. Compare content and ignore mtimes; otherwise each
+        # deploy stores a second full copy and needs twice the site size in free space.
+        local rsync_args=(-a --no-times --checksum --delete --chmod=Du=rwx,Dgo=rx,Fu=rw,Fgo=r)
         if [ -n "$current_target" ] && [ -d "$current_target" ]; then
             rsync_args+=(--link-dest="$current_target")
         fi

@@ -5,6 +5,8 @@ if [ "${1:-}" = "build" ]; then
     mkdir -p "$APP_DIR/dist/assets"
     printf '<!doctype html><title>%s</title>\n' "${FAKE_CONTENT:-test}" > "$APP_DIR/dist/index.html"
     printf 'unchanged asset\n' > "$APP_DIR/dist/assets/site.txt"
+    # Real builds give unchanged files a new mtime.
+    touch -t "${FAKE_MTIME:-202601010000}" "$APP_DIR/dist/assets/site.txt"
     if [ "${FAKE_BUILD_FAIL:-0}" -eq 1 ]; then
         exit 1
     fi
@@ -31,9 +33,13 @@ publish() {
 FAKE_CONTENT=first publish
 first_release="$(readlink -f "$TEST_DIR/current")"
 test -f "$first_release/index.html"
+first_inode="$(ls -i "$first_release/assets/site.txt" | awk '{print $1}')"
 
-FAKE_CONTENT=second publish
+FAKE_CONTENT=second FAKE_MTIME=202602020000 publish
 second_release="$(readlink -f "$TEST_DIR/current")"
+grep -q second "$second_release/index.html"
+# Unchanged files must be hardlinked from the previous release, not copied.
+test "$(ls -i "$second_release/assets/site.txt" | awk '{print $1}')" = "$first_inode"
 test "$second_release" != "$first_release"
 test ! -e "$first_release"
 test "$(find "$TEST_DIR/releases" -mindepth 1 -maxdepth 1 -type d | wc -l | tr -d ' ')" -eq 1
