@@ -1,9 +1,12 @@
 /* Gratheon custom styles for blog-engine-md */
 :root {
-  --nav-active: #2f8b0b;
-  --accent: #2f8b0b;
+  /* WHY: #2f8b0b is the logo green but gives only 4.4:1 against white; UI text and fills use the
+     slightly darker --accent so both green labels and white-on-green text pass WCAG AA. */
+  --brand-green: #2f8b0b;
+  --nav-active: #2b800a;
+  --accent: #2b800a;
   --accent-hover: #246f08;
-  --ifm-color-primary: #2f8b0b;
+  --ifm-color-primary: #2b800a;
   --ifm-color-primary-dark: #29784c;
   --ifm-color-primary-darker: #277148;
   --ifm-color-primary-darkest: #205d3b;
@@ -13,31 +16,36 @@
   --ifm-color-emphasis-100: #f5f6f7;
   --ifm-color-emphasis-200: #ebedf0;
   --ifm-color-emphasis-300: #dadde1;
+  --ifm-color-emphasis-400: #606770;
+  --ifm-color-emphasis-500: #606770;
   --ifm-color-emphasis-600: #606770;
   --ifm-color-emphasis-700: #444950;
   --ifm-color-emphasis-800: #303846;
   --ifm-color-emphasis-900: #1c1e21;
   --ifm-card-background-color: #fff;
   --ifm-footer-link-hover-color: black;
-  --ifm-table-head-background: #2f8b0b;
+  --ifm-table-head-background: var(--ifm-color-primary);
   --ifm-table-border-color: #0000001a;
   --ifm-table-head-color: white;
   --brand-blue: #0248ff;
   --brand-yellow: #ffdc04;
+  /* One link color for every template; dark theme overrides it below. */
+  --link-color: var(--brand-blue);
   /* 3D button chrome (beeswarmed / PostHog-style press depth) */
   --btn-3d-depth: 5px;
   --btn-3d-depth-sm: 4px;
   --btn-3d-border: 2px;
   --btn-3d-ease: cubic-bezier(0.23, 1, 0.32, 1);
-  --btn-blue-face: #0070ff;
+  --btn-blue-face: #0068f0;
   --btn-blue-edge: #003d99;
   --btn-blue-shadow: #002f7a;
-  --btn-green-face: #108310;
-  --btn-green-edge: #0a5f0b;
-  --btn-green-shadow: #084d09;
+  --btn-green-face: #2b800a;
+  --btn-green-edge: #1f5f07;
+  --btn-green-shadow: #194d06;
   --btn-yellow-edge: #c9ad00;
   --btn-yellow-shadow: #9a8400;
   --navbar-height: 60px;
+  --nav-bg: #f8f9fa;
   --nav-border: #e0e0e0;
   --bg-primary: #ffffff;
   --text-primary: #222;
@@ -135,13 +143,32 @@ body {
 /* Article copy uses IBM Plex Serif while headings and site chrome retain their existing sans-serif styles. */
 .site-content article .content {
   font-family: var(--font-small);
+  line-height: 1.6;
 }
 
 .site-content article .content :is(h1, h2, h3, h4, h5, h6) {
   font-family: var(--font-body);
+  line-height: 1.25;
+}
+
+/* WHY: long raw URLs in posts and feature pages caused horizontal page scroll on phones. */
+main :is(h1, h2, h3, p, li, dd) {
+  overflow-wrap: break-word;
 }
 
 html[data-theme='dark'] {
+  --accent: #6fcf4a;
+  --link-color: #6aa4ff;
+  --ifm-card-background-color: #171b20;
+  --ifm-color-emphasis-100: #1f242b;
+  --ifm-color-emphasis-200: #2a3037;
+  --ifm-color-emphasis-300: #383c42;
+  --ifm-color-emphasis-400: #a9adb5;
+  --ifm-color-emphasis-500: #a9adb5;
+  --ifm-color-emphasis-600: #a9adb5;
+  --ifm-color-emphasis-700: #c3c7ce;
+  --ifm-color-emphasis-800: #d5d8dd;
+  --ifm-color-emphasis-900: #eceef1;
   --nav-bg: #1d1f22;
   --nav-border: #383c42;
   --nav-active: #6aa4ff;
@@ -487,13 +514,13 @@ main a:hover {
 main a,
 .article a,
 .page-content a {
-  color: var(--brand-blue);
+  color: var(--link-color);
 }
 
-html[data-theme='dark'] main a,
-html[data-theme='dark'] .article a,
-html[data-theme='dark'] .page-content a {
-  color: var(--nav-active);
+/* Links inside running text are underlined on every template; navigation and cards are not. */
+.site-content article .content :is(p, li, td, blockquote) a:not([class]) {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
 }
 
 .footer-company-block {
@@ -833,13 +860,13 @@ html[data-theme='dark'] .page-content a {
   box-sizing: border-box;
   margin: 0 0 16px;
   padding: 16px 18px 18px;
-  border: 1px solid #eee;
+  border: 1px solid var(--nav-border);
   border-radius: 12px;
   break-inside: avoid;
   page-break-inside: avoid;
   color: inherit;
   text-decoration: none;
-  background: #fff;
+  background: var(--ifm-card-background-color);
   vertical-align: top;
 }
 
@@ -850,10 +877,10 @@ html[data-theme='dark'] .page-content a {
 
 .front-page a.feature:hover,
 .front-page a.feature:focus-visible {
-  /* WHY: global main a:hover paints a yellow background; cards should stay white. */
-  background: #fff;
+  /* WHY: global main a:hover paints a yellow background; cards should keep their surface. */
+  background: var(--ifm-card-background-color);
   color: inherit !important;
-  border-color: #c8c8c8;
+  border-color: var(--text-secondary);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
 }
 
@@ -889,7 +916,7 @@ html[data-theme='dark'] .page-content a {
   gap: 24px;
   align-items: center;
   padding: 20px;
-  border: 1px solid #eee;
+  border: 1px solid var(--nav-border);
   border-radius: 12px;
 }
 
@@ -1139,9 +1166,9 @@ html[data-theme='dark'] .founder-letter .future {
   flex-grow: 1;
 }
 
-.front-page .brandStripeYellow { background-color: #ffd900; }
-.front-page .brandStripeGreen { background-color: #2f8b0b; }
-.front-page .brandStripeBlue { background-color: #0248ff; }
+.front-page .brandStripeYellow { background-color: var(--brand-yellow); }
+.front-page .brandStripeGreen { background-color: var(--brand-green); }
+.front-page .brandStripeBlue { background-color: var(--brand-blue); }
 
 .front-page .badge {
   font-size: 0.7em;
@@ -1251,7 +1278,7 @@ html[data-theme='dark'] .founder-letter .future {
 .knowledge-eyebrow,
 .knowledge-map-kicker {
   margin: 0 0 16px;
-  color: var(--accent, #2f8b0b);
+  color: var(--accent);
   font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.14em;
@@ -1666,13 +1693,13 @@ html[data-theme='dark'] .founder-letter .future {
 .knowledge-page-research .knowledge-content .section-video-preview:hover,
 .knowledge-page-research .knowledge-content .section-video-preview:focus-visible {
   transform: translateY(-3px);
-  border-color: color-mix(in srgb, var(--accent, #2f8b0b) 48%, var(--knowledge-line));
+  border-color: color-mix(in srgb, var(--accent) 48%, var(--knowledge-line));
   box-shadow: 0 16px 30px rgba(0, 0, 0, 0.09);
   outline: 0;
 }
 
 .knowledge-page-research .knowledge-content .section-video-preview:focus-visible {
-  outline: 3px solid color-mix(in srgb, var(--accent, #2f8b0b) 58%, transparent);
+  outline: 3px solid color-mix(in srgb, var(--accent) 58%, transparent);
   outline-offset: 3px;
 }
 
@@ -2290,7 +2317,22 @@ html[data-theme='dark'] .founder-letter .future {
 
 .knowledge-content {
   font-size: 1.5rem;
-  line-height: 1.1;
+  line-height: 1.45;
+}
+
+/* Headings and buttons nested in lists or paragraphs keep the sans face used everywhere else. */
+.knowledge-content :is(h2, h3, h4, h5, h6),
+.knowledge-content :is(.product-button, .research-button) {
+  font-family: var(--font-body);
+}
+
+.knowledge-content :is(h4, h5, h6) {
+  line-height: 1.25;
+}
+
+/* Inline CTA pairs need room for the 3D edge when they wrap on phones. */
+.knowledge-content p > .product-button {
+  margin: 0 8px 10px 0;
 }
 
 /* WHY: hero lead is moved from the article and includes lists; inherit sans from body otherwise. */
@@ -2441,7 +2483,7 @@ html[data-theme='dark'] .founder-letter .future {
 .knowledge-content .research-teams-table td:first-child a:visited {
   display: inline;
   padding: 0 0.12em;
-  border-bottom: 2px solid color-mix(in srgb, var(--accent, #2f8b0b) 65%, transparent);
+  border-bottom: 2px solid color-mix(in srgb, var(--accent) 65%, transparent);
   color: var(--knowledge-ink);
   font-weight: 750;
   text-decoration: none;
@@ -3409,7 +3451,7 @@ html[data-theme='dark'] .knowledge-content .research-source-card--primary {
 .knowledge-content .research-publications-table-wrap table td:first-child a:visited {
   display: inline;
   padding: 0 0.12em;
-  border-bottom: 2px solid color-mix(in srgb, var(--accent, #2f8b0b) 65%, transparent);
+  border-bottom: 2px solid color-mix(in srgb, var(--accent) 65%, transparent);
   color: var(--knowledge-ink);
   font-weight: 750;
   text-decoration: none;
@@ -3678,7 +3720,7 @@ html[data-theme='dark'] .knowledge-content .research-source-card--primary {
   flex: 0 0 auto;
   width: clamp(52px, 5vw, 68px);
   height: clamp(52px, 5vw, 68px);
-  color: var(--brand-yellow, #ffd400);
+  color: var(--brand-yellow);
   fill: none;
   stroke: currentColor;
   stroke-width: 2.2;
@@ -3688,8 +3730,8 @@ html[data-theme='dark'] .knowledge-content .research-source-card--primary {
 }
 
 .knowledge-content .research-card-icon .research-card-icon__plate {
-  fill: color-mix(in srgb, var(--brand-yellow, #ffd400) 16%, transparent);
-  stroke: color-mix(in srgb, var(--brand-yellow, #ffd400) 42%, transparent);
+  fill: color-mix(in srgb, var(--brand-yellow) 16%, transparent);
+  stroke: color-mix(in srgb, var(--brand-yellow) 42%, transparent);
   stroke-width: 1.5;
 }
 
@@ -3701,7 +3743,7 @@ html[data-theme='dark'] .knowledge-content .research-source-card--primary {
 }
 
 .knowledge-content .research-card-icon circle {
-  fill: color-mix(in srgb, var(--brand-yellow, #ffd400) 22%, transparent);
+  fill: color-mix(in srgb, var(--brand-yellow) 22%, transparent);
 }
 
 /* WHY: the stats row and highlighted papers row are promoted editorial blocks on the research landing page.
@@ -3937,7 +3979,7 @@ html[data-theme='dark'] .knowledge-content .research-source-card--primary {
   left: 16.666%;
   right: 16.666%;
   height: 2px;
-  background: color-mix(in srgb, var(--knowledge-line) 70%, var(--accent, #2f8b0b));
+  background: color-mix(in srgb, var(--knowledge-line) 70%, var(--accent));
 }
 
 .knowledge-content .product-journey-step {
@@ -3956,10 +3998,10 @@ html[data-theme='dark'] .knowledge-content .research-source-card--primary {
   justify-content: center;
   width: 42px;
   height: 42px;
-  border: 2px solid var(--accent, #2f8b0b);
+  border: 2px solid var(--accent);
   border-radius: 999px;
   background: var(--knowledge-paper);
-  color: var(--accent, #2f8b0b);
+  color: var(--accent);
   font-size: 0.95rem;
   font-weight: 850;
   letter-spacing: 0;
@@ -4321,7 +4363,7 @@ html[data-theme='dark'] .knowledge-content .product-card--accent {
   border-radius: 8px;
   font-weight: 600;
   font-size: 0.95rem;
-  color: var(--link-color, var(--text));
+  color: var(--link-color);
   text-decoration: none;
   transition: background 0.15s, border-color 0.15s;
 }
@@ -4400,7 +4442,7 @@ html[data-theme='dark'] .knowledge-content .product-card--accent {
 .research-paper-meta {
   padding: clamp(24px, 4vw, 44px);
   border: 1px solid var(--knowledge-line);
-  background: color-mix(in srgb, var(--knowledge-paper) 92%, var(--accent, #2f8b0b) 8%);
+  background: color-mix(in srgb, var(--knowledge-paper) 92%, var(--accent) 8%);
   margin-bottom: clamp(32px, 5vw, 64px);
 }
 

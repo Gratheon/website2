@@ -287,8 +287,8 @@
             cursor: pointer;
         }
         .sidebar-mode-btn.is-active {
-            color: #fff;
-            background: var(--nav-active);
+            color: #111;
+            background: var(--brand-yellow);
         }
         .sidebar-mode-pane {
             flex: 1;
@@ -330,7 +330,7 @@
         .timeline-list li.active > a {
             color: var(--nav-active);
             font-weight: 600;
-            background: rgba(0, 102, 204, 0.08);
+            background: color-mix(in srgb, var(--nav-active) 8%, transparent);
         }
         .sidebar-graph-pane {
             height: calc(100vh - 130px);
@@ -400,7 +400,7 @@
             order: 2;
         }
         .sidebar-toggle:hover {
-            background: rgba(0, 102, 204, 0.08);
+            background: color-mix(in srgb, var(--nav-active) 8%, transparent);
             color: var(--nav-active);
         }
         .sidebar-toggle::before {
@@ -419,12 +419,12 @@
             display: block;
         }
         .sidebar-item a:hover {
-            background: rgba(0, 102, 204, 0.08);
+            background: color-mix(in srgb, var(--nav-active) 8%, transparent);
         }
         .sidebar-item.active > a {
             color: var(--nav-active);
             font-weight: 600;
-            background: rgba(0, 102, 204, 0.08);
+            background: color-mix(in srgb, var(--nav-active) 8%, transparent);
         }
         .sidebar-section > a {
             font-weight: 600;
@@ -477,12 +477,11 @@
             color: var(--text-secondary);
         }
         .breadcrumbs li:not(:last-child)::after {
-            content: "›";
+            content: "/";
             margin-left: 4px;
             color: var(--text-secondary);
         }
-        .breadcrumbs a { color: var(--nav-active); text-decoration: none; }
-        .breadcrumbs a:hover { text-decoration: underline; }
+        .breadcrumbs a { color: var(--text-secondary); text-decoration: underline; }
         /* TOC */
         .toc {
             width: var(--toc-width);
@@ -548,7 +547,7 @@
             text-transform: uppercase;
         }
         .prev-title, .next-title {
-            color: var(--nav-active);
+            color: var(--link-color);
             font-weight: 500;
         }
         /* Article */
@@ -593,6 +592,7 @@
         .article-audio button.is-playing .icon-play { display: none; }
         .article-audio button.is-playing .icon-stop { display: block; }
         .article-audio .audio-wave {
+            color: var(--link-color);
             width: 88px;
             height: 28px;
             border: 0;
@@ -713,8 +713,8 @@
         html[data-theme='dark'] .chroma .s, html[data-theme='dark'] .chroma .sa, html[data-theme='dark'] .chroma .sb, html[data-theme='dark'] .chroma .sc, html[data-theme='dark'] .chroma .dl, html[data-theme='dark'] .chroma .sd, html[data-theme='dark'] .chroma .s2, html[data-theme='dark'] .chroma .se, html[data-theme='dark'] .chroma .sh, html[data-theme='dark'] .chroma .si, html[data-theme='dark'] .chroma .sx, html[data-theme='dark'] .chroma .sr, html[data-theme='dark'] .chroma .s1, html[data-theme='dark'] .chroma .ss { color: #a5d6ff; }
         html[data-theme='dark'] .chroma .c, html[data-theme='dark'] .chroma .ch, html[data-theme='dark'] .chroma .cm, html[data-theme='dark'] .chroma .c1, html[data-theme='dark'] .chroma .cs, html[data-theme='dark'] .chroma .cp, html[data-theme='dark'] .chroma .cpf { color: #8b949e; font-style: italic; }
         table { border-collapse: collapse; width: 100%; margin: 1em 0; }
-        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
-        th { background: #f4f4f4; }
+        th, td { border: 1px solid var(--nav-border); padding: 8px; text-align: left; }
+        th { background: var(--nav-bg); }
         .section-index { list-style: none; padding: 0; }
         .section-index li { padding: 6px 0; border-bottom: 1px solid var(--nav-border); }
         .section-index li a { font-weight: 500; }
@@ -831,45 +831,14 @@
                 min-height: 70vh;
             }
             .projects-grid { grid-template-columns: 1fr; }
+            /* Wide tables scroll inside the article instead of stretching the page. */
+            article .content table { display: block; overflow-x: auto; }
         }
     </style>
     {{if .CSSPath}}<link rel="stylesheet" href="{{.CSSPath}}">{{end}}
 </head>
 <body class="{{if .Page.Layout}}page-layout-{{.Page.Layout}}{{else}}page-layout-page{{end}}">
-    <header class="site-header">
-        <div class="header-left">
-            <a class="navbar-logo" href="/">
-                <img class="no-transform" src="{{.Site.Site.Logo}}" alt="{{.Site.Site.Title}}">
-            </a>
-            <nav class="site-nav">
-                {{range .HeaderNav}}<a href="{{.URL}}"{{if .Class}} class="{{.Class}}"{{end}}{{if .IsCurrent}} aria-current="page"{{end}}>{{.Title}}</a>{{end}}
-            </nav>
-        </div>
-        <div class="header-right">
-            {{if .Languages}}
-            <nav class="lang-switcher" aria-label="{{.UI.Languages}}">
-                {{/* Native details keeps the language picker accessible without adding navigation JavaScript. */}}
-                <details class="lang-dropdown">
-                    <summary class="lang-current">
-                        {{range .Languages}}{{if .Active}}{{.Label}}{{end}}{{end}}
-                    </summary>
-                    <div class="lang-menu">
-                        {{range .Languages}}<a class="lang-link{{if .Active}} is-active{{end}}" href="{{.URL}}" hreflang="{{.Code}}"{{if .Active}} aria-current="page"{{end}}>{{.Label}}</a>{{end}}
-                    </div>
-                </details>
-            </nav>
-            {{end}}
-            <button id="theme-toggle" class="theme-toggle" aria-label="{{.UI.ToggleTheme}}" title="{{.UI.ToggleTheme}}">
-                <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
-                    <circle cx="12" cy="12" r="4"></circle>
-                    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
-                </svg>
-                <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M21 12.79A9 9 0 1 1 11.21 3c0 0 0 0 0 0A7 7 0 0 0 21 12.79z"></path>
-                </svg>
-            </button>
-        </div>
-    </header>
+    {{template "gratheon_header" .}}
     <div class="site-layout">
         {{if .Sidebar}}{{.Sidebar}}{{end}}
         <main class="site-content">
@@ -943,7 +912,7 @@
                 }
                 ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
                 ctx.clearRect(0, 0, w, h);
-                ctx.strokeStyle = "#0066cc";
+                ctx.strokeStyle = getComputedStyle(wave).color;
                 ctx.lineWidth = 1.2;
 
                 analyser.getByteTimeDomainData(waveData);
