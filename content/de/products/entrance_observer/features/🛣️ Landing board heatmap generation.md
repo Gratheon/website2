@@ -1,50 +1,63 @@
 # 🛣️ Landebrett-Wärmebild-Generierung
 
-### 🎯 Zweck
-Erstellt tägliche visuelle Wärmebilder, die Bienentransportmuster und Aktivitätszonen auf dem Landebrett zeigen, um den Stockeingang zu optimieren und den Verkehrsfluss zu verstehen.
+Sehen Sie, wo Bienen vor dem Stock landen, laufen und sich sammeln. [Entrance Observer](../entrance_observer.md) verfolgt jede erkannte Biene, und die Web-App zeigt pro Flugloch und Tag ein Wärmebild.
 
-![](img/heatmap-09-06%201.png)
-![](img/heatmap-09-10.png)
+![Wärmebild mit einer breiten hellen Bahn zum Flugloch](/products/entrance_observer/features/img/heatmap-09-10.png)
+*Die meiste Aktivität verläuft in einer breiten Bahn und ist direkt am Flugloch am stärksten.*
 
-### 🎭 Benutzerstory
-- Als Imker mit Interesse an der Optimierung der Stockeingangs-Effizienz
-- möchte ich den Entrance Observer-Bereich in den Stockdetails öffnen und von der Live-Ansicht oder Aufzeichnungen zu Wärmebildern wechseln können
-- damit ich standardmäßig das neueste Tag vergleichen kann und zu vorherigen Tagen übergehen kann, wenn ich Verkehrsengpässe untersuche
+![Wärmebild mit Aktivität entlang der Kanten des Landebretts](/products/entrance_observer/features/img/heatmap-09-06%201.png)
+*Die Aktivität verteilt sich über das Brett und konzentriert sich entlang der Kanten.*
 
-### 🚀 Hauptvorteile
-- **Verkehrsoptimierung**: Identifizierung überlasteter Bereiche und möglicher Verbesserungen
-- **Eingangskonstruktions-Einblicke**: Datengetriebener Ansatz zur Landebrett-Modifikation
-- **Langzeitverhaltensanalyse**: Verständnis saisonaler und täglicher Muster
-- **Forschungswert**: Visuelle Daten zum Studium des Bienentransportverhaltens
+### 🎯 Wobei es hilft
+- **Engpässe finden**: erkennen, ob die Bienen die ganze Breite des Fluglochs nutzen oder sich an einer Stelle drängen
+- **Änderungen prüfen**: Tage vor und nach einer Änderung an Flugloch, Landebrett oder Standort vergleichen
+- **Ungewöhnliche Ansammlungen bemerken**: Stellen finden, an denen Bienen verweilen, und dann die Aufzeichnung des Tages ansehen
 
-### 🔧 Technischer Überblick
-Die Wärmebild-Berechnung wird von `gate-video-stream` verwaltet, nicht vom Edge `entrance-observer` Gerät.
+### 👀 Wärmebild öffnen
+1. Öffnen Sie in der [Web-App](https://app.gratheon.com) einen Stock und wählen Sie sein Flugloch
+2. Öffnen Sie unter **Entrance Observer** den Tab **Heatmaps** neben **Live view** und **Recordings**
+3. Zuerst erscheint der neueste verfügbare Tag. Mit **Previous day**, **Next day** und **Latest** wechseln Sie den Tag
 
-Der `entrance-observer` erkennt immer noch Bienen und führt eine lokale tägliche JSONL-Verfolgungshistorie für Debugging-Zwecke aus. Nach jeder Analyse-Sendung sendet er auch die verfolgten Koordinaten an `gate-video-stream` mit der Box-ID, dem Zeitstempel, den Frame-Dimensionen und `trackHistory`. `gate-video-stream` aggregiert diese Trajektorien zu einem pro-Benutzer-, pro-Box-, pro-Tag hohen Auflösungssparse-Pixel-Wärme-Gitter, rendert ein tägliches PNG-Wärmebild in der ursprünglichen Frame-Auflösung, speichert es im gleichen Object-Storage-Bucket-Muster wie Videoaufzeichnungen und stellt es der Web-App über GraphQL zur Verfügung.
+Die Bildunterschrift zeigt, aus wie vielen Punkten und Spuren das Wärmebild besteht.
 
-### 📋 Akzeptanzkriterien
-- `entrance-observer` lädt Trajektorie-Payloads zum Video-Stream-Service hoch, nachdem die Verfolgungsanalyse abgeschlossen ist
-- `gate-video-stream` berechnet und speichert ein kumulatives Wärmebild pro Eingang und Tag
-- Gespeicherte Wärmebilder sind über URLs adressierbar, ähnlich wie gespeicherte Video-Assets
-- Web-App Stockdetails > Entrance Observer hat drei Tabs: Live-Ansicht, Aufzeichnungen und Wärmebilder
-- Der Wärmebild-Tab zeigt standardmäßig das neueste verfügbare Tag
-- Vorheriger Tag, nächster Tag und Neueste-Steuerungen ermöglichen dem Benutzer die Navigation durch historische Wärmebilder
-- Fehlende Tage zeigen einen leeren Zustand anstelle eines fehlgeschlagenen Views
+### 🎨 Farben lesen
 
-### 🚫 Nicht im Umfang
-- 3D-Visualisierung oder Tiefenanalyse
-- Wetterkorrelation mit Verkehrsmustern
-- Automatisierte Landebrett-Konstruktions-Empfehlungen
-- Ersetzung roher Videoaufzeichnungen durch Wärmebilder
+| Farbe | Bedeutung |
+| --- | --- |
+| Schwarz | Hier wurden keine Bienen verfolgt |
+| Dunkelrot | Wenige Bienenpositionen |
+| Orange | Häufige Aktivität |
+| Blassgelb | Die aktivsten Stellen des Tages |
 
-### 🏗️ Implementierungsansatz
-- **Dateneingabe**: Edge-generierte Track-History-Koordinatenarrays pro Track-ID
-- **Transport**: Authentifizierte REST-Ausladung vom `entrance-observer` zum `gate-video-stream`
-- **Verarbeitung**: Serverseitige Pixel-für-Pixel-Tagesakkumulation mit logarithmischer visueller Skalierung, die feine Details wie Eckverweildauer und Kantentransport bewahrt
-- **Visualisierung**: Hochauflösendes PNG-Wärmebild generiert von `gate-video-stream`
-- **Speicherung**: Object Storage unter dem Benutzer- und Eingangskamera-Namensraum, plus eine MySQL-Indexzeile für die Tagesnavigation
-- **Web-App**: `entranceHeatmaps` GraphQL-Anfrage ermöglicht den Stockdetails-Wärmebild-Tab
+- **Hell bedeutet nicht immer viel Verkehr.** Eine Biene fügt pro analysiertem Bild einen Punkt hinzu. Wenige sitzende Bienen können daher so hell wirken wie viele vorbeilaufende.
+- **Vergleichen Sie Formen, nicht Helligkeit.** Die Farben richten sich nach der aktivsten Stelle des jeweiligen Tages. Nutzen Sie für Mengenvergleiche die Anzahl der Punkte und Spuren.
+- **Bewegen Sie die Kamera nicht.** Verschiebt sie sich tagsüber, vermischen sich die Positionen davor und danach in einem Bild.
 
-### 📊 Erfolgskriterien
-- Genauer Koordinaten-Prozess innerhalb der Frame-Grenzen (0 <= x < width, 0 <= y < height)
-- Tägliche Wärmebilder aus hochgeladenen Trajektorie-Batches generiert
+### ⚙️ Einrichten
+1. Fügen Sie dem Stock in der Web-App ein **Flugloch** hinzu, falls noch keines vorhanden ist
+2. Wählen Sie das Flugloch, dann die Kamera unter **Connected device**, und klicken Sie auf **Save connection**
+3. Tragen Sie auf dem Gerät in Entrance Observer unter **Telemetry** **API token** und **Section / box ID** ein. Die ID ist die Zahl nach `/box/` in der Adresse der Web-App, wenn das Flugloch geöffnet ist
+4. Lassen Sie das Gerät Video aufnehmen und analysieren. Das Wärmebild erscheint nach dem ersten Upload mit verfolgten Bienen und füllt sich im Laufe des Tages
+
+### 🩺 Wenn kein Wärmebild erscheint
+- **Der Tab ist leer**: Mit diesem Flugloch ist keine Kamera verbunden. Wählen Sie eine unter **Connected device**
+- **"No heatmaps are available yet"**: Prüfen Sie API token und Section ID auf dem Gerät. Ohne sie werden keine Spuren hochgeladen
+- **Ein Tag fehlt**: An diesem Tag wurden keine Spuren hochgeladen. Das Gerät war vielleicht offline, oder es wurden keine Bienen erkannt
+
+### ⚠️ Einschränkungen
+- Tage richten sich nach UTC, nicht nach Ihrer Ortszeit
+- Es gibt ein Bild pro Tag, ohne Aufteilung nach Stunden
+- Das Wärmebild hat einen schwarzen Hintergrund und liegt nicht über dem Kamerabild
+- Es zeigt keine Bewegungsrichtung
+
+### 💳 Verfügbarkeit
+Wärmebilder des Landebretts gehören zum [Professional-Tarif](/de/pricing/) und benötigen ein Entrance-Observer-Gerät.
+
+### 🔧 So funktioniert es
+1. `entrance-observer` erkennt und verfolgt Bienen auf dem Gerät. Nach jedem analysierten Videoabschnitt sendet es die Koordinaten an `POST /api/entrance-heatmaps/trajectories`
+2. `gate-video-stream` addiert sie zu den Pixelzählern des Tages und nutzt dabei die Bildgröße des ersten Uploads
+3. Der Dienst erzeugt ein PNG mit logarithmischer Skala, damit ruhige Bereiche neben stark genutzten sichtbar bleiben
+4. Das Bild wird im Object Storage gespeichert, Zähler und Tagessummen in PostgreSQL
+5. Die Web-App liest das Ergebnis über die GraphQL-Abfrage `entranceHeatmaps(boxIds, date, limit)`
+
+Der Quellcode liegt im [Entrance-Observer-Repository](https://github.com/Gratheon/entrance-observer/).
