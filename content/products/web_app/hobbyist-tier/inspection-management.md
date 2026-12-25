@@ -4,6 +4,8 @@ layout: products
 status: complete
 ---
 
+Save the state of a hive after every visit, and look back at earlier inspections with their frame photos.
+
 <iframe width="100%" height="400" src="https://www.youtube.com/embed/5tYttNWfQPA" title="Beehive inspections feature" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 

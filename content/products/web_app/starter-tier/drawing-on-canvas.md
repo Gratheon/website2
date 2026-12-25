@@ -4,6 +4,8 @@ layout: products
 status: complete
 ---
 
+Draw on a frame photo to mark spots you want to check again on your next visit.
+
 <!--VIDEO-->
 
 ## User story

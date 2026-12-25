@@ -4,6 +4,8 @@ layout: products
 status: complete
 ---
 
+Joonista raamifotole, et märkida kohad, mida järgmisel külastusel uuesti vaadata.
+
 <!--VIDEO-->
 
 ## Kasutajalugu

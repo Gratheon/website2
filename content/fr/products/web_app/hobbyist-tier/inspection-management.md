@@ -5,6 +5,8 @@ layout: products
 status: complete
 ---
 
+Enregistrez l'état d'une ruche après chaque visite et consultez les inspections précédentes avec leurs photos de cadres.
+
 <iframe width="100%" height="400" src="https://www.youtube.com/embed/5tYttNWfQPA" title="Beehive inspections feature" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Idée future liée : [mode inspection](/products/web_app/future-ideas/hobbyist-tier-ideas/inspection-mode/) pour un assistant terrain avec notes vocales et capture guidée des photos de cadres.
