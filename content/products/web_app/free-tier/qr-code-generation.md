@@ -1,17 +1,30 @@
 ---
-title: "♻️ QR code generation"
+title: "🔳 QR code generation"
+layout: products
+status: complete
 ---
 
-- This may be useful for [Industrial beekeepers](../../../about/company/clients/👨🏻‍🚒%20Industrial%20beekeepers.md) with 100 hives that don’t use numeric system or don’t want to search for it in the app.
-- For beekeepers that want to print QR code in case beekeeper wants to put it on a honey 🍯 jar
+### 🎯 Purpose
+Print a QR sticker for each hive and open its record by scanning it with your phone. No more searching for the right hive in the app when all boxes look the same.
 
-### Suggested solution
+### 🎬 Demo
 
-- When generating [Share of beehive inspection public URL](https://www.notion.so/Share-of-beehive-inspection-public-URL-477d096f683542f4a182e53ff5f23780?pvs=21), also generate an image of a QR code that can be saved or printed
-- add ability to inject hive name/number into a qr code
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/hmvYLMA8VGc" title="QR Code Stickers for Your Beehives" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-An extension of this could be [Share of beehive inspection public URL](https://www.notion.so/Share-of-beehive-inspection-public-URL-477d096f683542f4a182e53ff5f23780?pvs=21), then URL could point to public view of the hive.
+### 🎓 How to Use
+1. Open the hive and click the small QR button next to its number.
+2. The **Hive QR sticker** window shows the code. It holds a link to this exact hive.
+3. Click **Download sticker** to save a PNG image and print it on any printer.
+4. Put the sticker where the lid doesn't cover it. A weatherproof label lasts longer.
+5. Scan it with your phone camera. The hive page opens, ready for new notes and photos.
 
+### 💡 Use Cases
+- **Many similar hives**: open the right record without remembering numbers.
+- **Helpers in the apiary**: everyone working with your account finds the same hive.
 
+### 🔐 Privacy
+The code holds only a link. Anyone who is not logged in to your account sees the login page. To show a hive to other people, [share an inspection](public-beehive-view.md) instead.
 
-![](img/screenshot-2025-04-21-at-04-15-46.png)
+### 🔗 Related Features
+- [♻️ Public beehive view](public-beehive-view.md)
+- [📦 Hive Management](hive-management.md)

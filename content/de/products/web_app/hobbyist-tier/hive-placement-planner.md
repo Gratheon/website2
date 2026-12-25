@@ -8,7 +8,7 @@ layout: products
 ### 🎯 Zweck
 Planen Sie die Platzierung von Beuten innerhalb eines Bienenstands, bevor schwere Beuten physisch bewegt werden. Der Planer visualisiert Sonnenlauf, Schatten und räumliche Beziehungen.
 
-<iframe width="100%" height="400" src="https://www.youtube.com/embed/wqEzhGIEf9Y?si=-PccWPRl8-WdfM20" title="Hive placement planner" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/MU8meO1Tkow" title="Where to Put Your Beehives: Sun and Shade Planner" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🎭 Nutzergeschichte
 - Als Imker, der einen Bienenstand plant,
@@ -38,7 +38,7 @@ Neue Beuten so platzieren, dass genug Abstand, Orientierung und Arbeitsfläche b
 2. Tab „Beutenplatzierung“ oder vergleichbare Planungsansicht öffnen.
 3. Hindernisse wie Baum oder Gebäude hinzufügen.
 4. Beuten positionieren und Fluglöcher ausrichten.
-5. Sonnenregler bewegen und Schattenverlauf prüfen.
+5. Die Sonne wandert von selbst um den Kompass: auf eine beliebige Uhrzeit ziehen, zum Anhalten oder Fortsetzen anklicken und den Schattenverlauf prüfen.
 6. Layout speichern und vor Ort umsetzen.
 
 ### 🔗 Verwandte Funktionen

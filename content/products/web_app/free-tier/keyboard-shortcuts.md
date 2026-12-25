@@ -9,6 +9,8 @@ Provides keyboard-first navigation and actions in the Gratheon web app so beekee
 
 Keyboard support is also an accessibility feature: it keeps common workflows available to people who use keyboards, switch devices, screen readers, or other assistive technologies.
 
+<!--VIDEO-->
+
 ### 🎭 User Story
 - As a beekeeper managing records from a laptop, tablet keyboard, or assistive technology
 - I want common screens to respond to discoverable keyboard controls
@@ -33,7 +35,7 @@ Keyboard support is also an accessibility feature: it keeps common workflows ava
 | Any non-typing context | `Ctrl + M` | Toggles the left navigation menu. |
 | Any non-typing context | `1` | Opens Apiaries. |
 | Any non-typing context | `2` | Opens Queens, or Queen Detection on the free tier. |
-| Any non-typing context | `3` | Opens Insights when available. |
+| Any non-typing context | `3` | Opens Analytics when available. |
 | Any non-typing context | `4` | Opens Warehouse when available. |
 | Any non-typing context | `5` | Opens Devices when available. |
 | Any non-typing context | `6` | Opens Alert configuration when available. |
@@ -51,16 +53,16 @@ Keyboard support is also an accessibility feature: it keeps common workflows ava
 | Apiary list table view | Arrow Up / Arrow Down | Selects the previous or next hive; continues to adjacent apiaries at list boundaries. |
 | Apiary list card view | Arrow Up / Arrow Down / Arrow Left / Arrow Right | Moves visually between hive cards and preserves the closest column when moving between rows. |
 | Apiary list | First arrow key press | Focuses the currently selected hive, or the first available hive when nothing is selected yet. |
+| Apiary list | Enter | Opens the selected hive. |
 | Sortable apiary table headers | Enter or Space | Toggles sorting for the focused column header. |
-| Apiary overview | `H` | Returns to the main apiary/hive list. |
 
 #### Hive detail and structure
 
 | Area | Shortcut | Behavior |
 | --- | --- | --- |
-| Hive detail | `H` | Returns to the main apiary/hive list. |
-| Hive detail | `A` | Returns to the current hive's apiary page when an apiary is available. |
-| Hive detail | `E` | Opens hive main-info editing when the hive is editable and not collapsed. |
+| Hive detail | `Ctrl + H` / `⌘ + H` | Returns to the main apiary/hive list. |
+| Hive detail | `Ctrl + A` / `⌘ + A` | Returns to the current hive's apiary page when an apiary is available. |
+| Hive detail | `Ctrl + E` / `⌘ + E` | Opens hive main-info editing when the hive is editable and not collapsed. |
 | Hive structure tab | Arrow Up / Arrow Down | Moves between boxes in the current hive. |
 | Hive structure tab | Arrow Left / Arrow Right | Moves between frames in the selected box, keeping the current frame side when possible. |
 | Hive structure tab | Backspace | Opens the selected box removal confirmation. |
@@ -70,17 +72,17 @@ Keyboard support is also an accessibility feature: it keeps common workflows ava
 
 | Area | Shortcut | Behavior |
 | --- | --- | --- |
-| Frame side canvas | `C` | Switches to the cell brush. |
-| Frame side canvas | `F` | Switches to free draw. |
-| Frame side canvas | `X` | Switches to the cell eraser. |
-| Frame side canvas | `N` | Selects nectar cells. |
-| Frame side canvas | `Y` | Selects honey cells. |
-| Frame side canvas | `P` | Selects pollen cells. |
-| Frame side canvas | `G` | Selects eggs. |
-| Frame side canvas | `B` | Selects brood. |
-| Frame side canvas | `K` | Selects capped brood. |
-| Frame side canvas | `D` | Selects drone brood. |
-| Frame side canvas | `U` | Selects empty cells. |
+| Frame side canvas | `Shift + C` | Switches to the cell brush. |
+| Frame side canvas | `Shift + F` | Switches to free draw. |
+| Frame side canvas | `Shift + X` | Switches to the cell eraser. |
+| Frame side canvas | `Shift + N` | Selects nectar cells. |
+| Frame side canvas | `Shift + Y` | Selects honey cells. |
+| Frame side canvas | `Shift + P` | Selects pollen cells. |
+| Frame side canvas | `Shift + G` | Selects eggs. |
+| Frame side canvas | `Shift + B` | Selects brood. |
+| Frame side canvas | `Shift + K` | Selects capped brood. |
+| Frame side canvas | `Shift + D` | Selects drone brood. |
+| Frame side canvas | `Shift + U` | Selects empty cells. |
 | Frame side canvas | `+` or `=` | Increases brush size preset. |
 | Frame side canvas | `-` | Decreases brush size preset. |
 | Frame side canvas | `Ctrl + Z` / `⌘ + Z` | Undoes the latest drawing stroke. |
@@ -140,4 +142,4 @@ Implemented coverage includes:
 Keyboard shortcuts are intentionally conservative: they avoid form fields, avoid unexpected modifier-key behavior in most view navigation, and route destructive operations through confirmation dialogs to reduce accidental data loss.
 
 ---
-**Last Updated**: June 24, 2026
+**Last Updated**: December 25, 2026

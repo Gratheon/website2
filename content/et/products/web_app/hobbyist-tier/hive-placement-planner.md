@@ -7,7 +7,7 @@ layout: products
 ### 🎯 Eesmärk
 Planeeri tarude optimaalset paigutust mesilas, visualiseerides päikese liikumist, varje ja tarude omavahelisi suhteid enne füüsilist ümberpaigutamist.
 
-<iframe width="100%" height="400" src="https://www.youtube.com/embed/wqEzhGIEf9Y?si=-PccWPRl8-WdfM20" title="Hive placement planner" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/MU8meO1Tkow" title="Where to Put Your Beehives: Sun and Shade Planner" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🎭 Kasutajalugu
 - Mesiniku jaoks, kes planeerib mesila paigutust,
@@ -27,7 +27,7 @@ Planeeri tarude optimaalset paigutust mesilas, visualiseerides päikese liikumis
 3. Lisa puud, hooned või muud takistused.
 4. Lohista tarud soovitud kohtadesse.
 5. Pööra lennuava suunda.
-6. Liiguta päikese liugurit, et vaadata hommiku, lõuna ja õhtu varje.
+6. Päike liigub kompassil ise: lohista see soovitud kellaajale, peatamiseks või jätkamiseks klõpsa sellel.
 7. Täpsusta paigutust ja lase muudatustel automaatselt salvestuda.
 
 ### ⚠️ Paigutussoovitused

@@ -15,7 +15,7 @@ Betrachten und bearbeiten Sie hochgeladene Rähmchenfotos pro Seite. Die Ansicht
 
 ### 🚀 Wichtigste Vorteile
 - **Intelligenter Zoom**: Schneller Vorschauladevorgang und starkes Hineinzoomen für Details.
-- **Erkennungen umschalten**: KI-Overlays für Bienen, Zellen, Königinnen oder Schädlinge anzeigen oder ausblenden.
+- **Erkennungen umschalten**: KI-Ebenen für Zellen, Arbeiterinnen, Drohnen, Königinnen und Varroamilben ein- oder ausblenden.
 - **Zeichnen und annotieren**: Auffällige Bereiche mit Maus, Touch oder iPad Pencil markieren.
 - **Beide Seiten getrennt verwalten**: Linke und rechte Rähmchenseite bleiben eigene Datensätze.
 - **Zählungen im Kontext**: Detektionen bleiben mit Beute, Rähmchen und Durchsicht verknüpft.
@@ -29,28 +29,26 @@ Zoomen Sie in verdeckelte Brutflächen, prüfen Sie Lücken im Brutnest und verg
 Wenn die Königin schwer zu sehen ist, kann ein Königinnen-Overlay Hinweise geben. Markieren Sie bestätigte Fundstellen für spätere Nachverfolgung.
 
 **Schädlingsprüfung**
-Bestätigen oder verwerfen Sie markierte Varroa-, Käfer- oder andere Schädlingserkennungen und dokumentieren Sie die Lage im Bild.
+Prüfen Sie markierte Varroamilben im vergrößerten Bild und kreisen Sie Stellen ein, die Sie später noch einmal ansehen möchten.
 
 ### 🎓 Verwendung
 1. **Rähmchen öffnen** – Bienenstand → Beute → Zarge → Rähmchen auswählen.
-2. **Seite wählen** – „Links“ oder „Rechts“ öffnen.
+2. **Seite wählen** – auf das Vorschaubild der linken oder rechten Seite klicken.
 3. **Foto hochladen** – Rähmchenseite fotografieren und hochladen.
 4. **Erkennungen prüfen** – KI-Ergebnisse erscheinen nach der Verarbeitung.
-5. **Zoomen und verschieben** – Maus, Touchpad oder Pinch-Gesten nutzen.
-6. **Overlays umschalten** – Erkennungstypen im Seitenbereich aktivieren oder deaktivieren.
-7. **Anmerkungen zeichnen** – Bereiche markieren, letzte Linie rückgängig machen oder alles löschen.
+5. **Zoomen und verschieben** – mit Mausrad oder Pinch-Geste zoomen, mit der rechten Maustaste oder zwei Fingern verschieben.
+6. **Ebenen umschalten** – Erkennungstypen über die Kontrollkästchen über dem Foto ein- oder ausblenden.
+7. **Anmerkungen zeichnen** – **Edit canvas** → **Free draw** wählen; **Undo stroke** entfernt die letzte Linie, **Clear drawing** löscht alles.
 
 ### 📹 Demo
 <iframe width="100%" height="400" src="https://www.youtube.com/embed/TRV6SWhUmqM" title="Zoom, pan and draw on canvas" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🖼️ Erkennungs-Overlays
 - 🐝 Arbeiterinnen
+- 🐝 Drohnen
 - 👑 Königinnen
 - 🥚 Wabenzellen wie Brut, Honig, Pollen, Nektar oder leer
-- 👸 Weiselzellen
 - 🔴 Varroamilben
-- 🪲 Kleine Beutenkäfer
-- 🐜 Ameisen
 
 ### 🔗 Verwandte Funktionen
 - [Durchsichtsverwaltung](/de/products/web_app/hobbyist-tier/inspection-management/)
@@ -58,4 +56,4 @@ Bestätigen oder verwerfen Sie markierte Varroa-, Käfer- oder andere Schädling
 - [Zeichnen auf dem Bild](/de/products/web_app/starter-tier/drawing-on-canvas/)
 
 ---
-**Zuletzt aktualisiert**: 5. Dezember 2025
+**Zuletzt aktualisiert**: 25. Dezember 2026

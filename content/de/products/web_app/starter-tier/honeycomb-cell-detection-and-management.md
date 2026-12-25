@@ -35,6 +35,12 @@ Gratheon erkennt Zellinhalte auf hochgeladenen Rähmchenfotos und macht daraus n
 4. Durchsicht erstellen, um den Zustand historisch zu sichern.
 5. Frühere und aktuelle Durchsichten vergleichen.
 
+### ✏️ Ergebnis korrigieren
+Die KI markiert nur sichtbare Zellen. Zellen unter Bienen bleiben unmarkiert, die Werte sind daher ein Entwurf:
+1. Auf **Edit canvas** klicken und den Zelltyp wählen.
+2. Pinselgröße einstellen und Zellen übermalen oder falsche Markierungen mit **Eraser** entfernen.
+3. Mit **Save cell edits** speichern, die Prozentwerte werden aktualisiert.
+
 ### 🔗 Verwandte Funktionen
 - [Rähmchenseiten verwalten](/de/products/web_app/free-tier/frame-side-management/)
 - [Durchsichtsverwaltung](/de/products/web_app/hobbyist-tier/inspection-management/)

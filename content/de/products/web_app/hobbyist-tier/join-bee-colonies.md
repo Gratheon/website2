@@ -8,6 +8,10 @@ layout: products
 ### 🎯 Zweck
 Das Zusammenführen von Völkern bildet in der App ab, wenn zwei reale Bienenvölker vereinigt werden. So bleibt nachvollziehbar, welches Volk in welchem Datensatz aufgegangen ist.
 
+### 🎬 Demo
+
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/jWNn0kmUMXc" title="How to Join Two Bee Colonies in the App" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ### 🎭 Nutzergeschichte
 - Als Imker
 - möchte ich zwei Völker digital zusammenführen,
@@ -15,17 +19,17 @@ Das Zusammenführen von Völkern bildet in der App ab, wenn zwei reale Bienenvö
 
 ### 🚀 Wichtigste Vorteile
 - **Historische Nachvollziehbarkeit**: Beide Ursprungsvölker bleiben als Ereignis dokumentiert.
-- **Klarer Zielzustand**: Das weitergeführte Volk erhält konsolidierte Notizen und Struktur.
-- **Managemententscheidungen**: Gründe wie Weisellosigkeit, Schwäche oder Überwinterungsvorbereitung werden gespeichert.
+- **Klarer Zielzustand**: Das weitergeführte Volk erhält Zargen und Rähmchen beider Beuten.
+- **Königinnenentscheidung**: Es bleibt festgehalten, welche Königin weitergeführt wurde.
 - **Weniger Datenchaos**: Zusammengeführte Beuten werden nicht versehentlich parallel weitergepflegt.
 
 ### 🧭 Typischer Ablauf
-1. Zielbeute oder Zielvolk auswählen.
-2. Zweites Volk als Quelle auswählen.
-3. Grund und Datum der Vereinigung dokumentieren.
-4. Königinnenentscheidung notieren, z. B. welche Königin bleibt.
-5. Zargen, Rähmchen und Notizen in den Zielzustand übernehmen.
-6. Quellvolk als zusammengeführt oder archiviert markieren.
+1. Die Beute öffnen, die aufgelöst werden soll (Quelle).
+2. Im Menü „…“ neben **Edit** den Punkt **Join Colony** wählen.
+3. Zielbeute am selben Bienenstand auswählen und beide Völker vergleichen.
+4. Entscheiden, welche Königin bleibt: beide, die der Zielbeute oder die der Quelle.
+5. Mit **Join Colonies** bestätigen: Die Zargen werden in die Zielbeute verschoben. Das lässt sich nicht rückgängig machen.
+6. Die Quellbeute erscheint danach nicht mehr in der Liste. Ein Link im Änderungsverlauf der Zielbeute führt zu ihr.
 
 ### 💡 Anwendungsfälle
 - Weiselloses Volk mit weiselrichtigem Volk vereinigen.

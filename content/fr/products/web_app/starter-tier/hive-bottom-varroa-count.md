@@ -7,7 +7,7 @@ layout: products
 
 Les varroas sont des parasites qui affaiblissent les colonies d’abeilles en se nourrissant de leur hémolymphe. Le suivi régulier des populations de varroas est essentiel pour la santé des colonies. Les méthodes traditionnelles utilisent un plateau blanc ou collant placé au fond de la ruche, puis un comptage manuel des acariens tombés : une tâche longue et sujette aux erreurs.
 
-<iframe width="100%" height="400" src="https://www.youtube.com/embed/1ghYZX55LP0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/cFKiwvQbs4s" title="Count Varroa Mites on a Bottom Board Photo with AI" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🎯 Objectif
 
@@ -33,16 +33,16 @@ Suivre le niveau d’infestation varroa en téléversant et analysant des images
 #### 1. Ajouter un plateau de fond à la ruche
 
 1. Ouvrir la vue de structure de la ruche dans l’application.
-2. Cliquer sur le menu d’ajout de section.
-3. Sélectionner **« Ajouter un fond »**.
+2. Les ruches créées avec l’assistant ont déjà un fond. Sinon, ouvrir le menu d’ajout de section.
+3. Sélectionner **Add bottom**.
 4. La section de plateau de fond apparaît dans la structure.
 
 #### 2. Téléverser des images du plateau
 
 1. Sélectionner le plateau de fond dans la structure de ruche.
-2. Cliquer sur **« Téléverser une image du plateau de fond »**.
+2. Cliquer sur **Upload bottom board image**.
 3. Choisir une photo depuis l’appareil.
-4. L’image est envoyée et l’IA compte les varroas lorsqu’elle est disponible.
+4. L’image est envoyée et l’IA compte les varroas automatiquement.
 5. Les résultats s’affichent avec les acariens détectés.
 
 **Conseils photo :**
@@ -58,9 +58,9 @@ Suivre le niveau d’infestation varroa en téléversant et analysant des images
 
 L’application peut afficher les varroas détectés sur l’image et fournir :
 
-- **comptage total** : nombre d’acariens détectés ;
-- **scores de confiance** : fiabilité de chaque détection ;
-- **comparaison historique** : tendance des comptages dans le temps.
+- **comptage total** : nombre d’acariens détectés, à diviser par le nombre de jours de pose pour obtenir la chute quotidienne ;
+- **marques sur la photo** : zoomer et les vérifier, un débris peut ressembler à un acarien ;
+- **inspections passées** : les anciennes photos et leurs comptages restent avec leur inspection.
 
 **Seuils de traitement indicatifs :**
 
@@ -81,6 +81,8 @@ Les images sont versionnées avec les inspections :
 
 **Disponible actuellement :**
 
+- ✅ comptage automatique des varroas par IA ;
+- ✅ mise en évidence visuelle des acariens détectés ;
 - ✅ ajout d’un plateau de fond dans la structure de ruche ;
 - ✅ téléversement d’images depuis téléphone ou appareil photo ;
 - ✅ stockage et versionnement avec les inspections ;
@@ -88,8 +90,6 @@ Les images sont versionnées avec les inspections :
 
 **En développement :**
 
-- 🚧 comptage automatique des varroas par IA ;
-- 🚧 mise en évidence visuelle des acariens détectés ;
 - 🚧 graphiques et tendances historiques ;
 - 🚧 alertes de seuil de traitement ;
 - 🚧 suivi de l’efficacité des traitements.

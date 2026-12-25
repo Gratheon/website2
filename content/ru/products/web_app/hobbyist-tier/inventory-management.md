@@ -7,7 +7,7 @@ layout: products
 
 ## Демо
 
-<iframe width="100%" height="400" src="https://www.youtube.com/embed/ECsrHd_EZwE" title="Демо управления складом и инвентарём" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/AuBYnbWJjPs" title="Beekeeping Inventory: Count Boxes and Frames" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ## Обзор
 
@@ -19,13 +19,13 @@ layout: products
 - рамок по типу секции и системе
 - деталей улья (донные доски, крыши, кормушки и т.д.)
 
-Счётчики можно обновлять вручную или **автоматически синхронизировать с активными ульями**, когда данные улья меняются.
+Счётчики можно менять вручную. Количество рамок может **автоматически следовать за активными ульями**: добавленные в улей рамки списываются со склада, а убранные с вариантом **To warehouse** возвращаются. Корпуса и детали обновляются вручную.
 
 ## Возможности
 
 - **Поддержка нескольких систем** - учёт инвентаря отдельно для каждой системы улья (например, Лангстрот и Дадан)
 - **Матрица секций и рамок** - количество по типу корпуса и типу рамки в одной таблице
-- **Переключатель автосинхронизации** - автоматическое списание со склада при обновлении секций или рамок в улье
+- **Переключатель автосинхронизации** - остаток рамок меняется, когда вы добавляете их в ульи или возвращаете на склад
 - **Визуальный индикатор запаса** - сетка квадратов для быстрой оценки остатков
 - **Ручное редактирование** - увеличение/уменьшение или ввод точного значения
 - **[Сбор мёда](honey-harvests.md)** - собранные рамки и магазины возвращаются на склад, а медосбор каждого улья сохраняется

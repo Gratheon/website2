@@ -36,6 +36,12 @@ Tuvasta üleslaaditud raamifotodel automaatselt kärjerakkude sisu ja muuda see 
 4. Loo ülevaatuse hetkepilt, et seis ajas säiliks.
 5. Võrdle vanemaid ja uusi ülevaatusi.
 
+### ✏️ Tulemuse parandamine
+Tehisaru märgib ainult nähtavad rakud. Mesilaste all olevad rakud jäävad märkimata, seega on arvud esialgsed:
+1. Klõpsa **Edit canvas** ja vali raku tüüp.
+2. Määra pintsli suurus ja värvi rakud või eemalda valed märgid tööriistaga **Eraser**.
+3. Klõpsa **Save cell edits**, et protsendid uueneksid.
+
 ### 🔗 Seotud funktsioonid
 - [🖼️ Raami külje haldus](../free-tier/frame-side-management.md)
 - [🔎 Ülevaatuste haldus](../hobbyist-tier/inspection-management.md)

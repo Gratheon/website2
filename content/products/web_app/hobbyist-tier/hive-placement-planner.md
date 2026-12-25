@@ -7,7 +7,7 @@ layout: products
 ### 🎯 Purpose
 Plan optimal hive placement within your apiary by visualizing sun movement, shadow patterns, and spatial relationships. Prevent common placement mistakes before physically setting up your hives.
 
-<iframe width="100%" height="400" src="https://www.youtube.com/embed/wqEzhGIEf9Y?si=-PccWPRl8-WdfM20" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/MU8meO1Tkow" title="Where to Put Your Beehives: Sun and Shade Planner" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🎭 User Story
 - As a beekeeper planning my apiary layout
@@ -43,14 +43,14 @@ Plan seasonal hive repositioning by simulating sun angles and shadow coverage, h
 3. **Add Obstacles** - Click "Add Tree" or "Add Building" then click canvas to place
 4. **Position Hives** - Drag hives to optimal locations
 5. **Adjust Entrances** - Click hive, then drag blue rotation handle or use buttons
-6. **Simulate Sun** - Move sun slider or enable auto-rotate to see shadow changes
+6. **Simulate Sun** - The sun moves around the compass by itself. Drag it to any hour, click it to pause or resume
 7. **Refine Layout** - Resize/rotate obstacles by dragging their handles
 
 #### 🎨 Visual Elements
 
 **Hive Colors:**
 - **Yellow** - Unselected hive
-- **Green** - Selected hive (shows rotation handle)
+- **Orange** - Selected hive (shows rotation handle)
 - **Blue Arrow** - Entrance direction indicator
 
 **Obstacle Handles:**
@@ -89,7 +89,7 @@ Plan seasonal hive repositioning by simulating sun angles and shadow coverage, h
 
 ### ✨ Tips & Tricks
 
-💡 **Test Different Times**: Use the sun slider to check morning, noon, and evening shadows before finalizing placement
+💡 **Test Different Times**: Drag the sun on the compass to check morning, noon, and evening shadows before finalizing placement
 
 💡 **Rotate in Small Steps**: Use rotation buttons for precise 15° adjustments when fine-tuning entrance direction
 

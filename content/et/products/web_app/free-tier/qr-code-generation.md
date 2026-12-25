@@ -1,26 +1,29 @@
 ---
-title: 🔗 QR-koodide genereerimine
+title: "🔳 QR-koodide genereerimine"
 layout: products
+status: complete
 ---
 
-QR-koodid aitavad siduda füüsilised tarud, mee purgid ja avalikud veebivaated Gratheoni digitaalsete kirjetega.
-
 ### 🎯 Eesmärk
-Luua taru või ülevaatuse avalikule lingile QR-kood, mida saab salvestada, printida ja kasutada välitöödel või turunduses.
+Prindi igale tarule QR-kleebis ja ava taru kirje telefoniga skannides. Nii ei pea õiget taru rakendusest otsima, kui kõik tarud näevad ühesugused välja.
 
-### Milleks see kasulik on
-- Tööstuslikul mesinikul võib olla sadu tarusid ning numbrilist süsteemi on rakenduses aeglane otsida.
-- Taru kleebisel olev QR-kood avab õige taru vaate.
-- Meepurgil olev QR-kood võib viia taru või mesila avaliku looni.
-- Koolitusel või üritusel saab näidata konkreetse taru andmeid kiiresti.
+### 🎬 Demo
 
-### Soovitatud lahendus
-- Kui kasutaja loob [taru avaliku vaate](public-beehive-view.md) lingi, genereeritakse samast lingist QR-koodi pilt.
-- QR-koodi saab alla laadida või printida.
-- Kujundusse saab lisada taru nime, numbri või lühikese sildi.
-- Sama töövoogu saab kasutada ülevaatuse avaliku URL-i jagamiseks.
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/hmvYLMA8VGc" title="QR Code Stickers for Your Beehives" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-![QR-koodi genereerimise eelvaade](/assets/img/products/web_app/free-tier/img/screenshot-2025-04-21-at-04-15-46-full.webp)
+### 🎓 Kuidas kasutada
+1. Ava taru ja klõpsa selle numbri kõrval oleval väikesel QR-nupul.
+2. Aken **Hive QR sticker** näitab koodi, milles on link just sellele tarule.
+3. Klõpsa **Download sticker**, et salvestada PNG-pilt ja printida see mis tahes printeriga.
+4. Kleebi see kohta, mida kaas ei kata. Ilmastikukindel kleebis peab kauem vastu.
+5. Skanni koodi telefoni kaameraga: avaneb taru leht, kuhu saab kohe lisada märkmeid ja fotosid.
+
+### 💡 Kasutusjuhud
+- **Palju sarnaseid tarusid**: õige kirje avaneb ilma numbreid meeles pidamata.
+- **Abilised mesilas**: kõik, kes töötavad sinu kontoga, leiavad sama taru.
+
+### 🔐 Privaatsus
+Kood sisaldab ainult linki. Kes ei ole sinu kontole sisse logitud, näeb sisselogimise lehte. Teistele taru näitamiseks [jaga ülevaatust](public-beehive-view.md).
 
 ### 🔗 Seotud funktsioonid
 - [♻️ Taru avalik vaade](public-beehive-view.md)

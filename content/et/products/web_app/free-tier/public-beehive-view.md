@@ -1,30 +1,31 @@
 ---
-title: ♻️ Taru avalik vaade
+title: "♻️ Taru avalik vaade"
 layout: products
+status: complete
 ---
 
-Taru avalik vaade võimaldab mesinikul jagada valitud taru või ülevaatuse infot teiste inimestega ilma, et vaataja peaks Gratheoni kontole sisse logima.
-
 ### 🎯 Eesmärk
-Toetada kogukonnaga jagamist, nõustamist ja turundust: mesinik saab näidata taru seisu mentorile, kliendile, õpilastele või mee ostjale.
+Näita taru mentorile, sõbrale või kliendile ühe lingiga. Nad näevad lõpetatud ülevaatust ilma Gratheoni kontota ega saa midagi muuta.
 
-### Kasutusjuhud
-- QR-kood taru kleebisel avab avaliku vaate, kuid omanik suunatakse vajadusel redigeerimisvaatesse.
-- Mesinik jagab ülevaatuse linki teise mesiniku või nõustajaga.
-- Linnamesinduse projekt näitab sponsorile või kogukonnale taru arengut.
-- Meepurk võib viidata taru või mesila avalikule loole.
+### 🎬 Demo
 
-### Soovitatud lahendus
-- Kui kasutaja on sisse logitud ja tegemist on tema taruga, suunatakse ta redigeerimisvaatesse.
-- Avalik vaade ei nõua sisselogimist.
-- Omanik saab otsustada, mida jagada:
-  - raamifotod ja ülevaatuste kokkuvõte;
-  - asukoht ainult siis, kui [mesila asukoha jagamine](/products/web_app/future-ideas/hobbyist-tier-ideas/apiary-position-sharing/) on lubatud;
-  - videovoog, kui see on olemas;
-  - taru nimi, kirjeldus ja valitud ajalugu.
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/jP8fp_zoR0c" title="Share a Beehive Inspection with One Link" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-<iframe width="100%" height="500" src="https://www.youtube.com/embed/AtnfPhO6s-4" title="Sharing beehive view" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+### 🎓 Kuidas kasutada
+1. Ava taru ja mine vahekaardile **Inspections**. Vaja on vähemalt üht lõpetatud ülevaatust.
+2. Vali ülevaatus ja klõpsa **Share**.
+3. Link luuakse ja kopeeritakse lõikelauale. Kleebi see vestlusse või e-kirja.
+
+### 👀 Mida teised näevad
+- taru numbrit, ema ja ülevaatuse kuupäeva;
+- kui palju oli tarus hauet, mett, õietolmu ja muid rakke;
+- korpuseid ja raame koos fotodega, mida saab suurelt avada.
+
+Leht on ainult vaatamiseks ja näitab vaid seda ülevaatust, mitte sinu teisi tarusid.
+
+### 🔐 Jagamise lõpetamine
+Ava menüüst **API tokens**, leia link jaotisest **Shared links** ja klõpsa **Revoke**. Link lakkab kohe töötamast.
 
 ### 🔗 Seotud funktsioonid
-- [🔗 QR-koodide genereerimine](qr-code-generation.md)
 - [🔎 Ülevaatuste haldus](../hobbyist-tier/inspection-management.md)
+- [🔳 QR-koodide genereerimine](qr-code-generation.md)

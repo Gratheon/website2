@@ -11,6 +11,8 @@ Ofrecer navegación y acciones mediante teclado en la aplicación web de Gratheo
 
 El soporte de teclado también mejora la accesibilidad para personas que usan lectores de pantalla, dispositivos conmutadores u otras tecnologías de asistencia.
 
+<!--VIDEO-->
+
 ### 🎭 Historia de usuario
 
 - Como apicultor que trabaja desde portátil, teclado de tableta o tecnología asistiva,
@@ -37,7 +39,7 @@ El soporte de teclado también mejora la accesibilidad para personas que usan le
 | Cualquier contexto sin escritura | `Ctrl + M` | Muestra u oculta el menú lateral. |
 | Cualquier contexto sin escritura | `1` | Abre Apiarios. |
 | Cualquier contexto sin escritura | `2` | Abre Reinas o Detección de reina en el plan gratuito. |
-| Cualquier contexto sin escritura | `3` | Abre Insights cuando está disponible. |
+| Cualquier contexto sin escritura | `3` | Abre Analytics cuando está disponible. |
 | Cualquier contexto sin escritura | `4` | Abre Almacén cuando está disponible. |
 | Cualquier contexto sin escritura | `5` | Abre Dispositivos cuando está disponible. |
 | Cualquier contexto sin escritura | `6` | Abre Configuración de alertas cuando está disponible. |
@@ -55,16 +57,16 @@ El soporte de teclado también mejora la accesibilidad para personas que usan le
 | Tabla de apiario | Flecha arriba / abajo | Selecciona la colmena anterior o siguiente. |
 | Vista de tarjetas | Flechas | Se mueve visualmente entre tarjetas de colmena. |
 | Lista de apiario | Primera flecha | Enfoca la colmena seleccionada o la primera disponible. |
+| Lista de apiario | Enter | Abre la colmena seleccionada. |
 | Encabezados ordenables | Enter o Espacio | Cambia el orden de la columna enfocada. |
-| Vista general | `H` | Vuelve a la lista principal de apiarios y colmenas. |
 
 #### Detalle y estructura de colmena
 
 | Área | Atajo | Comportamiento |
 | --- | --- | --- |
-| Detalle de colmena | `H` | Vuelve a la lista principal. |
-| Detalle de colmena | `A` | Vuelve al apiario de la colmena actual. |
-| Detalle de colmena | `E` | Abre la edición de información principal si es editable. |
+| Detalle de colmena | `Ctrl + H` / `⌘ + H` | Vuelve a la lista principal. |
+| Detalle de colmena | `Ctrl + A` / `⌘ + A` | Vuelve al apiario de la colmena actual. |
+| Detalle de colmena | `Ctrl + E` / `⌘ + E` | Abre la edición de información principal si es editable. |
 | Pestaña de estructura | Flecha arriba / abajo | Se mueve entre cajas. |
 | Pestaña de estructura | Flecha izquierda / derecha | Se mueve entre cuadros de la caja seleccionada. |
 | Pestaña de estructura | Backspace | Abre confirmación para quitar la caja seleccionada. |
@@ -74,17 +76,17 @@ El soporte de teclado también mejora la accesibilidad para personas que usan le
 
 | Área | Atajo | Comportamiento |
 | --- | --- | --- |
-| Lienzo de cuadro | `C` | Cambia al pincel de celdas. |
-| Lienzo de cuadro | `F` | Cambia a dibujo libre. |
-| Lienzo de cuadro | `X` | Cambia al borrador de celdas. |
-| Lienzo de cuadro | `N` | Selecciona celdas con néctar. |
-| Lienzo de cuadro | `Y` | Selecciona miel. |
-| Lienzo de cuadro | `P` | Selecciona polen. |
-| Lienzo de cuadro | `G` | Selecciona huevos. |
-| Lienzo de cuadro | `B` | Selecciona cría. |
-| Lienzo de cuadro | `K` | Selecciona cría operculada. |
-| Lienzo de cuadro | `D` | Selecciona cría de zángano. |
-| Lienzo de cuadro | `U` | Selecciona celdas vacías. |
+| Lienzo de cuadro | `Shift + C` | Cambia al pincel de celdas. |
+| Lienzo de cuadro | `Shift + F` | Cambia a dibujo libre. |
+| Lienzo de cuadro | `Shift + X` | Cambia al borrador de celdas. |
+| Lienzo de cuadro | `Shift + N` | Selecciona celdas con néctar. |
+| Lienzo de cuadro | `Shift + Y` | Selecciona miel. |
+| Lienzo de cuadro | `Shift + P` | Selecciona polen. |
+| Lienzo de cuadro | `Shift + G` | Selecciona huevos. |
+| Lienzo de cuadro | `Shift + B` | Selecciona cría. |
+| Lienzo de cuadro | `Shift + K` | Selecciona cría operculada. |
+| Lienzo de cuadro | `Shift + D` | Selecciona cría de zángano. |
+| Lienzo de cuadro | `Shift + U` | Selecciona celdas vacías. |
 | Lienzo de cuadro | `+` o `=` | Aumenta el tamaño del pincel. |
 | Lienzo de cuadro | `-` | Reduce el tamaño del pincel. |
 | Lienzo de cuadro | `Ctrl + Z` / `⌘ + Z` | Deshace el último trazo. |
@@ -134,4 +136,4 @@ Los manejadores ignoran campos de escritura (`input`, `textarea`, `select` y con
 Los atajos son conservadores: evitan campos de texto y envían acciones destructivas a diálogos de confirmación para reducir pérdidas accidentales de datos.
 
 ---
-**Última actualización**: 24 de junio de 2026
+**Última actualización**: 25 de diciembre de 2026

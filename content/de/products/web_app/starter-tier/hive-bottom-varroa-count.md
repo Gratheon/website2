@@ -7,7 +7,7 @@ layout: products
 
 Varroamilben sind Parasiten, die Honigbienenvölker schwächen. Regelmäßige Kontrolle der Varroabelastung ist entscheidend für die Volksgesundheit. Klassische Zählungen erfolgen über eine weiße Bodeneinlage oder Windel und manuelles Auszählen gefallener Milben – das ist zeitaufwendig und fehleranfällig.
 
-<iframe width="100%" height="400" src="https://www.youtube.com/embed/1ghYZX55LP0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/cFKiwvQbs4s" title="Count Varroa Mites on a Bottom Board Photo with AI" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🎯 Zweck
 Erfassen Sie Varroabelastung, indem Sie Fotos der Bodeneinlage hochladen und analysieren lassen. Die App soll Varroamilben mit KI automatisch zählen, manuelles Auszählen ersetzen und historische Trends liefern.
@@ -30,7 +30,7 @@ Erfassen Sie Varroabelastung, indem Sie Fotos der Bodeneinlage hochladen und ana
 #### 1. Bodeneinlage zur Beute hinzufügen
 
 1. Öffnen Sie die Strukturansicht Ihrer Beute in der App.
-2. Klicken Sie auf das Dropdown-Menü mit Zargenoptionen.
+2. Mit dem Assistenten angelegte Beuten haben bereits einen Boden. Falls nicht, öffnen Sie das Menü mit den Zargenoptionen.
 3. Wählen Sie **„Add bottom“**.
 4. Der Bodenabschnitt erscheint in der Beutenstruktur.
 
@@ -39,7 +39,7 @@ Erfassen Sie Varroabelastung, indem Sie Fotos der Bodeneinlage hochladen und ana
 1. Wählen Sie den Bodenabschnitt in der Beutenstruktur.
 2. Klicken Sie auf **„Upload bottom board image“**.
 3. Wählen Sie ein Foto von Ihrem Gerät aus.
-4. Das Bild wird hochgeladen; die KI-Zählung wird nach Verfügbarkeit automatisch ausgeführt.
+4. Das Bild wird hochgeladen und die KI zählt die Milben automatisch.
 5. Ergebnisse zeigen erkannte Milben und die geschätzte Anzahl.
 
 **Fototipps:**
@@ -53,9 +53,9 @@ Erfassen Sie Varroabelastung, indem Sie Fotos der Bodeneinlage hochladen und ana
 #### 3. Ergebnisse interpretieren
 
 Die App hebt erkannte Varroamilben im Bild hervor und zeigt:
-- **Gesamtzahl**: Anzahl erkannter Milben.
-- **Konfidenzwerte**: Sicherheit einzelner Erkennungen.
-- **Historischer Vergleich**: Trend, wie sich die Zählung über die Zeit verändert.
+- **Gesamtzahl**: Anzahl erkannter Milben. Geteilt durch die Einlagetage ergibt sie den täglichen Milbenfall.
+- **Markierungen im Foto**: Bitte vergrößern und selbst prüfen, Schmutz kann wie eine Milbe aussehen.
+- **Frühere Durchsichten**: Ältere Fotos und Zählungen bleiben bei ihrer Durchsicht gespeichert.
 
 **Orientierende Behandlungsschwellen:**
 - **Unter 3 Milben/Tag**: Niedrige Belastung, weiter beobachten.
@@ -73,14 +73,14 @@ Bilder werden mit Durchsichten versioniert:
 ### 🔍 Funktionsstatus
 
 **Aktuell verfügbar:**
+- ✅ Automatische Varroa-Zählung mit KI
+- ✅ Visuelle Markierung erkannter Milben auf Bildern
 - ✅ Bodenabschnitt zur Beute hinzufügen
 - ✅ Bilder vom Telefon oder der Kamera hochladen
 - ✅ Bildspeicherung und Versionierung mit Durchsichten
 - ✅ Hochgeladene Bilder in der Beutenansicht anzeigen
 
 **In Entwicklung:**
-- 🚧 Automatische Varroa-Zählung mit KI
-- 🚧 Visuelle Markierung erkannter Milben auf Bildern
 - 🚧 Historische Trenddiagramme
 - 🚧 Warnungen bei Behandlungsschwellen
 - 🚧 Nachverfolgung der Behandlungswirksamkeit

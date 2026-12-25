@@ -45,6 +45,12 @@ Based on the current app architecture and services:
 4. Create inspection snapshots to preserve state over time
 5. Compare older vs current inspection resource patterns
 
+### ✏️ Correcting the Result
+The AI marks only the cells it can see. Cells hidden under bees stay unmarked, so treat the numbers as a draft:
+1. Click **Edit canvas** and choose the cell type
+2. Set the brush size and paint over the cells, or remove wrong marks with **Eraser**
+3. Click **Save cell edits** to update the percentages
+
 ### 🔗 Related Features
 - [🖼️ Frame Side Management](../free-tier/frame-side-management.md)
 - [🔎 Inspection management](../hobbyist-tier/inspection-management.md)

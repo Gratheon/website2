@@ -7,7 +7,7 @@ layout: products
 ### 🎯 Назначение
 Планируйте оптимальное размещение ульев на пасеке, визуализируя движение солнца, тени и пространственные связи. Избегайте типичных ошибок до физической установки ульев.
 
-<iframe width="100%" height="400" src="https://www.youtube.com/embed/wqEzhGIEf9Y?si=-PccWPRl8-WdfM20" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/MU8meO1Tkow" title="Where to Put Your Beehives: Sun and Shade Planner" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🎭 Пользовательская история
 - Как пчеловод, планирующий расположение пасеки,
@@ -43,14 +43,14 @@ layout: products
 3. **Добавьте препятствия** - нажмите «Add Tree» или «Add Building», затем кликните на холст
 4. **Разместите ульи** - перетащите ульи в оптимальные позиции
 5. **Настройте летки** - выберите улей, затем перетащите синюю ручку поворота или используйте кнопки
-6. **Симулируйте солнце** - двигайте ползунок солнца или включите автоповорот
+6. **Симулируйте солнце** - солнце само движется по компасу. Перетащите его на любой час, нажмите, чтобы остановить или продолжить
 7. **Уточните схему** - меняйте размер и поворот препятствий за ручки
 
 #### 🎨 Визуальные элементы
 
 **Цвета ульев:**
 - **Жёлтый** - невыбранный улей
-- **Зелёный** - выбранный улей (видна ручка поворота)
+- **Оранжевый** - выбранный улей (видна ручка поворота)
 - **Синяя стрелка** - направление летка
 
 **Ручки препятствий:**
@@ -89,7 +89,7 @@ layout: products
 
 ### ✨ Советы
 
-💡 **Проверяйте разное время суток**: двигайте ползунок солнца, чтобы оценить тени утром, в полдень и вечером
+💡 **Проверяйте разное время суток**: перетаскивайте солнце на компасе, чтобы оценить тени утром, в полдень и вечером
 
 💡 **Поворачивайте малыми шагами**: используйте кнопки поворота для точной настройки на 15°
 

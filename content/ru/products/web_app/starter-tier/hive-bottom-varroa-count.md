@@ -7,7 +7,7 @@ layout: products
 Клещи варроа — паразитические вредители, ослабляющие медоносные пчёлиные семьи за счёт питания их гемолимфой. Регулярный мониторинг популяции варроа необходим для здоровья семьи. Традиционные методы подсчёта включают размещение белой липкой доски на дне улья и ручной подсчёт упавших клещей — трудоёмкий и подверженный ошибкам процесс.
 
 
-<iframe width="100%" height="400" src="https://www.youtube.com/embed/1ghYZX55LP0" title="YouTube видео" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/cFKiwvQbs4s" title="Count Varroa Mites on a Bottom Board Photo with AI" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🎯 Назначение
 Отслеживать уровень заражения варроа путём загрузки и анализа изображений нижнего летка улья. Приложение автоматически подсчитывает клещей варроа с помощью ИИ, устраняя ручной подсчёт и предоставляя точные исторические тренды.

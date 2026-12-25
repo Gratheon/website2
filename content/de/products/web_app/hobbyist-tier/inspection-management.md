@@ -12,15 +12,23 @@ status: complete
 - Der Nutzer hat als Imker eine manuelle Durchsicht durchgeführt und Fotos aufgenommen.
 - Er hat eine Beute mit Zargen angelegt und Rähmchenfotos hochgeladen.
 - Nach einiger Zeit, z. B. zwei Wochen, führt er eine weitere Durchsicht durch und möchte den alten Zustand speichern.
-- Der Nutzer klickt auf `Create Inspection`.
+- Der Nutzer klickt auf `Complete Inspection`.
   - Alle Beutendaten werden als zeitliche Momentaufnahme gespeichert.
-  - Als Zeitpunkt der Durchsicht wird das älteste **Erstellungsdatum der Rähmchenfotos** verwendet, nicht der aktuelle Zeitpunkt.
+  - Als Zeitpunkt wird das älteste **Erstellungsdatum der Rähmchenfotos** vorgeschlagen; er lässt sich vor dem Speichern ändern.
   - Dadurch kann auch eine zwei Wochen alte Durchsicht korrekt nachträglich angelegt werden.
 - Rähmchenfotos werden zusammen mit erkannten Objekten **entkoppelt bzw. geleert**.
 - Zellstatistiken der Rähmchen werden zurückgesetzt, damit neue Analysen sauber starten können. Siehe [Wabenzellen-Erkennung und -Verwaltung](../starter-tier/honeycomb-cell-detection-and-management/).
 - Die Rähmchen sind wieder leer und der Nutzer kann neue Fotos hochladen.
 - Die Meldung `Inspection created` wird angezeigt.
 - Ein Link zur Durchsichts-Zeitleiste wird neben dem Menü mit der Anzahl der Durchsichten angezeigt.
+
+## Mehrere Beuten an einem Tag
+
+- Die Seite **Inspections** im Menü zeigt ein Diagramm der bisherigen Durchsichten.
+- Auf **New inspection** klicken und die besuchten Beuten auswählen.
+- Mit **Choose photos** alle Fotos des Besuchs hinzufügen und einzelne oder mit **Select all** alle markieren.
+- Beute, Zarge und Rähmchen wählen und auf **Place selected photos** klicken.
+- **Upload photos** klicken, Datum prüfen und mit **Complete Inspection** abschließen.
 
 ## Durchsichten auflisten
 

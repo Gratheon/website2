@@ -1,20 +1,31 @@
 ---
-title: "♻️ Generación de códigos QR"
+title: "🔳 Generación de códigos QR"
 navTitle: Códigos QR
 layout: products
+status: complete
 ---
 
-La generación de códigos QR ayuda a acceder rápidamente a colmenas o vistas compartidas desde etiquetas físicas, tarros de miel u otros materiales impresos.
+### 🎯 Propósito
+Imprime una etiqueta QR para cada colmena y abre su ficha escaneándola con el teléfono. Así no tienes que buscar la colmena en la aplicación cuando todas las cajas se parecen.
 
-### Casos donde resulta útil
+### 🎬 Demo
 
-- Apicultores industriales con muchas colmenas que no usan una numeración sencilla o no quieren buscar manualmente cada registro en la aplicación.
-- Apicultores que desean imprimir un QR para pegarlo en la colmena o incluso en un tarro de miel.
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/hmvYLMA8VGc" title="QR Code Stickers for Your Beehives" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-### Solución sugerida
+### 🎓 Cómo usarlo
+1. Abre la colmena y haz clic en el pequeño botón QR junto a su número.
+2. La ventana **Hive QR sticker** muestra el código con el enlace a esa colmena.
+3. Haz clic en **Download sticker** para guardar una imagen PNG e imprimirla en cualquier impresora.
+4. Pega la etiqueta donde la tapa no la cubra. Una etiqueta resistente al agua dura más.
+5. Escanéala con la cámara del teléfono: se abre la página de la colmena, lista para notas y fotos.
 
-- Al generar una URL pública de una inspección o colmena, generar también una imagen de código QR descargable o imprimible.
-- Permitir incluir el nombre o número de la colmena dentro del diseño del QR.
-- Usar la URL pública como destino para abrir la [vista pública de colmena](public-beehive-view.md).
+### 💡 Casos de uso
+- **Muchas colmenas parecidas**: abre la ficha correcta sin recordar números.
+- **Ayudantes en el apiario**: quienes trabajan con tu cuenta encuentran la misma colmena.
 
-![](/products/web_app/free-tier/img/screenshot-2025-04-21-at-04-15-46.png)
+### 🔐 Privacidad
+El código solo contiene un enlace. Quien no haya iniciado sesión en tu cuenta verá la página de acceso. Para enseñar una colmena a otras personas, [comparte una inspección](public-beehive-view.md).
+
+### 🔗 Funciones relacionadas
+- [Vista pública de colmena](public-beehive-view.md)
+- [Gestión de colmenas](hive-management.md)

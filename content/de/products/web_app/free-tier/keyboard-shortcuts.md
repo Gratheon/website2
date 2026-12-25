@@ -10,6 +10,8 @@ Tastaturkürzel ermöglichen schnelle Navigation und Bedienung in der Gratheon W
 
 Tastaturunterstützung ist zugleich eine Barrierefreiheitsfunktion für Nutzer mit Tastaturen, Switch-Geräten, Screenreadern oder anderen assistiven Technologien.
 
+<!--VIDEO-->
+
 ### 🎭 Nutzergeschichte
 - Als Imker am Laptop, Tablet-Keyboard oder mit assistiver Technologie
 - möchte ich häufige Bildschirme über einheitliche Tastenkombinationen bedienen,
@@ -40,15 +42,15 @@ Tastaturunterstützung ist zugleich eine Barrierefreiheitsfunktion für Nutzer m
 | --- | --- | --- |
 | Tabellenansicht | Pfeil hoch/runter | Vorherige oder nächste Beute auswählen. |
 | Kartenansicht | Pfeiltasten | Visuell zwischen Beutenkarten wechseln. |
-| Beutenübersicht | `H` | Zur Hauptliste zurückkehren. |
+| Bienenstandliste | `Enter` | Ausgewählte Beute öffnen. |
 
 ### 📦 Beutendetails und Struktur
 
 | Bereich | Kürzel | Verhalten |
 | --- | --- | --- |
-| Beutendetails | `H` | Zur Beutenliste zurück. |
-| Beutendetails | `A` | Zum aktuellen Bienenstand zurück. |
-| Beutendetails | `E` | Hauptinformationen bearbeiten, wenn erlaubt. |
+| Beutendetails | `Ctrl + H` / `⌘ + H` | Zur Beutenliste zurück. |
+| Beutendetails | `Ctrl + A` / `⌘ + A` | Zum aktuellen Bienenstand zurück. |
+| Beutendetails | `Ctrl + E` / `⌘ + E` | Hauptinformationen bearbeiten, wenn erlaubt. |
 | Struktur | Pfeil hoch/runter | Zwischen Zargen wechseln. |
 | Struktur | Pfeil links/rechts | Zwischen Rähmchen in der Zarge wechseln. |
 | Struktur | Backspace | Entfernen einer Zarge bestätigen. |
@@ -58,14 +60,14 @@ Tastaturunterstützung ist zugleich eine Barrierefreiheitsfunktion für Nutzer m
 
 | Bereich | Kürzel | Verhalten |
 | --- | --- | --- |
-| Canvas | `F` | Freihandzeichnen aktivieren. |
-| Canvas | `C` | Zellpinsel aktivieren. |
-| Canvas | `X` | Zellenradierer aktivieren. |
-| Canvas | `N`, `Y`, `P`, `G`, `B` | Zellklassen wie Nektar, Honig, Pollen, Eier oder Brut auswählen. |
+| Canvas | `Shift + F` | Freihandzeichnen aktivieren. |
+| Canvas | `Shift + C` | Zellpinsel aktivieren. |
+| Canvas | `Shift + X` | Zellenradierer aktivieren. |
+| Canvas | `Shift + N`, `Shift + Y`, `Shift + P`, `Shift + G`, `Shift + B` | Zellklassen wie Nektar, Honig, Pollen, Eier oder Brut auswählen. |
 
 ### 🔗 Verwandte Funktionen
 - [Rähmchenseiten verwalten](/de/products/web_app/free-tier/frame-side-management/)
 - [Zeichnen auf dem Bild](/de/products/web_app/starter-tier/drawing-on-canvas/)
 
 ---
-**Zuletzt aktualisiert**: 5. Dezember 2025
+**Zuletzt aktualisiert**: 25. Dezember 2026

@@ -8,6 +8,10 @@ layout: products
 ### 🎯 Zweck
 Die Funktion zum Teilen eines Volkes hilft, eine reale Ablegerbildung oder Schwarmverhinderung digital korrekt abzubilden. Aus einer bestehenden Beute entsteht ein neuer Datensatz mit eigenem Verlauf.
 
+### 🎬 Demo
+
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/WExUYtUmPRE" title="How to Split a Bee Colony and Keep Its Records" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ### 🎭 Nutzergeschichte
 - Als Imker
 - möchte ich ein Volk in der App teilen,
@@ -21,11 +25,11 @@ Die Funktion zum Teilen eines Volkes hilft, eine reale Ablegerbildung oder Schwa
 
 ### 🧭 Typischer Ablauf
 1. Ausgangsbeute öffnen.
-2. „Volk teilen“ wählen.
-3. Zielbeute oder neuen Beutendatensatz anlegen.
-4. Übertragene Rähmchen, Zargen, Bienenmasse und Königinnenstatus dokumentieren.
-5. Datum, Grund und Notizen zur Teilung speichern.
-6. Beide Völker in späteren Durchsichten separat verfolgen.
+2. Im Menü „…“ neben **Edit** den Punkt **Split Colony** wählen.
+3. Über die Königin entscheiden: neue Königin, alte Königin mitnehmen oder vorerst ohne Königin.
+4. 1–10 Rähmchen auswählen, die umziehen (beide Seiten sind als Vorschaubild zu sehen).
+5. Mit **Split Colony** bestätigen: Die neue Beute wird angelegt, Fotos und Zählungen ziehen mit den Rähmchen um.
+6. Der neuen Beute über **Edit** eine Nummer geben. Der Änderungsverlauf beider Beuten verlinkt sie miteinander.
 
 ### 💡 Anwendungsfälle
 - Schwarmstimmung reduzieren.

@@ -7,6 +7,10 @@ layout: products
 ### 🎯 Purpose
 Merge two colonies into one stronger hive while keeping complete digital records. Perfect for strengthening weak colonies before winter, managing queen genetics, or consolidating your apiary.
 
+### 🎬 Demo
+
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/jWNn0kmUMXc" title="How to Join Two Bee Colonies in the App" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ### 🎭 User Story
 - As a beekeeper managing multiple colonies
 - I want to merge two hives together with full control over queen management
@@ -17,7 +21,7 @@ Merge two colonies into one stronger hive while keeping complete digital records
 - **Queen Control**: Choose which queen survives - both queens, target queen, or source queen
 - **Smart Automation**: System automatically handles box movement and structural elements
 - **Complete History**: Track all merges with dates, types, and clickable links between hives
-- **Easy Navigation**: Merged hives stay visible with clear status indicators
+- **Easy Navigation**: The target hive keeps a link to the merged hive in its change history
 - **Data Preservation**: All box data, frames, and inspection history maintained
 
 ### 💡 Common Scenarios
@@ -35,7 +39,7 @@ Reduce hive count before moving to a new location or scaling down operations. Co
 
 #### 1. Open the Merge Dialog
 1. Navigate to the hive you want to merge (source hive)
-2. Click **"Join Colony"** button
+2. Open the **"…"** menu next to **Edit** and choose **Join Colony**
 3. Modal opens showing your current hive on the left
 
 #### 2. Select Target Hive
@@ -67,8 +71,8 @@ Click the toggle button between hive panels to select:
 4. You're redirected to the merged target hive
 
 #### 5. View Results
-- **Source hive**: Marked as "merged", grayed out in apiary list, shows link to target
-- **Target hive**: Active with all boxes combined, shows merge history with dates
+- **Source hive**: Marked as "merged" and no longer shown in the apiary list. Its page stays available and links to the target
+- **Target hive**: Active with all boxes combined, its change history links to the merged hive
 - All inspection and frame data preserved in both hives
 
 ### ⚙️ What Happens Behind the Scenes
@@ -82,7 +86,7 @@ The system intelligently handles the merge:
 
 
 ---
-**Last Updated**: December 5, 2025
+**Last Updated**: December 25, 2026
 
 ### ⚠️ Important Considerations
 
@@ -185,9 +189,8 @@ The digital merge in the app represents the logistics. Physical colony merge req
 - Other boxes should move to target
 
 **Can't find merged hive:**
-- Merged hives appear grayed out in apiary list
-- Use search or filter by status
-- Check target hive's "Merged from" section for link
+- Merged hives are not shown in the apiary list
+- Open the target hive and follow the link in its **Change history**
 
 ### 📚 Technical Resources
 

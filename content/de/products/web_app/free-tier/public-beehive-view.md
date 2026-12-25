@@ -1,41 +1,32 @@
 ---
-title: ♻️ Öffentliche Beutenansicht
+title: "♻️ Öffentliche Beutenansicht"
 navTitle: Öffentliche Ansicht
 layout: products
-status: in-progress
+status: complete
 ---
 
 ### 🎯 Zweck
-Eine öffentliche Beutenansicht erlaubt es, ausgewählte Beuteninformationen per Link zu teilen, ohne dass Betrachter ein Gratheon-Konto benötigen. Das unterstützt Beratung, Ausbildung, Marketing und Wachstumsschleifen.
+Zeigen Sie eine Beute mit einem einzigen Link Ihrem Mentor, Freunden oder Kunden. Sie sehen eine abgeschlossene Durchsicht ohne Gratheon-Konto und können nichts ändern.
 
-### 🎭 Nutzergeschichte
-- Als Imker
-- möchte ich eine Beute oder eine Durchsicht über einen öffentlichen Link teilen,
-- damit Kollegen, Kunden, Mentoren oder die Imker-Community Feedback geben können.
+### 🎬 Demo
 
-### 💡 Typische Inhalte
-Eine öffentliche Ansicht kann je nach Freigabe enthalten:
-- Beutenname und optionaler Standort,
-- ausgewählte Rähmchenfotos,
-- Durchsichtsnotizen,
-- freigegebene Messwerte oder Fluglochvideo,
-- QR-Code oder Kurzlink für den Zugriff vor Ort.
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/jP8fp_zoR0c" title="Share a Beehive Inspection with One Link" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-### 🧭 Vorgeschlagener Ablauf
-1. Besitzer öffnet eine Beute oder Durchsicht.
-2. App erzeugt eine öffentliche URL mit begrenztem Datensatz.
-3. Optional wird ein QR-Code für Etiketten oder Beutenmarkierung erzeugt.
-4. Besucher öffnen den Link ohne Anmeldung.
-5. Angemeldete Besitzer werden bei eigener Beute zurück in die Bearbeitungsansicht geleitet.
+### 🎓 Verwendung
+1. Beute öffnen und zum Tab **Inspections** wechseln. Mindestens eine abgeschlossene Durchsicht ist nötig.
+2. Durchsicht auswählen und auf **Share** klicken.
+3. Der Link wird erzeugt und in die Zwischenablage kopiert. Fügen Sie ihn in einen Chat oder eine E-Mail ein.
 
-### 📹 Demo
-<iframe width="100%" height="500" src="https://www.youtube.com/embed/AtnfPhO6s-4" title="Sharing beehive view" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+### 👀 Was andere sehen
+- Beutennummer, Königin und Datum der Durchsicht
+- Anteile von Brut, Honig, Pollen und anderen Zellen
+- Zargen und Rähmchen mit Fotos, die sich vergrößern lassen
 
-### 🔐 Datenschutz
-- Standortdaten sollten nur geteilt werden, wenn der Nutzer sie ausdrücklich freigibt.
-- Private Notizen, Kontaktdaten und nicht freigegebene Bilder bleiben verborgen.
-- Öffentliche Links sollten widerrufbar sein.
+Die Seite ist schreibgeschützt und zeigt nur diese Durchsicht, nicht Ihre anderen Beuten.
+
+### 🔐 Freigabe beenden
+Im Menü **API tokens** öffnen, den Link unter **Shared links** suchen und auf **Revoke** klicken. Er funktioniert sofort nicht mehr.
 
 ### 🔗 Verwandte Funktionen
+- [Durchsichtsverwaltung](/de/products/web_app/hobbyist-tier/inspection-management/)
 - [QR-Code-Generierung](/de/products/web_app/free-tier/qr-code-generation/)
-- [Übertragung des Beuteneigentums](/de/products/web_app/free-tier/hive-ownership-transfer/)

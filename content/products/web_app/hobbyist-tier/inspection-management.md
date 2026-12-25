@@ -14,9 +14,9 @@ Related future idea: [Inspection mode](../future-ideas/hobbyist-tier-ideas/inspe
 - User as beekeeper did manual beehive inspection and took the photos
 - User has created a hive with boxes and uploaded frame photos
 - For a while (2 weeks) he did nothing. Now he did another inspection and now he needs to store old state
-- User clicks `Create Inspection`
+- User clicks `Complete Inspection`
     - All of the hive data is stored as a snapshot in time
-    - TIME of the inspection is taken from the oldest frame **photo creation time**, not current time
+    - The date is prefilled from the oldest frame **photo creation time**, and the user can change it before saving
     - Thus an inspection that is 2 week old is created
 - Frame photos are **unlinked/cleared** along with detected objects
 - Frame cell statistics is cleared ([Honeycomb cell detection & management](../starter-tier/honeycomb-cell-detection-and-management.md))
@@ -24,6 +24,14 @@ Related future idea: [Inspection mode](../future-ideas/hobbyist-tier-ideas/inspe
 - A message `Inspection created` is shown
 - Inspection timeline link is shown near the menu with amount of inspections
 
+
+## Inspecting several hives in one day
+
+- The **Inspections** page in the menu shows a chart of your past inspections
+- Click **New inspection** and select the hives you visited
+- Click **Choose photos** to add photos from the whole visit, then select some or use **Select all**
+- Pick a hive, box and frame, and click **Place selected photos**
+- Click **Upload photos**, check the date and finish with **Complete Inspection**
 
 ## Listing inspections
 

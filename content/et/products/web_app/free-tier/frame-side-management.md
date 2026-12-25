@@ -13,10 +13,10 @@ Vaata üleslaaditud raamifotosid suurendatult, lülita tehisaru tuvastuskihte si
 - et hinnata hauet, mesilaste hulka ja võimalikke probleeme täpsemalt.
 
 ### 🚀 Peamised eelised
-- **Nutisuurendus**: kiire eelvaade ja kuni 20× suum detailseks kontrolliks.
-- **Tuvastuste kihid**: näita või peida mesilased, kärjerakud, emad ja kahjurid.
+- **Nutisuurendus**: kiire eelvaade ja suumimine hiirerattaga detailseks kontrolliks.
+- **Tuvastuste kihid**: näita või peida kärjerakud, töömesilased, lesed, emad ja varroalestad.
 - **Joonistamine ja annotatsioonid**: märgi probleemkohad hiire, puuteekraani või iPad Penciliga.
-- **Mitme tuvastuse vaade**: külgpaneel näitab arve ja asukohti.
+- **Arvud foto kohal**: näed, mitu objekti igast liigist sellel küljel leiti.
 - **Progressiivne laadimine**: pilt avaneb kiiresti ja suurem versioon laaditakse suumimisel.
 - **Raami küljed eraldi**: vasak ja parem pool on eraldi hallatavad.
 
@@ -29,16 +29,16 @@ Suurenda kaanetatud haudme alasid, et hinnata auklikku mustrit või haigusriski.
 Kui ema on raskesti leitav, lülita sisse ema tuvastuskiht ja kontrolli soovitust käsitsi.
 
 **Kahjurite ülevaatus**
-Vaata üle varroa-, sipelga- või mardikatuvastused, kinnita õiged leiud ja märgi need joonistusega.
+Vaata üle tehisaru leitud varroalestad, suurenda kahtlast kohta ja märgi see joonistusega.
 
 ### 🎓 Kuidas kasutada
 1. Ava mesila → taru → korpus → raam.
-2. Vali **vasak** või **parem** raami külg.
+2. Vali raami külg, klõpsates vasaku või parema külje pisipildil.
 3. Üleslaaditud pildi analüüsi tulemused kuvatakse automaatselt.
-4. Suurenda hiireratta või puuteliigutusega.
-5. Lülita külgpaneelis tuvastustüüpe sisse-välja.
-6. Kasuta pliiatsitööriista huvipakkuvate kohtade märkimiseks.
-7. Võta viimane joon tagasi või puhasta kõik märkmed.
+4. Suurenda hiireratta või puuteliigutusega, liiguta fotot parema hiirenupu või kahe sõrmega.
+5. Lülita tuvastuskihte sisse-välja foto kohal olevate märkeruutudega.
+6. Vali **Edit canvas** → **Free draw** ja märgi huvipakkuvad kohad.
+7. Võta viimane joon tagasi (**Undo stroke**) või puhasta joonistus (**Clear drawing**).
 
 ### 📹 Demo
 
@@ -50,4 +50,4 @@ Vaata üle varroa-, sipelga- või mardikatuvastused, kinnita õiged leiud ja mä
 - [🐝 Kärjerakkude tuvastamine ja haldus](../starter-tier/honeycomb-cell-detection-and-management.md)
 
 ---
-**Viimati uuendatud**: 5. detsember 2025
+**Viimati uuendatud**: 25. detsember 2026

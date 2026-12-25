@@ -4,16 +4,28 @@ layout: products
 status: complete
 ---
 
-Для growth loops и маркетинга пользователям нужна возможность делиться просмотром своего улья с другими людьми.
+### 🎯 Назначение
+Покажите улей наставнику, другу или покупателю одной ссылкой. Они увидят завершённый осмотр без аккаунта Gratheon и не смогут ничего изменить.
 
-### Предлагаемое решение
+### 🎬 Демо
 
-- Если пользователь авторизован и это его улей, перенаправлять его в режим редактирования улья.
-  - Это нужно для случая, когда пчеловод в поле использует [печать и сканирование QR-кода](qr-code-generation.md), чтобы открыть улей по наклейке.
-- Создать новый режим просмотра без обязательного входа, аналогичный экрану Login.
-- Показывать в нём:
-  - фотографии рамок;
-  - местоположение, если это разрешено через [совместное использование позиции пасеки](../future-ideas/hobbyist-tier-ideas/apiary-position-sharing.md);
-  - видеопоток, если он доступен.
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/jP8fp_zoR0c" title="Share a Beehive Inspection with One Link" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-<iframe width="100%" height="500" src="https://www.youtube.com/embed/AtnfPhO6s-4" title="Sharing beehive view" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+### 🎓 Как пользоваться
+1. Откройте улей и перейдите на вкладку **Inspections**. Нужен хотя бы один завершённый осмотр.
+2. Выберите осмотр и нажмите **Share**.
+3. Ссылка создастся и скопируется в буфер обмена. Вставьте её в чат или письмо.
+
+### 👀 Что видят другие
+- номер улья, матку и дату осмотра;
+- сколько в улье было расплода, мёда, пыльцы и других ячеек;
+- корпуса и рамки с фотографиями, которые открываются крупно.
+
+Страница доступна только для чтения и показывает лишь этот осмотр, а не другие ваши ульи.
+
+### 🔐 Как закрыть доступ
+Откройте в меню **API tokens**, найдите ссылку в разделе **Shared links** и нажмите **Revoke**. Она сразу перестанет работать.
+
+### 🔗 Связанные функции
+- [Управление осмотрами](../hobbyist-tier/inspection-management.md)
+- [🔳 Генерация QR-кодов](qr-code-generation.md)

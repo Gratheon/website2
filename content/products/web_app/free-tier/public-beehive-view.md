@@ -1,21 +1,31 @@
 ---
 title: "♻️ Public beehive view"
+layout: products
+status: complete
 ---
 
-For [Growth loops](https://www.notion.so/Growth-loops-ee0adfb601b5474393fc412a7cc5837d?pvs=21) and marketing, we need users to be able to share their beehive view with others
+### 🎯 Purpose
+Show a hive to a mentor, a friend or a customer with one link. They see a completed inspection without a Gratheon account and can't change anything.
 
+### 🎬 Demo
 
-### Suggested solution
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/jP8fp_zoR0c" title="Share a Beehive Inspection with One Link" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-- If user is logged in and it is user’s beehive, then redirect user to hive edit view
-    - This is needed for a case when user is out in the field and uses [QR-code printing & scanning](https://www.notion.so/QR-code-printing-scanning-8a3c2b281f4e4d4c907e01f7ecc1f3fa?pvs=21) feature to access beehive from a sticker
-- Create new view that does not need user to be logged in, similar to Login view
-- Include info in there:
-    - frames photos
-    - location if allowed by [Apiary position sharing](../future-ideas/hobbyist-tier-ideas/apiary-position-sharing.md)
-    - video stream if its available
+### 🎓 How to Use
+1. Open the hive and go to its **Inspections** tab. You need at least one completed inspection.
+2. Select the inspection and click **Share**.
+3. The link is created and copied to your clipboard. Paste it into any chat or email.
 
+### 👀 What Others See
+- Hive number, queen, and the date of the inspection
+- How much brood, honey, pollen and other cells the hive had
+- Boxes and frames, with frame photos that open in full size
 
+The page is read-only. It shows this inspection only, not your other hives.
 
+### 🔐 Stop Sharing
+Open **API tokens** in the menu, find the link under **Shared links** and click **Revoke**. The link stops working right away.
 
-<iframe width="100%" height="500" src="https://www.youtube.com/embed/AtnfPhO6s-4" title="Sharing beehive view" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+### 🔗 Related Features
+- [🔎 Inspection management](../hobbyist-tier/inspection-management.md)
+- [🔳 QR code generation](qr-code-generation.md)

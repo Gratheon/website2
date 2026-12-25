@@ -1,32 +1,30 @@
 ---
-title: ♻️ QR-Code-Generierung
+title: "🔳 QR-Code-Generierung"
 navTitle: QR-Codes
 layout: products
-status: in-progress
+status: complete
 ---
 
 ### 🎯 Zweck
-QR-Codes helfen, eine physische Beute, ein Honigglas oder eine öffentliche Beutenansicht schnell mit dem passenden digitalen Datensatz zu verbinden.
+Drucken Sie für jede Beute einen QR-Aufkleber und öffnen Sie den passenden Datensatz durch Scannen mit dem Handy. So entfällt die Suche in der App, wenn alle Beuten gleich aussehen.
 
-### 🎭 Nutzergeschichte
-- Als Imker mit vielen Beuten
-- möchte ich QR-Codes erzeugen und ausdrucken,
-- damit ich im Feld schnell die richtige Beute öffne oder eine öffentliche Ansicht teilen kann.
+### 🎬 Demo
+
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/hmvYLMA8VGc" title="QR Code Stickers for Your Beehives" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+### 🎓 Verwendung
+1. Beute öffnen und auf die kleine QR-Schaltfläche neben der Nummer klicken.
+2. Das Fenster **Hive QR sticker** zeigt den Code mit dem Link zu genau dieser Beute.
+3. Mit **Download sticker** ein PNG-Bild speichern und auf einem beliebigen Drucker ausdrucken.
+4. Den Aufkleber dort anbringen, wo ihn der Deckel nicht verdeckt. Wetterfeste Etiketten halten länger.
+5. Mit der Handykamera scannen: Die Seite der Beute öffnet sich, bereit für Notizen und Fotos.
 
 ### 💡 Anwendungsfälle
-- **Beutenetiketten**: Code an der Beute scannen und direkt den Beutendatensatz öffnen.
-- **Öffentliche Ansicht**: Besucher oder Kunden scannen den Code und sehen freigegebene Informationen.
-- **Honigglas-Marketing**: Ein QR-Code kann auf eine Geschichte zur Herkunft oder zum Bienenstand verweisen.
-- **Große Bienenstände**: Bei vielen ähnlich aussehenden Beuten reduziert ein Code Suchaufwand und Verwechslungen.
+- **Viele ähnliche Beuten**: den richtigen Datensatz öffnen, ohne sich Nummern zu merken.
+- **Helfer am Bienenstand**: Alle, die mit Ihrem Konto arbeiten, finden dieselbe Beute.
 
-### 🧭 Vorgeschlagene Lösung
-- Beim Erzeugen einer öffentlichen Beuten- oder Durchsichts-URL wird zusätzlich ein QR-Code erstellt.
-- Der Code kann als Bild gespeichert oder gedruckt werden.
-- Optional werden Beutenname, Nummer oder Farbe in das Etikett integriert.
-- Der Link kann auf die [öffentliche Beutenansicht](/de/products/web_app/free-tier/public-beehive-view/) zeigen.
-
-### 📎 Asset-Wiederverwendung
-Falls Screenshots oder Beispiele benötigt werden, sollen sie aus den gemeinsamen englischen Produkt-Assets referenziert werden, z. B. `/products/web_app/free-tier/img/...`, statt sie in den deutschen Ordner zu kopieren.
+### 🔐 Datenschutz
+Der Code enthält nur einen Link. Wer nicht in Ihrem Konto angemeldet ist, sieht die Anmeldeseite. Um eine Beute anderen zu zeigen, [teilen Sie eine Durchsicht](/de/products/web_app/free-tier/public-beehive-view/).
 
 ### 🔗 Verwandte Funktionen
 - [Öffentliche Beutenansicht](/de/products/web_app/free-tier/public-beehive-view/)

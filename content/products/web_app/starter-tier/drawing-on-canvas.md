@@ -4,9 +4,18 @@ layout: products
 status: complete
 ---
 
+<!--VIDEO-->
+
 ## User story
 
-- User opens uploaded frame side photo from [Frame side management](../free-tier/frame-side-management.md)
-- User can use mouse or iPad pencil to draw on top of the photo
-- User can click undo to clear last drawn line
-- User can clear entire drawing by clicking on relevant button
+As a beekeeper, I want to mark spots right on a frame photo, so that I find them again on my next visit.
+
+## How to use
+
+1. Open an uploaded photo in [Frame side management](../free-tier/frame-side-management.md) and click **Edit canvas**
+2. Choose **Free draw** and draw with a mouse, a finger or a stylus such as iPad Pencil
+3. Zoom in for small details, the drawing stays in place
+4. Remove the last line with **Undo stroke** or `Ctrl + Z` / `⌘ + Z`
+5. Remove everything with **Clear drawing**
+
+The drawing is saved with the photo, and you also see it on the frame in the hive view. The original photo is not changed.

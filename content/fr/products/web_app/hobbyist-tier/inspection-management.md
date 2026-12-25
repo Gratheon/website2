@@ -14,15 +14,23 @@ Idée future liée : [mode inspection](/products/web_app/future-ideas/hobbyist-t
 - L’apiculteur réalise une inspection manuelle de la ruche et prend des photos.
 - Une ruche existe déjà dans l’application avec ses sections, cadres et photos téléversées.
 - Après un délai, par exemple deux semaines, l’apiculteur fait une nouvelle inspection et doit conserver l’ancien état.
-- Il clique sur `Créer une inspection`.
+- Il clique sur `Complete Inspection`.
   - Toutes les données de la ruche sont sauvegardées comme un instantané daté.
-  - La date de l’inspection est prise depuis la date de création de la plus ancienne photo de cadre, pas forcément depuis l’heure actuelle.
+  - La date est proposée d’après la plus ancienne photo de cadre et peut être modifiée avant l’enregistrement.
   - Cela permet d’enregistrer correctement une inspection faite plusieurs jours ou semaines auparavant.
 - Les photos de cadres actives sont dissociées ou nettoyées avec les objets détectés.
 - Les statistiques de cellules sont remises à zéro pour permettre un nouveau téléversement de photos.
 - Les cadres redeviennent vides et l’utilisateur peut ajouter les images de la nouvelle visite.
-- Le message `Inspection créée` est affiché.
+- Le message `Inspection created` est affiché.
 - Un lien vers la chronologie des inspections apparaît près du menu avec le nombre d’inspections conservées.
+
+## Plusieurs ruches en une journée
+
+- La page **Inspections** du menu affiche un graphique des inspections passées.
+- Cliquer sur **New inspection** et sélectionner les ruches visitées.
+- Avec **Choose photos**, ajouter les photos de toute la visite, puis en cocher certaines ou toutes avec **Select all**.
+- Choisir la ruche, la section et le cadre, puis cliquer sur **Place selected photos**.
+- Cliquer sur **Upload photos**, vérifier la date et terminer avec **Complete Inspection**.
 
 ## Lister les inspections
 

@@ -13,11 +13,19 @@ Seotud tulevikuidee: [ülevaatusrežiim](/products/web_app/future-ideas/hobbyist
 - Mesinik tegi käsitsi taru ülevaatuse ja pildistas raamid.
 - Taru, korpused ja raamid on rakenduses olemas ning raamifotod on üles laaditud.
 - Mõne aja pärast tehakse uus ülevaatus ja vana seis tuleb säilitada.
-- Kasutaja vajutab **Loo ülevaatus**.
+- Kasutaja vajutab **Complete Inspection**.
   - Taru kogu seis salvestatakse ajas fikseeritud hetkepildina.
-  - Ülevaatuse ajaks võetakse kõige vanema raamifoto loomise aeg, mitte nupu vajutamise hetk.
+  - Ülevaatuse ajaks pakutakse kõige vanema raamifoto loomise aeg, mida saab enne salvestamist muuta.
   - Raamifotod, tuvastused ja raku-statistika eemaldatakse aktiivsest vaatest, et uued fotod saaksid tulla uue ülevaatusena.
-  - Kasutaja näeb teadet „Ülevaatus loodud“.
+  - Kasutaja näeb teadet `Inspection created`.
+
+## Mitu taru ühel päeval
+
+- Menüü leht **Inspections** näitab varasemate ülevaatuste graafikut.
+- Klõpsa **New inspection** ja vali külastatud tarud.
+- Lisa nupuga **Choose photos** kogu külastuse fotod ja märgi mõned või **Select all** abil kõik.
+- Vali taru, korpus ja raam ning klõpsa **Place selected photos**.
+- Klõpsa **Upload photos**, kontrolli kuupäeva ja lõpeta nupuga **Complete Inspection**.
 
 ## Ülevaatuste nimekiri
 

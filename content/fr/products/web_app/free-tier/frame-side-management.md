@@ -17,10 +17,10 @@ Afficher et examiner les photos de cadres téléversées avec une interface qui 
 
 ### 🚀 Bénéfices clés
 
-- **Zoom intelligent** : commencer par une prévisualisation légère, puis zoomer jusqu’à 20× pour examiner les détails.
-- **Couches de détection** : afficher ou masquer les abeilles, cellules, reines et parasites détectés par IA.
+- **Zoom intelligent** : commencer par une prévisualisation légère, puis zoomer avec la molette pour examiner les détails.
+- **Couches de détection** : afficher ou masquer les cellules, ouvrières, mâles, reines et varroas détectés par IA.
 - **Dessin et annotations** : marquer des zones d’intérêt avec une souris, un écran tactile ou un Apple Pencil.
-- **Vue multi-détections** : consulter les quantités et positions des objets détectés dans un panneau latéral.
+- **Comptages au-dessus de la photo** : voir combien d’objets de chaque type ont été trouvés sur ce côté.
 - **Chargement progressif** : charger rapidement l’image initiale et utiliser une version plus détaillée au zoom.
 - **Gestion par côté** : gérer séparément les côtés gauche et droit de chaque cadre.
 
@@ -36,7 +36,7 @@ Si la reine est difficile à trouver, activer la détection de reine pour voir l
 
 **Revue des parasites**
 
-Examiner les varroas ou autres nuisibles signalés par l’IA. Zoomer sur les détections suspectes pour les confirmer ou les ignorer, puis entourer les observations utiles.
+Examiner les varroas signalés par l’IA. Zoomer sur chaque marque pour la vérifier, puis entourer les observations utiles.
 
 **Comparer les deux côtés d’un cadre**
 
@@ -45,24 +45,22 @@ Examiner les varroas ou autres nuisibles signalés par l’IA. Zoomer sur les d�
 ### 🎓 Utilisation
 
 1. **Aller au cadre** : sélectionner rucher → ruche → section → cadre.
-2. **Choisir un côté** : cliquer sur « Gauche » ou « Droite » pour afficher la photo correspondante.
+2. **Choisir un côté** : cliquer sur la miniature du côté gauche ou droit.
 3. **Voir les détections** : les résultats IA apparaissent lorsqu’ils sont disponibles.
-4. **Zoomer** : utiliser la molette de la souris ou le geste de pincement.
-5. **Activer les couches** : choisir les types de détection dans le panneau latéral.
-6. **Dessiner des annotations** : utiliser l’outil crayon pour marquer les zones d’intérêt.
-7. **Annuler ou effacer** : supprimer le dernier tracé ou nettoyer toutes les annotations.
+4. **Zoomer et déplacer** : zoomer avec la molette ou le geste de pincement, déplacer la photo avec le bouton droit de la souris ou deux doigts.
+5. **Activer les couches** : utiliser les cases à cocher au-dessus de la photo.
+6. **Dessiner des annotations** : cliquer sur **Edit canvas** → **Free draw** et marquer les zones d’intérêt.
+7. **Annuler ou effacer** : utiliser **Undo stroke** ou **Clear drawing**.
 
 #### 🖼️ Options de détection
 
 Les couches peuvent inclure :
 
 - 🐝 abeilles ouvrières ;
+- 🐝 mâles ;
 - 👑 reines ;
 - 🥚 cellules du rayon : couvain, miel, pollen, vides ;
-- 👸 cellules royales ;
-- 🔴 varroas ;
-- 🪲 petits coléoptères de la ruche ;
-- 🐜 fourmis.
+- 🔴 varroas.
 
 ### 📹 Démo
 
@@ -77,10 +75,10 @@ Les couches peuvent inclure :
 
 ### 🎨 Fonctions visuelles
 
-- Boîtes de détection colorées par type.
-- Badges de comptage mis à jour selon les couches visibles.
+- Marques de détection colorées par type.
+- Comptages affichés à côté de chaque couche, au-dessus de la photo.
 - Contraste élevé pour faciliter l’examen sur le terrain.
 - Transitions fluides pendant le zoom et le déplacement.
 
 ---
-**Dernière mise à jour** : 5 décembre 2025
+**Dernière mise à jour** : 25 décembre 2026

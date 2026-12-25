@@ -52,6 +52,12 @@ Selon l’architecture actuelle de Gratheon :
 4. Créer des instantanés d’inspection pour préserver l’état dans le temps.
 5. Comparer les inspections anciennes et récentes pour suivre les ressources et le couvain.
 
+### ✏️ Corriger le résultat
+L’IA ne marque que les cellules visibles. Celles cachées sous les abeilles restent sans marque, les chiffres sont donc une ébauche :
+1. Cliquer sur **Edit canvas** et choisir le type de cellule.
+2. Régler la taille du pinceau et peindre les cellules, ou retirer les erreurs avec **Eraser**.
+3. Cliquer sur **Save cell edits** pour mettre à jour les pourcentages.
+
 ### 🔗 Fonctions liées
 
 - [🖼️ Gestion des côtés de cadre](/fr/products/web_app/free-tier/frame-side-management/)

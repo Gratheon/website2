@@ -7,7 +7,7 @@ Ladu aitab mesinikul jälgida, mitu tarusektsiooni, raami ja muud osa on varus n
 
 ## Demo
 
-<iframe width="100%" height="400" src="https://www.youtube.com/embed/ECsrHd_EZwE" title="Warehouse inventory management demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/AuBYnbWJjPs" title="Beekeeping Inventory: Count Boxes and Frames" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ## Ülevaade
 
@@ -18,13 +18,13 @@ Lao vaade annab jooksva ülevaate:
 - raamidest sektsioonitüübi ja süsteemi lõikes;
 - taru osadest, näiteks põhjadest, katustest ja söötjatest.
 
-Arve saab muuta käsitsi või sünkroonida automaatselt aktiivsete tarude struktuurist.
+Arve saab muuta käsitsi. Raamide arv võib ka **automaatselt järgida aktiivseid tarusid**: tarusse lisatud raamid arvatakse laost maha ja valikuga **To warehouse** eemaldatud raamid lähevad lattu tagasi. Korpuste ja osade arvu muudetakse käsitsi.
 
 ## Funktsioonid
 
 - **Mitme süsteemi tugi**: eraldi arvestus erinevate tarustandardite jaoks.
 - **Sektsioonide ja raamide maatriks**: näitab varu tüübi ja süsteemi kaupa.
-- **Automaatne sünkroonimine**: taru struktuuri muudatused vähendavad või suurendavad laoseisu.
+- **Automaatne sünkroonimine**: raamide laoseis järgib raame, mida lisad tarudesse või tagastad lattu.
 - **Visuaalne varuindikaator**: ruudustik annab kiire ülevaate kogusest.
 - **Käsitsi muutmine**: suurenda, vähenda või sisesta täpne arv.
 - **[Meekorje](/products/web_app/hobbyist-tier/honey-harvests/)**: võetud raamid ja korpused lähevad lattu ning iga taru meesaak salvestatakse.

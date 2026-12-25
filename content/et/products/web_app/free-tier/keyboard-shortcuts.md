@@ -9,6 +9,8 @@ Gratheoni veebirakendus toetab klaviatuuriga navigeerimist ja toiminguid, et mes
 
 Klaviatuuritugi on ka ligipääsetavuse osa: see aitab kasutajaid, kes kasutavad klaviatuuri, lülitiseadmeid, ekraanilugejaid või muid abivahendeid.
 
+<!--VIDEO-->
+
 ### 🎭 Kasutajalugu
 - Mesiniku jaoks, kes haldab kirjeid sülearvuti, tahvliklaviatuuri või abitehnoloogiaga,
 - soovin, et põhilised vaated reageeriksid leitavatele klaviatuurikäskudele,
@@ -31,11 +33,12 @@ Klaviatuuritugi on ka ligipääsetavuse osa: see aitab kasutajaid, kes kasutavad
 | Kõik vaated | `Ctrl + M` | Lülitab vasakmenüü sisse-välja. |
 | Kõik vaated | `1`–`9`, `0` | Avab rakenduse peamised jaotised, näiteks mesilad, emad, ladu, seadmed, konto ja arveldus. |
 | Mesila nimekiri | Nooleklahvid | Liigub tarude vahel tabelis või kaardivaates. |
-| Taru detailvaade | `H` | Tagasi tarude nimekirja. |
-| Taru detailvaade | `E` | Avab taru põhiinfo muutmise. |
+| Mesila nimekiri | Enter | Avab valitud taru. |
+| Taru detailvaade | `Ctrl + H` / `⌘ + H` | Tagasi tarude nimekirja. |
+| Taru detailvaade | `Ctrl + E` / `⌘ + E` | Avab taru põhiinfo muutmise. |
 | Taru struktuur | Nooleklahvid | Liigub korpuste ja raamide vahel. |
 | Taru struktuur | Backspace / Delete | Avab korpuse või raami eemaldamise kinnituse. |
-| Raami joonistus | `F`, `C`, `X` | Vahetab vabajoonistuse, rakupintsli ja kustutaja vahel. |
+| Raami joonistus | `Shift + F`, `Shift + C`, `Shift + X` | Vahetab vabajoonistuse, rakupintsli ja kustutaja vahel. |
 | Raami joonistus | `Ctrl + Z` / `⌘ + Z` | Võtab viimase joone tagasi. |
 | Dialoogid | Enter / Escape | Kinnitab või tühistab toetatud dialoogid. |
 
@@ -55,4 +58,4 @@ Käsitlejad ignoreerivad sisestusvälju (`input`, `textarea`, `select` ja muudet
 - [🖼️ Raami külje haldus](frame-side-management.md)
 
 ---
-**Viimati uuendatud**: 24. juuni 2026
+**Viimati uuendatud**: 25. detsember 2026

@@ -9,7 +9,7 @@ layout: products
 
 Planifica la ubicación óptima de las colmenas dentro del apiario visualizando el movimiento del sol, los patrones de sombra y las relaciones espaciales. Evita errores comunes de ubicación antes de colocar físicamente las colmenas.
 
-<iframe width="100%" height="400" src="https://www.youtube.com/embed/wqEzhGIEf9Y?si=-PccWPRl8-WdfM20" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/MU8meO1Tkow" title="Where to Put Your Beehives: Sun and Shade Planner" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🎭 Historia de usuario
 
@@ -51,7 +51,7 @@ Planifica cambios estacionales simulando ángulos solares y cobertura de sombra.
 3. **Añadir obstáculos** - haz clic en "Añadir árbol" o "Añadir edificio" y luego en el lienzo para colocarlo.
 4. **Colocar colmenas** - arrastra las colmenas a ubicaciones óptimas.
 5. **Ajustar entradas** - haz clic en una colmena y arrastra el control azul de rotación, o usa los botones.
-6. **Simular el sol** - mueve el deslizador solar o activa la rotación automática para ver cambios de sombra.
+6. **Simular el sol** - el sol se mueve solo alrededor de la brújula. Arrástralo a cualquier hora, haz clic en él para pausar o continuar.
 7. **Refinar el diseño** - cambia tamaño o rotación de obstáculos arrastrando sus controles.
 
 #### 🎨 Elementos visuales
@@ -59,7 +59,7 @@ Planifica cambios estacionales simulando ángulos solares y cobertura de sombra.
 **Colores de colmena:**
 
 - **Amarillo** - colmena no seleccionada.
-- **Verde** - colmena seleccionada, muestra el control de rotación.
+- **Naranja** - colmena seleccionada, muestra el control de rotación.
 - **Flecha azul** - indicador de dirección de la entrada.
 
 **Controles de obstáculos:**
@@ -104,7 +104,7 @@ Planifica cambios estacionales simulando ángulos solares y cobertura de sombra.
 
 ### ✨ Consejos
 
-💡 **Prueba distintas horas**: usa el deslizador solar para revisar sombras de mañana, mediodía y tarde antes de cerrar el diseño.
+💡 **Prueba distintas horas**: arrastra el sol en la brújula para revisar sombras de mañana, mediodía y tarde antes de cerrar el diseño.
 
 💡 **Gira en pasos pequeños**: usa los botones de rotación para ajustes precisos de 15° al afinar la dirección de la entrada.
 

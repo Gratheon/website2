@@ -6,7 +6,7 @@ layout: products
 
 Varroa destructor on parasiitne lest, mis nõrgestab meemesilasperesid. Regulaarne varroa taseme jälgimine on mesilaspere tervise jaoks hädavajalik. Traditsiooniline lugemine tähendab valge kleepplaadi paigutamist taru põhja ja mahalangenud lestade käsitsi kokku lugemist — see on aeganõudev ja eksimisaldis.
 
-<iframe width="100%" height="400" src="https://www.youtube.com/embed/1ghYZX55LP0" title="YouTube'i videopleier" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/cFKiwvQbs4s" title="Count Varroa Mites on a Bottom Board Photo with AI" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ## Eesmärk
 Jälgida varroa-nakkuse taset, laadides üles ja analüüsides taru põhjalaua pilte. Rakendus loendab lestad automaatselt tehisaru abil, asendades käsitsi lugemise ja luues ajaloolise trendi.
@@ -22,21 +22,21 @@ Jälgida varroa-nakkuse taset, laadides üles ja analüüsides taru põhjalaua p
 - **Täpsus ja järjepidevus**: arvutinägemine annab stabiilsemaid tulemusi kui käsitsi hindamine.
 - **Ajalooline jälgimine**: inspekteerimistega seotud pildid näitavad varroa trendi nädalate ja kuude lõikes.
 - **Ravi planeerimine**: objektiivsed andmed aitavad otsustada, millal ravi on vajalik.
-- **Ajasääst**: lae foto üles ja saa tulemus sekunditega.
+- **Ajasääst**: laadi foto üles ja kontrolli märgistust, selle asemel et lesti ükshaaval lugeda.
 
 ## Kuidas kasutada
 ### 1. Lisa põhjalaud tarule
 1. Ava rakenduses oma taru struktuurivaade.
-2. Klõpsa sektsioonide valikumenüül.
-3. Vali **"Lisa põhi"**.
+2. Viisardiga loodud tarudel on põhi juba olemas. Kui ei ole, ava sektsioonide valikumenüü.
+3. Vali **Add bottom**.
 4. Põhjalaua sektsioon ilmub taru struktuuri.
 
 ### 2. Laadi üles põhjalaua pildid
 1. Vali taru struktuurist põhjalaud.
-2. Klõpsa **"Laadi üles põhjalaua pilt"**.
+2. Klõpsa **Upload bottom board image**.
 3. Vali pilt oma seadmest.
 4. Pilt laaditakse üles ja tehisaru alustab analüüsi.
-5. Mõne sekundi pärast kuvatakse tulemus.
+5. Veidi aja pärast kuvatakse tulemus.
 
 **Pildistamise soovitused:**
 - kasuta valget kleepplaati või lainelist plastplaati;
@@ -48,9 +48,9 @@ Jälgida varroa-nakkuse taset, laadides üles ja analüüsides taru põhjalaua p
 
 ### 3. Tulemuste tõlgendamine
 Rakendus tõstab pildil esile tuvastatud varroa-lestad ja kuvab:
-- **koguarvu**,
-- **usaldusväärsuse skoorid**,
-- **ajaloolise võrdluse** trendijoone kujul.
+- **koguarvu** (jaga see päevade arvuga, mil plaat tarus oli, ja saad lestade päevase langemise),
+- **märgistust fotol** (suurenda ja kontrolli ise, praht võib sarnaneda lestaga),
+- **varasemaid ülevaatusi** koos nende fotode ja tulemustega.
 
 **Raviläved:**
 - **alla 3 lesta päevas**: hea tase, jätka jälgimist;
@@ -66,14 +66,14 @@ Pildid versioonitakse koos inspekteerimistega:
 
 ## Funktsiooni staatus
 **Praegu olemas:**
+- ✅ automaatne varroa-lestade loendamine tehisaru abil;
+- ✅ tuvastatud lestade visuaalne esiletõstmine pildil;
 - ✅ põhjalaua lisamine taru struktuuri;
 - ✅ piltide üleslaadimine telefonist või kaamerast;
 - ✅ piltide salvestamine ja versioonimine koos inspekteerimistega;
 - ✅ üleslaetud piltide vaatamine taru vaates.
 
 **Arenduses:**
-- 🚧 automaatne varroa-lestade loendamine tehisaru abil;
-- 🚧 tuvastatud lestade visuaalne esiletõstmine pildil;
 - 🚧 ajaloolised trendigraafikud;
 - 🚧 hoiatused ravilävede põhjal;
 - 🚧 ravi tulemuslikkuse jälgimine.

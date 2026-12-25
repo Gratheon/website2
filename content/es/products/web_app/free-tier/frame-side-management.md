@@ -17,10 +17,10 @@ Permite revisar fotos subidas de los cuadros mediante una interfaz donde puedes 
 
 ### 🚀 Beneficios clave
 
-- **Zoom inteligente**: empieza con una previsualización ligera y permite ampliar hasta 20× para revisar detalles.
-- **Capas de detección**: muestra u oculta detecciones de abejas, celdas, reinas y plagas.
+- **Zoom inteligente**: empieza con una previsualización ligera y amplía con la rueda del ratón para revisar detalles.
+- **Capas de detección**: muestra u oculta celdas, abejas obreras, zánganos, reinas y ácaros varroa.
 - **Dibujo y anotaciones**: marca zonas de interés con ratón, pantalla táctil o Apple Pencil.
-- **Vista con múltiples detecciones**: consulta conteos y posiciones de objetos detectados en un panel lateral.
+- **Conteos sobre la foto**: consulta cuántos objetos de cada tipo se encontraron en ese lado.
 - **Carga progresiva**: carga rápida inicial y uso de imágenes de mayor resolución al ampliar.
 - **Gestión por lado**: maneja por separado el lado izquierdo y derecho de cada cuadro.
 
@@ -36,7 +36,7 @@ Si no encuentras la reina, activa la capa de detección de reinas para ver dónd
 
 **Revisión de plagas**
 
-Revisa ácaros varroa u otros elementos señalados por IA. Amplía las detecciones sospechosas para confirmarlas o descartarlas y dibuja círculos alrededor de hallazgos confirmados.
+Revisa los ácaros varroa señalados por la IA. Amplía cada marca para comprobarla y rodea con un círculo las que quieras volver a mirar.
 
 **Comparar lados de un cuadro**
 
@@ -45,24 +45,22 @@ Revisa ambos lados de un cuadro para entender la distribución completa de cría
 ### 🎓 Cómo usarlo
 
 1. **Ir al cuadro**: selecciona apiario → colmena → caja → cuadro.
-2. **Elegir lado**: haz clic en “Izquierdo” o “Derecho” para ver la foto correspondiente.
+2. **Elegir lado**: haz clic en la miniatura del lado izquierdo o derecho.
 3. **Ver detecciones**: los resultados de análisis por IA aparecen cuando están disponibles.
-4. **Ampliar**: usa la rueda del ratón o el gesto de pellizcar para hacer zoom.
-5. **Activar capas**: selecciona tipos de detección en el panel lateral para mostrarlos u ocultarlos.
-6. **Dibujar anotaciones**: usa la herramienta de lápiz para marcar zonas de interés.
-7. **Deshacer o limpiar**: elimina la última anotación o borra todas las marcas.
+4. **Ampliar y mover**: usa la rueda del ratón o el gesto de pellizcar para ampliar, y el botón derecho o dos dedos para mover la foto.
+5. **Activar capas**: usa las casillas sobre la foto para mostrar u ocultar cada tipo.
+6. **Dibujar anotaciones**: haz clic en **Edit canvas** → **Free draw** y marca las zonas de interés.
+7. **Deshacer o limpiar**: usa **Undo stroke** o **Clear drawing**.
 
 #### 🖼️ Opciones de capas de detección
 
 Puedes mostrar u ocultar:
 
 - 🐝 Abejas obreras
+- 🐝 Zánganos
 - 👑 Reinas
 - 🥚 Celdas del panal: cría, miel, polen, vacías
-- 👸 Celdas reales
 - 🔴 Ácaros varroa
-- 🪲 Pequeños escarabajos de la colmena
-- 🐜 Hormigas
 
 ### 📹 Demo
 
@@ -77,10 +75,10 @@ Puedes mostrar u ocultar:
 
 ### 🎨 Funciones visuales
 
-- Cajas de detección coloreadas por tipo.
-- Contadores en el panel lateral actualizados según las capas visibles.
+- Marcas de detección coloreadas por tipo.
+- Contadores junto a cada capa, encima de la foto.
 - Alto contraste para facilitar la revisión en campo.
 - Transiciones suaves al ampliar o mover la imagen.
 
 ---
-**Última actualización**: 5 de diciembre de 2025
+**Última actualización**: 25 de diciembre de 2026

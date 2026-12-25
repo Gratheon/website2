@@ -12,15 +12,23 @@ status: complete
 - El usuario realizó una inspección manual de la colmena y tomó fotos.
 - Ya existe una colmena con cajas y fotos de cuadros subidas.
 - Después de un tiempo, por ejemplo dos semanas, realiza otra inspección y necesita guardar el estado anterior.
-- El usuario hace clic en `Crear inspección`.
+- El usuario hace clic en `Complete Inspection`.
   - Todos los datos de la colmena se guardan como una instantánea en el tiempo.
-  - La fecha de la inspección se toma de la fecha de creación de la foto de cuadro más antigua, no necesariamente del momento actual.
+  - La fecha se propone a partir de la foto de cuadro más antigua y se puede cambiar antes de guardar.
   - Así se puede registrar correctamente una inspección realizada días o semanas antes.
 - Las fotos actuales de cuadros se desvinculan o limpian junto con los objetos detectados.
 - Las estadísticas de celdas se limpian para permitir una nueva carga de fotos.
 - Los cuadros quedan vacíos y el usuario puede subir imágenes de la nueva inspección.
-- Se muestra el mensaje `Inspección creada`.
+- Se muestra el mensaje `Inspection created`.
 - Aparece un enlace a la línea de tiempo de inspecciones junto al menú, con el número de inspecciones guardadas.
+
+## Varias colmenas en un día
+
+- La página **Inspections** del menú muestra un gráfico de las inspecciones anteriores.
+- Haz clic en **New inspection** y selecciona las colmenas visitadas.
+- Con **Choose photos** añade las fotos de toda la visita y marca algunas, o todas con **Select all**.
+- Elige colmena, caja y cuadro, y haz clic en **Place selected photos**.
+- Haz clic en **Upload photos**, revisa la fecha y termina con **Complete Inspection**.
 
 ## Listar inspecciones
 

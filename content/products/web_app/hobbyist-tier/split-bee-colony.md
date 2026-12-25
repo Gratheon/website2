@@ -14,14 +14,14 @@ Split your strong hives with confidence by visually selecting which frames to mo
 
 ### 📹 Demo
 
-<iframe width="100%" height="450" src="https://www.youtube.com/embed/XtvLz0ESEoo" title="Splitting bee colony" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/WExUYtUmPRE" title="How to Split a Bee Colony and Keep Its Records" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🚀 Key Benefits
 - **Visual Frame Selection**: See thumbnail images of both sides of each frame before deciding what to move
 - **Swarm Prevention**: Proactively split strong colonies before they swarm naturally
 - **Colony Lineage**: Track parent-child relationships between hives automatically
 - **Data Preservation**: All frame photos, bee counts, and cell analysis move with the frames
-- **Smart Naming**: Auto-generated hive names in your language with one-click refresh
+- **Queen Decision**: Give the new colony a new queen, take the old one, or leave it without a queen for now. A name for the new queen is suggested
 - **Fast Workflow**: Select 1-10 frames with instant visual feedback and smooth operation
 
 ### 💡 Use Cases
@@ -38,10 +38,11 @@ Build nucleus colonies for sale by selecting 3-5 quality frames with brood patte
 ### 🎓 How to Use
 
 1. **Navigate to your hive** - Select the strong hive you want to split
-2. **Click "Split Hive"** button in the hive actions
-3. **Name your new hive** - Use the auto-generated name or edit it
+2. **Open the "…" menu** next to **Edit** and choose **Split Colony**
+3. **Decide about the queen** - New queen (use the suggested name or type your own), take the old queen, or no queen
 4. **Select frames** - Click 1-10 frames you want to move (both sides shown as thumbnails)
-5. **Complete split** - Click "Split Hive" to create the new colony
+5. **Complete split** - Click **Split Colony** to create the new hive
+6. **Give it a number** - The new hive has no number yet, set it with **Edit**. The change history of both hives links them to each other
 
 #### 📋 Recommended Frame Selection
 
@@ -65,6 +66,6 @@ Build nucleus colonies for sale by selecting 3-5 quality frames with brood patte
 
 
 ---
-**Last Updated**: December 5, 2025
+**Last Updated**: December 25, 2026
 
 

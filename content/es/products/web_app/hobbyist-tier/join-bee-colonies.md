@@ -9,6 +9,10 @@ layout: products
 
 Fusiona dos colonias en una colmena más fuerte manteniendo registros digitales completos. Es útil para reforzar colonias débiles antes del invierno, gestionar genética de reinas o consolidar el apiario.
 
+### 🎬 Demo
+
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/jWNn0kmUMXc" title="How to Join Two Bee Colonies in the App" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ### 🎭 Historia de usuario
 
 - Como apicultor que gestiona varias colonias,
@@ -21,7 +25,7 @@ Fusiona dos colonias en una colmena más fuerte manteniendo registros digitales 
 - **Control de reina**: elige qué reina sobrevive - ambas reinas, reina objetivo o reina origen.
 - **Automatización inteligente**: el sistema gestiona automáticamente el movimiento de cajas y elementos estructurales.
 - **Historial completo**: registra todas las fusiones con fechas, tipos y enlaces clicables entre colmenas.
-- **Navegación sencilla**: las colmenas fusionadas siguen visibles con indicadores de estado claros.
+- **Navegación sencilla**: la colmena objetivo conserva en su historial de cambios un enlace a la colmena fusionada.
 - **Conservación de datos**: se mantienen todos los datos de cajas, cuadros e inspecciones.
 
 ### 💡 Escenarios comunes
@@ -43,7 +47,7 @@ Reduce el número de colmenas antes de moverlas a otro lugar o al disminuir la o
 #### 1. Abrir el diálogo de unión
 
 1. Navega a la colmena que quieres unir, la colmena origen.
-2. Haz clic en el botón **"Unir colonia"**.
+2. Abre el menú **"…"** junto a **Edit** y elige **Join Colony**.
 3. Se abre un modal que muestra tu colmena actual a la izquierda.
 
 #### 2. Seleccionar la colmena objetivo
@@ -81,8 +85,8 @@ Haz clic en el botón conmutador entre los paneles de colmena para seleccionar:
 
 #### 5. Ver resultados
 
-- **Colmena origen**: marcada como "fusionada", aparece atenuada en la lista del apiario y muestra enlace a la colmena objetivo.
-- **Colmena objetivo**: activa, con todas las cajas combinadas y un historial de unión con fechas.
+- **Colmena origen**: marcada como fusionada, ya no aparece en la lista del apiario. Su página sigue disponible y enlaza a la colmena objetivo.
+- **Colmena objetivo**: activa, con todas las cajas combinadas; su historial de cambios enlaza a la colmena fusionada.
 - Todos los datos de inspecciones y cuadros se conservan en ambas colmenas.
 
 ### ⚙️ Qué ocurre internamente
@@ -215,9 +219,8 @@ La unión digital en la aplicación representa la logística. La unión física 
 
 **No encuentro la colmena fusionada:**
 
-- Las colmenas fusionadas aparecen atenuadas en la lista del apiario.
-- Usa búsqueda o filtro por estado.
-- Revisa la sección "Fusionada desde" de la colmena objetivo para ver el enlace.
+- Las colmenas fusionadas no se muestran en la lista del apiario.
+- Abre la colmena objetivo y sigue el enlace de su historial de cambios (**Change history**).
 
 ### 📚 Recursos técnicos
 

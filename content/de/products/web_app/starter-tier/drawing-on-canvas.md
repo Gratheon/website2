@@ -8,6 +8,8 @@ status: complete
 ### 🎯 Zweck
 Mit Zeichenwerkzeugen können Nutzer direkt auf Rähmchenfotos markieren, was bei der Durchsicht auffällt: Brutlücken, Königinnenfund, verdächtige Zellen oder Bereiche für spätere Kontrolle.
 
+<!--VIDEO-->
+
 ### 🎭 Nutzergeschichte
 - Als Imker
 - möchte ich mit Maus, Touch oder iPad Pencil auf einem Rähmchenfoto zeichnen,
@@ -21,10 +23,12 @@ Mit Zeichenwerkzeugen können Nutzer direkt auf Rähmchenfotos markieren, was be
 
 ### 🧭 Verwendung
 1. Eine hochgeladene Rähmchenseite öffnen.
-2. Zeichenwerkzeug auswählen.
+2. Auf **Edit canvas** klicken und **Free draw** wählen.
 3. Mit Maus, Touchscreen oder Pencil markieren.
-4. Letzte Linie bei Bedarf rückgängig machen.
-5. Alle Zeichnungen löschen, wenn neu begonnen werden soll.
+4. Letzte Linie bei Bedarf mit **Undo stroke** oder `Ctrl + Z` / `⌘ + Z` rückgängig machen.
+5. Mit **Clear drawing** alles löschen, wenn neu begonnen werden soll.
+
+Die Zeichnung wird mit dem Foto gespeichert und ist auch in der Beutenansicht zu sehen.
 
 ### 🔗 Verwandte Funktionen
 - [Rähmchenseiten verwalten](/de/products/web_app/free-tier/frame-side-management/)

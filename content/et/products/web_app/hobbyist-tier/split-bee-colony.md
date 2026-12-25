@@ -14,7 +14,7 @@ Jaga tugev pere kindlalt, valides visuaalselt raamid, mis liiguvad uude tarusse.
 
 ### 📹 Demo
 
-<iframe width="100%" height="450" src="https://www.youtube.com/embed/XtvLz0ESEoo" title="Splitting bee colony" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/WExUYtUmPRE" title="How to Split a Bee Colony and Keep Its Records" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🚀 Peamised eelised
 - **Visuaalne raamivalik**: näed mõlema raamikülje pisipilte enne otsust.
@@ -25,10 +25,11 @@ Jaga tugev pere kindlalt, valides visuaalselt raamid, mis liiguvad uude tarusse.
 
 ### 🎓 Kuidas kasutada
 1. Ava tugev taru, mida soovid jagada.
-2. Vajuta **Jaga taru**.
-3. Anna uuele tarule nimi või kasuta automaatselt pakutud nime.
+2. Ava nupu **Edit** kõrval menüü „…“ ja vali **Split Colony**.
+3. Otsusta ema üle: uus ema (nimi pakutakse automaatselt), vana ema kaasa või esialgu ilma emata.
 4. Vali raamid, mis liiguvad uude peresse.
-5. Kinnita jagamine.
+5. Kinnita nupuga **Split Colony**.
+6. Anna uuele tarule **Edit** kaudu number. Mõlema taru muudatuste ajaloos on link teisele tarule.
 
 ### 📋 Soovitatud raamivalik
 
@@ -51,4 +52,4 @@ Jaga tugev pere kindlalt, valides visuaalselt raamid, mis liiguvad uude tarusse.
 - **Vältida**: hilissügis ja talv.
 
 ---
-**Viimati uuendatud**: 5. detsember 2025
+**Viimati uuendatud**: 25. detsember 2026
