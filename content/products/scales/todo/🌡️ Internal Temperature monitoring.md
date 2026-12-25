@@ -5,7 +5,7 @@ If temperature drops below certain user-configureable threshold, we can alert a 
 - inspect colony as lacking resources and dying
 - move hive inside a garage
 
-# How it works
+## How it works
 - IoT sensor periodically sends metrics to gratheon app
 - We analyze data patterns
 - We send [alerts](../../web_app/pro-tier/alerts.md) in case of anomalies

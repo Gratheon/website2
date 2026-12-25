@@ -1,4 +1,6 @@
-# 📈 Bienen rein und raus zählen - am Edge
+---
+title: "📈 Bienen rein und raus zählen - am Edge"
+---
 
 ### 🎯 Zweck
 Echtzeit-Bienentransfer-Monitoring-System, das einzelne Bienen beim Ein- und Ausfliegen des Stocks mit Computer Vision an Edge-Geräten zählt.

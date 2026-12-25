@@ -1,4 +1,6 @@
-# 🎮 Device management - Remote desktop
+---
+title: "🎮 Device management - Remote desktop"
+---
 
 ### 🎯 Purpose
 Enables remote desktop access to entrance observer devices for troubleshooting, configuration, and maintenance without physical access.

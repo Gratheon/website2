@@ -1,4 +1,6 @@
-# [Feature Name] - Technical Documentation
+---
+title: "[Feature Name]"
+---
 
 ### 🎯 Overview
 Brief technical description of what this feature does.

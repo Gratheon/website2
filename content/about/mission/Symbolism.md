@@ -1,9 +1,8 @@
 ---
+title: "Brand Symbolism"
 sidebar_position: 1
 hide_table_of_contents: true
 ---
-
-# Brand Symbolism
 
 Colors represent main wavelengths that 🐝 bees can see, company values and other associations:
 ![](img/Pasted%20image%2020241028105230.png)

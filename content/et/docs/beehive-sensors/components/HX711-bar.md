@@ -206,7 +206,7 @@ GND → All HX711 GND pins
 ![](docs/img/HX711.png)
 
 
-# Omadused
+## Omadused
 
 Kaks valitavat diferentsiaalset sisendkanalit
 

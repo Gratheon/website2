@@ -2,8 +2,6 @@
 title: User Journey Maps
 ---
 
-# User Journey & Application Flow
-
 These diagrams map out the typical user journeys and page connectivity in the web application. Because the application encompasses multiple domains, the flows are split into thematic areas.
 
 ## Core Beekeeping Flow (Apiaries & Hives)

@@ -1,4 +1,6 @@
-# 📈 Compter les abeilles entrantes et sortantes - en edge
+---
+title: "📈 Compter les abeilles entrantes et sortantes - en edge"
+---
 
 ### 🎯 Objectif
 Système de surveillance du trafic d'abeilles en temps réel qui compte les abeilles individuelles entrant et sortant de la ruche en utilisant la vision par ordinateur sur des appareils edge.

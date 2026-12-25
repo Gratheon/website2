@@ -1,8 +1,7 @@
 ---
+title: "User Registration"
 sidebar_position: 10
 ---
-
-# User Registration - Technical Documentation
 
 ### 🎯 Overview
 Email-based user registration system with automatic language detection, email verification workflow, and secure password hashing. Foundation for user authentication and personalized experience across the platform.

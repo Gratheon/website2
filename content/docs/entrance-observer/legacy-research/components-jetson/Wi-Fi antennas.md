@@ -1,4 +1,4 @@
-# Wireless-AC8265 Dual Mode AC8265 Wireless NIC Module for Jetson Nano Developer Kit M.2 NGFF Support 2.4GHz / 5GHz 300Mbps / 867Mbps Dual Band WiFi and Bluetooth 4.2
+## Wireless-AC8265 Dual Mode AC8265 Wireless NIC Module for Jetson Nano Developer Kit M.2 NGFF Support 2.4GHz / 5GHz 300Mbps / 867Mbps Dual Band WiFi and Bluetooth 4.2
 
 https://www.amazon.com/dp/B07SM4SPLV?ref=ppx_yo2ov_dt_b_fed_asin_title
 $21.11

@@ -73,7 +73,7 @@ Mesinik saab taru asukohta teisaldada, mille tulemusel arvutatakse protsendid ü
 
 Mesinik näeb ka seda, kui palju erinevate tarude mesilased ristuvad
 
-# Meeskond
+## Meeskond
 
 [Artjom Kurapov](https://www.linkedin.com/in/kurapov/) – tarkvarainsener
 
@@ -176,7 +176,7 @@ Nii kohalikul kui ka Euroopa tasandil hinnatakse teie lahendusi kolme lihtsa kri
 2. **Uuenduslikkus (33%) –** Kui uuenduslik on idee võrreldes juba turul olevate toodete/teenustega? Kas on potentsiaali elujõuliseks äriprojektiks?
 3. **Meeskonna kvaliteet (33%) –** Kas meeskonnaliikmete tehnilised, ärilised ja loomingulised teadmised vastavad projekti vajadustele?
 
-# Mentorid
+## Mentorid
 
 ![https://media.voog.com/0000/0036/7580/photos/2020-11-30 13.54.09.jpg](https://media.voog.com/0000/0036/7580/photos/2020-11-30%2013.54.09.jpg)
 

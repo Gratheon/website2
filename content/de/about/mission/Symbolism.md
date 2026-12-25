@@ -3,8 +3,6 @@ sidebar_position: 4
 title: Symbolik
 ---
 
-# Symbolik und visuelle Identität
-
 ## Das Gratheon-Logo
 
 Das Logo vereint drei Symbole:

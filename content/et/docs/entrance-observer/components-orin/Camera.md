@@ -3,7 +3,7 @@ title: "Kaamera"
 ---
 
 154,50 dollarit
-# MOKOSE 4K@30 kaadrit sekundis USB-kaamera 6–12 mm varifokaal-manuaalobjektiiviga veebikaamera UVC-vaba draiviga ühilduv Windows Mac OS X Linuxiga
+## MOKOSE 4K@30 kaadrit sekundis USB-kaamera 6–12 mm varifokaal-manuaalobjektiiviga veebikaamera UVC-vaba draiviga ühilduv Windows Mac OS X Linuxiga
 
 https://www.amazon.com/dp/B0814VFG12?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
 

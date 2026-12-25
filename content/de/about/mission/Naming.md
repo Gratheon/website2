@@ -3,8 +3,6 @@ sidebar_position: 3
 title: Namensgebung
 ---
 
-# Warum "Gratheon"?
-
 ## Etymologie und Bedeutung
 
 Der Name **Gratheon** verbindet zwei Konzepte:

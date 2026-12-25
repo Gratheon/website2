@@ -1,4 +1,6 @@
-# Varroa Bottom Board Detection - Technical Documentation
+---
+title: "Varroa Bottom Board Detection"
+---
 
 ### 🎯 Overview
 This feature enables varroa mite detection from hive bottom board images using AI/ML models. Bottom boards (white sticky sheets placed at the hive floor) collect fallen varroa mites, which are then counted from uploaded photos. Unlike frame-based varroa detection that uses Clarifai API, bottom board detection calls a self-hosted YOLOv11 model service.

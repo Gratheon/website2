@@ -1,9 +1,8 @@
 ---
+title: "Символика бренда"
 sidebar_position: 1
 hide_table_of_contents: true
 ---
-
-# Символика бренда
 
 Цвета отражают основные длины волн, которые видят 🐝 пчелы, ценности компании и другие ассоциации:
 ![](/assets/img/about/mission/img/Pasted%20image%2020241028105230.png)

@@ -6,7 +6,7 @@ title: Mission & Werte
 ![](../../../img/mission.jpg)
 </div></div>
 
-# Unsere Mission
+## Unsere Mission
 
 **"Harmonie zwischen Mensch und Natur durch intelligente Technologie."**
 

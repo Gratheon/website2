@@ -1,8 +1,7 @@
 ---
+title: "Keyboard Support"
 sidebar_position: 16
 ---
-
-# Keyboard Support - Technical Documentation
 
 ### 🎯 Overview
 Keyboard support enables faster navigation and actions in the web-app with context-specific shortcuts. Available shortcuts adapt to the current screen, and keyboard hints are visible in the UI to help users discover and learn actions quickly.

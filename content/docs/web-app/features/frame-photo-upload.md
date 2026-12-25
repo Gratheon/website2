@@ -1,8 +1,7 @@
 ---
+title: "Frame Photo Upload"
 sidebar_position: 4
 ---
-
-# Frame Photo Upload - Technical Documentation
 
 ### 🎯 Overview
 Frame photo upload system enabling users to upload images of beehive frames with automatic processing pipeline that triggers AI detection models, generates thumbnails, stores images in object storage, and provides real-time analysis feedback. Core workflow feature for all frame-based AI analysis.

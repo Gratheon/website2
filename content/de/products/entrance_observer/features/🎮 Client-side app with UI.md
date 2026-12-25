@@ -1,4 +1,6 @@
-# 🎮 Clientseitige App mit Benutzeroberfläche
+---
+title: "🎮 Clientseitige App mit Benutzeroberfläche"
+---
 
 ### 🎯 Zweck
 Bietet eine lokale webbasierte Oberfläche für Imker, um Eingangsbeobachter-Metriken und Video-Streams zu überwachen, wenn keine Internetverbindung verfügbar ist.

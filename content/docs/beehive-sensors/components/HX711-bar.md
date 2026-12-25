@@ -207,7 +207,7 @@ GND → All HX711 GND pins
 ![](docs/img/HX711.png)
 
 
-# Features
+## Features
 
 Two selectable differential input channels
 

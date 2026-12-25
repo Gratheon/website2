@@ -73,7 +73,7 @@ Beekeeper can move the location of the beehive, which will result in recalculati
 
 Beekeeper can also see how much bees from different hives intersect
 
-# Team
+## Team
 
 [Artjom Kurapov](https://www.linkedin.com/in/kurapov/) -  software engineer
 
@@ -176,7 +176,7 @@ Both at the local level and the European level your solutions will be judged aga
 2. **Innovativeness (33%) -** How innovative is the idea compared to products/services that are already on the market? Is there potential for a viable business case?
 3. **Quality of the team (33%) -** Do the technical, business and creative expertise of the team members match the needs of the project?
 
-# The Mentors
+## The Mentors
 
 ![https://media.voog.com/0000/0036/7580/photos/2020-11-30 13.54.09.jpg](https://media.voog.com/0000/0036/7580/photos/2020-11-30%2013.54.09.jpg)
 

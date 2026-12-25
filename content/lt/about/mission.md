@@ -7,7 +7,7 @@ title: 🌻 Misija
 ![](img/pexels-olya-harytovich-512741947-16820713.webp)
 </div></div>
 
-# Suderinkime žmoniją su gamta
+## Suderinkime žmoniją su gamta
 
 > Kaip mes elgiamės su silpniaisiais, tai mus apibrėžia. 
 

@@ -1,10 +1,9 @@
 ---
+title: "Simbolismo de Marca"
 sidebar_position: 1
 hide_table_of_contents: true
 redirectUrl: "/es/"
 ---
-
-# Simbolismo de Marca
 
 Los colores representan las longitudes de onda principales que 🐝 las abejas pueden ver, valores de la empresa y otras asociaciones:
 ![](img/Pasted%20image%2020241028105230.png)

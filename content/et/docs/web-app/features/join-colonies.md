@@ -1,8 +1,7 @@
 ---
+title: "Join Colonies"
 sidebar_position: 2
 ---
-# Join Colonies - Technical Documentation
-
 ### 🎯 Overview
 Join Colonies feature enables merging two bee colonies by moving boxes from source hive to target hive, with queen management options, automatic box type filtering, and complete historical tracking. Real-time event broadcasting ensures UI consistency across sessions.
 

@@ -1,6 +1,6 @@
 https://www.amazon.de/dp/B07SGDRG34?ref=ppx_yo2ov_dt_b_fed_asin_title
 22,92 евро
-# Беспроводной сетевой адаптер Waveshare AC8265 подходит для Jetson Orin Nano/NX 2.4G/5G WiFi двухрежимного модуля Bluetooth 4.2.
+## Беспроводной сетевой адаптер Waveshare AC8265 подходит для Jetson Orin Nano/NX 2.4G/5G WiFi двухрежимного модуля Bluetooth 4.2.
 
 |   |   |
 |---|---|

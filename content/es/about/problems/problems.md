@@ -8,8 +8,6 @@ hideNav: true
 ![](../img/varroa.webp)
 </div></div>
 
-# Problemas que estamos resolviendo
-
 > 💡 Trabajo duro, frecuente e inescalable para mantener las abejas sanas con el fin de lograr una polinización precisa y la seguridad alimentaria
 
 Las abejas son esenciales para la seguridad alimentaria global, ya que más del 35% de la producción de alimentos depende de la polinización. Sin embargo, la apicultura moderna enfrenta desafíos complejos e interconectados que los métodos tradicionales luchan por abordar a escala.

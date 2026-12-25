@@ -1,8 +1,7 @@
 ---
+title: "Hive Management"
 sidebar_position: 9
 ---
-
-# Hive Management - Technical Documentation
 
 ### 🎯 Overview
 Core beehive CRUD operations with hierarchical structure management, status tracking, device integration, and colony lineage support. Enables beekeepers to create and organize individual hive records with equipment tracking and sensor associations.

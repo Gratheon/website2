@@ -1,8 +1,7 @@
 ---
+title: "Frame Side Management"
 sidebar_position: 8
 ---
-
-# Frame Side Management - Technical Documentation
 
 ### 🎯 Overview
 Interactive frame photo viewer with zoom, pan, detection overlay toggling, and annotation capabilities. Supports progressive image loading, canvas-based drawing, and real-time detection visualization for comprehensive frame analysis.

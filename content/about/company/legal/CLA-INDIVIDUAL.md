@@ -1,4 +1,6 @@
-# Gratheon Individual Contributor License Agreement
+---
+title: "Gratheon Individual Contributor License Agreement"
+---
 
 Thank you for your interest in contributing to Gratheon ("We" or "Us").
 

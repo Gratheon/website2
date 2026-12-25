@@ -1,4 +1,6 @@
-# Contributing to Gratheon
+---
+title: "Contributing to Gratheon"
+---
 
 Thank you for your interest in contributing to Gratheon! We welcome 
 contributions from the community.

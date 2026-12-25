@@ -1,4 +1,6 @@
-# 📊 Berichterstattung über Bienenbewegungs-Metriken
+---
+title: "📊 Berichterstattung über Bienenbewegungs-Metriken"
+---
 
 ### 🎯 Zweck
 Sammelt, verarbeitet und überträgt umfassende Bienenbewegungs-Analysen aus der Eingangsmessung, um Imkern verwertbare Erkenntnisse zu liefern.

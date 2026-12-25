@@ -1,8 +1,7 @@
 ---
+title: "User Profile Editing"
 sidebar_position: 11
 ---
-
-# User Profile Editing - Technical Documentation
 
 ### 🎯 Overview
 User account settings management system allowing authenticated users to update profile information, change passwords, switch language preferences, and manage account preferences. Integrates with authentication and localization systems for immediate effect.

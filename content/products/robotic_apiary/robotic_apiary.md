@@ -33,7 +33,7 @@ Out of all beekeeping issues, this product is helping with these:
 - mobile trailer form - should be possible to move entire apiary with a car. The goal is to transport hives back to the base for winter time, but not rely on a huge container.
 
 
-# Vision
+## Vision
 
 We’ll use an improvement over [Robotic Beehive](../robotic_beehive/robotic_beehive.md) but have it **movable between hives**. Design is not set yet and its up for the team to decide on the architecture
 
@@ -41,7 +41,7 @@ We’ll use an improvement over [Robotic Beehive](../robotic_beehive/robotic_bee
 
 Apiary - beehives traditionally are positioned in a line Source - [https://beeswiki.com/what-is-an-apiary/](https://beeswiki.com/what-is-an-apiary/)
 
-# Ideation
+## Ideation
 
 ### Movement
 

@@ -34,7 +34,7 @@ Personal apiary, photo by Artjom Kurapov
 ![](img/gratheon-app.png)
 App user interface (in english)
 
-# Team
+## Team
 
 ![](img/400156560_750134867145806_4539301401019862199_n.jpg)
 

@@ -1,4 +1,6 @@
-# 🛣️ Landebrett-Wärmebild-Generierung
+---
+title: "🛣️ Landebrett-Wärmebild-Generierung"
+---
 
 Sehen Sie, wo Bienen vor dem Stock landen, laufen und sich sammeln. [Entrance Observer](../entrance_observer.md) verfolgt jede erkannte Biene, und die Web-App zeigt pro Flugloch und Tag ein Wärmebild.
 

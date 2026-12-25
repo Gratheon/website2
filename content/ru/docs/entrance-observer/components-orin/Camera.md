@@ -1,5 +1,5 @@
 $154,50
-# USB-камера MOKOSE 4K со скоростью 30 кадров в секунду и варифокальным объективом с ручным управлением 6–12 мм. Веб-камера, совместимая с UVC Free Drive Windows Mac OS X Linux
+## USB-камера MOKOSE 4K со скоростью 30 кадров в секунду и варифокальным объективом с ручным управлением 6–12 мм. Веб-камера, совместимая с UVC Free Drive Windows Mac OS X Linux
 
 https://www.amazon.com/dp/B0814VFG12?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
 

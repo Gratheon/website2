@@ -7,7 +7,7 @@ title: 🌻 Mission
 ![](img/pexels-olya-harytovich-512741947-16820713.webp)
 </div></div>
 
-# Harmonize humanity with nature
+## Harmonize humanity with nature
 
 > How we treat the weakest, defines us. 
 

@@ -1,6 +1,6 @@
 https://www.amazon.de/dp/B07SGDRG34?ref=ppx_yo2ov_dt_b_fed_asin_title
 €22.92
-# Waveshare AC8265 Wireless NIC Applicable for Jetson Orin Nano/NX 2.4G / 5G WiFi Bluetooth 4.2 Dual Mode Module
+## Waveshare AC8265 Wireless NIC Applicable for Jetson Orin Nano/NX 2.4G / 5G WiFi Bluetooth 4.2 Dual Mode Module
 
 |   |   |
 |---|---|

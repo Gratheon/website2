@@ -1,4 +1,6 @@
-# MITARBEITERSCHRIFTLICHE VEREINBARUNG GRATHEON
+---
+title: "MITARBEITERSCHRIFTLICHE VEREINBARUNG GRATHEON"
+---
 
 Vielen Dank für Ihr Interesse, zu Gratheon ("Wir") beizutragen.
 

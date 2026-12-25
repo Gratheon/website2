@@ -1,4 +1,6 @@
-# 👭 Erkennung von Bienen-Interaktionen
+---
+title: "👭 Erkennung von Bienen-Interaktionen"
+---
 
 ### 🎯 Zweck
 Erkennt und analysiert soziales Verhalten zwischen Bienen am Bienenstockeingang, einschließlich Fütterungsinteraktionen und Kommunikationsverhalten.

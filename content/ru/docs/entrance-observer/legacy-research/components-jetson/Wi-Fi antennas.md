@@ -1,4 +1,4 @@
-# Wireless-AC8265 Двухрежимный беспроводной сетевой модуль AC8265 для Jetson Nano Комплект разработчика M.2 NGFF Поддержка 2,4 ГГц/5 ГГц, 300 Мбит/с/867 Мбит/с, двухдиапазонный WiFi и Bluetooth 4.2
+## Wireless-AC8265 Двухрежимный беспроводной сетевой модуль AC8265 для Jetson Nano Комплект разработчика M.2 NGFF Поддержка 2,4 ГГц/5 ГГц, 300 Мбит/с/867 Мбит/с, двухдиапазонный WiFi и Bluetooth 4.2
 
 https://www.amazon.com/dp/B07SM4SPLV?ref=ppx_yo2ov_dt_b_fed_asin_title
 $21,11

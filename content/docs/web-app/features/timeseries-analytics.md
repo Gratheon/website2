@@ -1,8 +1,7 @@
 ---
+title: "Timeseries Data Analytics"
 sidebar_position: 13
 ---
-
-# Timeseries Data Analytics - Technical Documentation
 
 ### 🎯 Overview
 Interactive telemetry data visualization system built with React and lightweight-charts, available in two modes: individual hive view (7-day recent metrics under hive "Metrics" tab) and multi-hive analytics dashboard (`/time` page) for cross-colony comparison. Enables real-time visualization of telemetry data, inspection records, and environmental metrics with synchronized time-axis navigation and data export capabilities.

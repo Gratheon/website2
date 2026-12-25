@@ -1,4 +1,6 @@
-# [Feature Name]
+---
+title: "[Feature Name]"
+---
 
 **Status**: `[complete|in-progress|planned]`
 

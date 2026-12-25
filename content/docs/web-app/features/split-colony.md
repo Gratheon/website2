@@ -1,8 +1,7 @@
 ---
+title: "Split Colony"
 sidebar_position: 1
 ---
-
-# Split Colony - Technical Documentation
 
 ### 🎯 Overview
 Split Colony feature enables atomic migration of frames between hives with complete data preservation, lineage tracking, and optimized UI performance. Supports 1-10 frame selection with visual previews and automatic hive creation.

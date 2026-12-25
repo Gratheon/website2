@@ -1,8 +1,7 @@
 ---
+title: "Queen Management"
 sidebar_position: 7
 ---
-
-# Queen Management - Technical Documentation
 
 ### 🎯 Overview
 Queen bee lifecycle and breeding information management system tracking presence, race, age, and status changes. Integrates with AI detection for automated queen spotting and provides timeline visualization for beekeepers to monitor colony reproductive health and plan queen replacement.

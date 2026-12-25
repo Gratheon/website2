@@ -1,4 +1,6 @@
-# 🎮 Application cliente avec interface web
+---
+title: "🎮 Application cliente avec interface web"
+---
 
 ### 🎯 Objectif
 Fournit une interface web locale pour les apiculteurs afin de surveiller les métriques de l'observateur d'entrée et les flux vidéo lorsque la connectivité internet est indisponible.

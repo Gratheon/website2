@@ -30,7 +30,7 @@ Isiklik mesila, foto: Artjom Kurapov
 ![](../../about/img/gratheon-app.png)
 Rakenduse kasutajaliides (inglise keeles)
 
-# Meeskond
+## Meeskond
 
 ![](../../about/img/400156560_750134867145806_4539301401019862199_n.jpg)
 

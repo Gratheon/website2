@@ -30,7 +30,7 @@ Parmi les problèmes apicoles, ce produit aide particulièrement à traiter :
 - Rester rentable grâce à un seul module mobile
 - Prendre une forme mobile ou remorquable : l’objectif est de pouvoir déplacer l’ensemble du rucher en voiture et de ramener les ruches à la base pour l’hiver, sans dépendre d’un grand conteneur
 
-# Vision
+## Vision
 
 Nous utiliserons une amélioration de la [ruche robotisée](/fr/products/robotic_beehive/) avec une capacité de déplacement **entre les ruches**. La conception n’est pas encore arrêtée et l’architecture reste à décider par l’équipe.
 
@@ -38,7 +38,7 @@ Nous utiliserons une amélioration de la [ruche robotisée](/fr/products/robotic
 
 Un rucher : traditionnellement, les ruches sont placées en ligne. Source : [https://beeswiki.com/what-is-an-apiary/](https://beeswiki.com/what-is-an-apiary/)
 
-# Idéation
+## Idéation
 
 ### Déplacement
 

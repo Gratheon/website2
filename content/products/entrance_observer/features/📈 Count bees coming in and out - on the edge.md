@@ -1,4 +1,6 @@
-# 📈 Count bees coming in and out - on the edge
+---
+title: "📈 Count bees coming in and out - on the edge"
+---
 
 ### 🎯 Purpose
 Real-time bee traffic monitoring system that counts individual bees entering and exiting the hive using computer vision on edge devices.

@@ -1,8 +1,7 @@
 ---
+title: "Hive Placement Planner"
 sidebar_position: 8
 ---
-
-# Hive Placement Planner - Technical Documentation
 
 ### 🎯 Overview
 Interactive canvas-based planning tool for optimal hive placement within apiaries. Features real-time sun simulation, polygonal shadow rendering, and comprehensive object manipulation with auto-save functionality. Built with HTML5 Canvas and React hooks.

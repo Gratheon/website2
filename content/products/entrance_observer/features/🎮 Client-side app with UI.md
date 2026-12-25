@@ -1,4 +1,6 @@
-# 🎮 Client-side app with UI
+---
+title: "🎮 Client-side app with UI"
+---
 
 ### 🎯 Purpose
 Provides local web-based interface for beekeepers to monitor entrance observer metrics and video streams when internet connectivity is unavailable.

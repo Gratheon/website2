@@ -1,8 +1,7 @@
 ---
+title: "Hive Telemetry Storage"
 sidebar_position: 12
 ---
-
-# Hive Telemetry Storage - Technical Documentation
 
 ### 🎯 Overview
 Time-series data storage and querying system for IoT sensor metrics from beehives. Handles ingestion from multiple device types (temperature/humidity sensors, weight scales, entrance cameras) and provides GraphQL/REST APIs for data retrieval with flexible time-range queries and aggregation functions.

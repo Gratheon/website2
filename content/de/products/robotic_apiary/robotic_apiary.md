@@ -30,14 +30,14 @@ Von allen imkerlichen Problemen unterstützt dieses Produkt besonders bei:
 - Kostengünstig bleiben, indem ein bewegliches Modul genutzt wird
 - Mobile Anhängerform: Der gesamte Bienenstand sollte mit einem Auto bewegt werden können.
 
-# Vision
+## Vision
 Wir wollen eine Weiterentwicklung des [robotischen Bienenstocks](/de/products/robotic_beehive/) nutzen, ihn aber **zwischen Beuten beweglich** machen. Das Design ist noch nicht festgelegt und die Architektur soll im Team entschieden werden.
 
 ![](/about/img/18e526470a518ddea9ae6e8c8154434f.What-is-an-apiary-1024x675.webp)
 
 Bienenstand: Traditionell stehen Beuten oft in einer Reihe. Quelle: [https://beeswiki.com/what-is-an-apiary/](https://beeswiki.com/what-is-an-apiary/)
 
-# Ideenfindung
+## Ideenfindung
 
 ### Bewegung
 |      | Bewegung auf Schienen | Bewegung auf Rädern |

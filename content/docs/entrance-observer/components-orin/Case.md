@@ -1,4 +1,4 @@
-# Acrylic Clear Case (Type D) Specialized for NVIDIA Jetson Nano 2GB Developer Kit, Easy Access for GPIO and Camera Port, Cut-Outs for The Essential Ports and TF Card
+## Acrylic Clear Case (Type D) Specialized for NVIDIA Jetson Nano 2GB Developer Kit, Easy Access for GPIO and Camera Port, Cut-Outs for The Essential Ports and TF Card
 
 €11.36
 https://www.amazon.de/dp/B08P8H7H7J?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1

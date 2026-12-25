@@ -3,8 +3,6 @@ sidebar_position: 1
 title: Werte
 ---
 
-# Unsere Werte bei Gratheon
-
 Wir sind eine Open-Source-Community und unsere Werte reflektieren diese Philosophie. Jedes Projekt wird mit diesen Werten entwickelt.
 
 ## 🌳 Ethisches Herz

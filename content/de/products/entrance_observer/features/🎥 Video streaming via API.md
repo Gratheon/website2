@@ -1,4 +1,6 @@
-# 🎥 Video-Streaming über API
+---
+title: "🎥 Video-Streaming über API"
+---
 
 ### 🎯 Zweck
 Ermöglicht es Hardware-Geräten, Video von Bienenstockeingängen in die Cloud aufzunehmen und zu streamen für eine entfernte Überwachung und KI-Analyse.

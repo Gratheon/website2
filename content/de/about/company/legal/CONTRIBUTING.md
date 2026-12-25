@@ -1,4 +1,6 @@
-# MITARBEIT AN GRATHEON
+---
+title: "MITARBEIT AN GRATHEON"
+---
 
 Vielen Dank für Ihr Interesse, zu Gratheon beizutragen! Wir begrüßen Beiträge aus der Community.
 

@@ -6,8 +6,6 @@ sidebar_position: 2
 ![](../img/varroa.webp)
 </div></div>
 
-# Problems we are solving
-
 > 💡 Hard, frequent, unscalable work to keep bees healthy for precise pollination and food security
 
 Bees are essential for global food security, with over 35% of food production depending on pollination. However, modern beekeeping faces complex, interconnected challenges that traditional methods struggle to address at scale.
