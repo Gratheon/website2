@@ -3,60 +3,48 @@ title: ♻️ Hive ownership transfer
 layout: products
 ---
 
-Hive ownership transfer allows beekeepers to transfer complete hive records, history, and data to another user account within the Gratheon platform.
+Give a hive to another beekeeper together with its history. The new owner may already use Gratheon or be a complete newcomer: an email address is enough.
 
-## Overview
+## When it is useful
 
-This feature is useful when:
-- Selling hives to other beekeepers
-- Transferring management responsibilities within a commercial operation
-- Gifting or donating hives
-- Reorganizing apiaries across multiple user accounts
+- You sell or give away a hive and want the buyer to know its past
+- Another person in your operation takes over the hive
+- You move hives between your own accounts
 
 ## How it works
 
-1. Current owner initiates a transfer request from the hive management interface
-2. System generates a transfer token or invitation link
-3. Recipient accepts the transfer
-4. All hive data, including inspection history, frames, photos, and telemetry data, is transferred to the new owner
-5. Original owner loses access to the hive data (optional: can retain read-only access)
+1. Open the hive, choose **Transfer hive** in the menu and enter the email of the new owner
+2. We send an invitation link. It is valid for 14 days and works once
+3. The new owner opens the link, logs in or registers, and selects an apiary for the hive or creates a new one
+4. After acceptance the hive moves to the new owner, and you get an email about it
 
-## What gets transferred
+Until the invitation is accepted, the hive stays yours. You can cancel the transfer from the hive menu or on the account page. The invited person can also decline it.
 
-- Hive metadata (location, name, notes)
-- Complete inspection history
-- All frame data and uploaded photos
-- AI analysis results
-- Sensor/telemetry data history
-- Treatment records
-- Feeding history
+Anyone who has the link can accept the hive, so do not share it publicly.
 
-## Permissions
+## What the new owner gets
 
-- Only the hive owner can initiate a transfer
-- Transfer can be cancelled before acceptance
-- Both parties receive email notifications
-- Transfer requires explicit acceptance from the recipient
+- Hive with its sections, frames and notes
+- Queens and their history
+- Inspections
+- Treatments and honey harvests
+- Hive log
+- Frame photos with AI detection results
+- Past sensor measurements of the hive
+- Copies of your custom box systems, if the hive uses them
 
-## Use cases
+## What stays with you
 
-### Commercial operations
-Large beekeeping operations can use this feature to:
-- Reassign hives between employees
-- Transfer hives when staff changes
-- Organize hives by geographic region or manager
+- Sensors and other devices: they are disconnected from the hive and remain in your account
+- Alert rules and notification channels
+- Entrance video recordings
+- Warehouse, billing and account settings
+- Location of the hive in your apiary
 
-### Hive sales
-When selling hives, provide complete historical data to the buyer, including:
-- Past queen performance
-- Disease history
-- Productivity records
-- Environmental sensor data
+## Good to know
 
-### Collaborative management
-Transfer temporary management to another beekeeper when:
-- Going on vacation
-- Unable to perform inspections
-- Collaborating with mentors or consultants
-
-
+- After acceptance you no longer have access to the hive. Only a record about the transfer remains on your account page
+- A transfer cannot be undone, but the new owner can transfer the hive back
+- The hive counts towards the plan limit of the new owner. If the limit is reached, the invitation stays valid, so the plan can be upgraded first
+- Collapsed and merged hives cannot be transferred
+- Only a whole hive can be transferred. Transferring a colony without its hive is planned
