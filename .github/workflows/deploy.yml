@@ -16,11 +16,17 @@ jobs:
     timeout-minutes: 30
 
     steps:
-      - name: Checkout deployment scripts
-        uses: actions/checkout@v4
+      # WHY: the site is built from /www/website, so the runner only needs the scripts.
+      # Cloning the whole repo here would take about 4 GB on the production disk.
+      - name: Extract deployment scripts
+        run: |
+          git -C /www/website fetch origin main
+          rm -rf -- "$RUNNER_TEMP/deploy"
+          mkdir -p "$RUNNER_TEMP/deploy"
+          git -C /www/website archive origin/main scripts | tar -x -C "$RUNNER_TEMP/deploy"
 
       - name: Deploy production website
-        run: ./scripts/deploy-production.sh
+        run: "$RUNNER_TEMP"/deploy/scripts/deploy-production.sh
 
       - name: Verify active release on server
         run: |
@@ -32,7 +38,7 @@ jobs:
 
       - name: Verify public site
         run: |
-          ./scripts/verify-production.sh https://gratheon.com/
-          ./scripts/verify-production.sh https://gratheon.com/pricing/
-          ./scripts/verify-production.sh https://gratheon.com/assets/css/main.css
-          ./scripts/verify-production.sh https://gratheon.com/assets/js/main.js
+          "$RUNNER_TEMP"/deploy/scripts/verify-production.sh https://gratheon.com/
+          "$RUNNER_TEMP"/deploy/scripts/verify-production.sh https://gratheon.com/pricing/
+          "$RUNNER_TEMP"/deploy/scripts/verify-production.sh https://gratheon.com/assets/css/main.css
+          "$RUNNER_TEMP"/deploy/scripts/verify-production.sh https://gratheon.com/assets/js/main.js

@@ -163,6 +163,23 @@ cleanup_publish_artifacts() {
     prune_old_releases || true
 }
 
+# WHY: production services share this disk. Stop before the build instead of filling it.
+require_free_space() {
+    local current_target site_kb free_kb need_kb
+    current_target="$(readlink "$PUBLIC_DIR" 2>/dev/null || true)"
+    if [ -z "$current_target" ] || [ ! -d "$current_target" ]; then
+        return 0
+    fi
+    # The build output is a full copy; unchanged files in the release are hardlinks.
+    site_kb="$(du -sk "$current_target" | awk '{print $1}')"
+    free_kb="$(df -Pk "$APP_DIR" | awk 'NR == 2 {print $4}')"
+    need_kb=$((site_kb + ${MIN_FREE_KB:-307200}))
+    if [ "$free_kb" -lt "$need_kb" ]; then
+        echo "Not enough disk space: $((free_kb / 1024)) MB free, $((need_kb / 1024)) MB needed" >&2
+        exit 1
+    fi
+}
+
 publish_site() {
     cd "$APP_DIR"
 
@@ -183,6 +200,7 @@ publish_site() {
     umask 022
     rm -rf -- dist
     rm -f -- cpu.prof
+    require_free_space
     "$engine" build
     rm -f -- cpu.prof
 

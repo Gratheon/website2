@@ -55,4 +55,10 @@ test -f "$second_release/index.html"
 test "$(find "$TEST_DIR/releases" -mindepth 1 -maxdepth 1 -type d | wc -l | tr -d ' ')" -eq 1
 test ! -e "$TEST_DIR/dist"
 
+if MIN_FREE_KB=999999999999 publish; then
+    echo "Expected publish to stop when disk space is low" >&2
+    exit 1
+fi
+test "$(readlink -f "$TEST_DIR/current")" = "$second_release"
+
 echo "Release retention test passed"
