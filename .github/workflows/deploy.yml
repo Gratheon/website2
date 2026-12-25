@@ -26,7 +26,8 @@ jobs:
           git -C /www/website archive origin/main scripts | tar -x -C "$RUNNER_TEMP/deploy"
 
       - name: Deploy production website
-        run: "$RUNNER_TEMP"/deploy/scripts/deploy-production.sh
+        run: |
+          "$RUNNER_TEMP"/deploy/scripts/deploy-production.sh
 
       - name: Verify active release on server
         run: |
