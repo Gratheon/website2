@@ -4,13 +4,13 @@ title: 📦 Управление пасеками
 layout: products
 ---
 
-### 🎬 Демо
-
-<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/YJqAqLw-cKY" title="Демонстрация управления пасеками (на английском)" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 ### 🎯 Назначение
 
 Организуйте ульи по месту расположения или управленческой группе с помощью пасек. Это удобно для пчеловодов с несколькими площадками, для отслеживания разных локаций и для группировки семей по операционным задачам.
+
+### 🎬 Демо
+
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/YJqAqLw-cKY" title="Демонстрация управления пасеками (на английском)" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🎭 Пользовательская история
 

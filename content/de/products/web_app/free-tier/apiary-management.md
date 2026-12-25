@@ -5,12 +5,12 @@ navTitle: Bienenstandsverwaltung
 layout: products
 ---
 
+### 🎯 Zweck
+Organisieren Sie Ihre Beuten nach Standort oder Bewirtschaftungsgruppe in Bienenständen. Das ist besonders hilfreich, wenn mehrere Standorte betreut, verschiedene Außenstände verglichen oder Völker nach Arbeitsabläufen gruppiert werden.
+
 ### 🎬 Demo
 
 <iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/YJqAqLw-cKY" title="Demo der Bienenstandsverwaltung (Englisch)" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-### 🎯 Zweck
-Organisieren Sie Ihre Beuten nach Standort oder Bewirtschaftungsgruppe in Bienenständen. Das ist besonders hilfreich, wenn mehrere Standorte betreut, verschiedene Außenstände verglichen oder Völker nach Arbeitsabläufen gruppiert werden.
 
 ### 🎭 Nutzergeschichte
 - Als Imker mit Beuten an mehreren Orten

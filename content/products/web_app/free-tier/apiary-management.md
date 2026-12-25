@@ -4,12 +4,12 @@ title: 📦 Apiary Management
 layout: products
 ---
 
+### 🎯 Purpose
+Organize your hives by location or management group with apiaries - perfect for beekeepers managing multiple sites, tracking different locations, or organizing colonies by operational needs.
+
 ### 🎬 Demo
 
 <iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/YJqAqLw-cKY" title="Apiary management demo" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-### 🎯 Purpose
-Organize your hives by location or management group with apiaries - perfect for beekeepers managing multiple sites, tracking different locations, or organizing colonies by operational needs.
 
 ### 🎭 User Story
 - As a beekeeper with hives in multiple locations

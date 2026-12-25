@@ -5,13 +5,13 @@ navTitle: Apiarios
 layout: products
 ---
 
-### 🎬 Demostración
-
-<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/YJqAqLw-cKY" title="Demostración de la gestión de apiarios (en inglés)" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 ### 🎯 Propósito
 
 Organiza tus colmenas por ubicación o grupo de gestión mediante apiarios. Es útil para apicultores con varias parcelas, ubicaciones temporales de polinización o colonias que se revisan siguiendo rutas distintas.
+
+### 🎬 Demostración
+
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/YJqAqLw-cKY" title="Demostración de la gestión de apiarios (en inglés)" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🎭 Historia de usuario
 

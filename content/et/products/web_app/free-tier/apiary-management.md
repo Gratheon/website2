@@ -4,12 +4,12 @@ title: 📦 Mesila haldus
 layout: products
 ---
 
+### 🎯 Eesmärk
+Korralda tarud asukoha või haldusgrupi järgi mesilateks. See sobib mesinikele, kelle tarud paiknevad mitmes kohas või kellel on vaja planeerida ülevaatuste marsruute.
+
 ### 🎬 Demo
 
 <iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/YJqAqLw-cKY" title="Mesila halduse demo (inglise keeles)" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-### 🎯 Eesmärk
-Korralda tarud asukoha või haldusgrupi järgi mesilateks. See sobib mesinikele, kelle tarud paiknevad mitmes kohas või kellel on vaja planeerida ülevaatuste marsruute.
 
 ### 🎭 Kasutajalugu
 - Mesiniku jaoks, kellel on tarusid mitmes asukohas,

@@ -5,13 +5,13 @@ navTitle: Ruchers
 layout: products
 ---
 
-### 🎬 Démonstration
-
-<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/YJqAqLw-cKY" title="Démonstration de la gestion des ruchers (en anglais)" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 ### 🎯 Objectif
 
 Organiser les ruches par emplacement ou par groupe de gestion grâce aux ruchers. Cette structure convient aux apiculteurs qui gèrent plusieurs sites, des emplacements saisonniers de pollinisation ou des colonies regroupées par tournée d’inspection.
+
+### 🎬 Démonstration
+
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/YJqAqLw-cKY" title="Démonstration de la gestion des ruchers (en anglais)" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🎭 Histoire utilisateur
 
