@@ -16,8 +16,6 @@ Specifically:
 
 Group by resources:
 
-- honey estimate
-    - how many frames with honey got extracted for harvest
 - wax estimate
     - how many frames got extracted with honey → cap removal = wax
     - how many frames have brown foundation and need melting

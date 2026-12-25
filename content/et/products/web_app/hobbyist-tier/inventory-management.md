@@ -27,3 +27,4 @@ Arve saab muuta käsitsi või sünkroonida automaatselt aktiivsete tarude strukt
 - **Automaatne sünkroonimine**: taru struktuuri muudatused vähendavad või suurendavad laoseisu.
 - **Visuaalne varuindikaator**: ruudustik annab kiire ülevaate kogusest.
 - **Käsitsi muutmine**: suurenda, vähenda või sisesta täpne arv.
+- **[Meekorje](/products/web_app/hobbyist-tier/honey-harvests/)**: võetud raamid ja korpused lähevad lattu ning iga taru meesaak salvestatakse.

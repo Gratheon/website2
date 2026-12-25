@@ -27,3 +27,4 @@ Counts can be updated manually or **automatically synced from your active hives*
 - **Auto-sync toggle** — automatically deduct from warehouse when hive sections or frames are updated
 - **Visual stock indicator** — square grid gives a quick at-a-glance view of how much you have
 - **Manual count editing** — increment/decrement or type exact values directly
+- **[Honey harvests](honey-harvests.md)** — harvested frames and supers return to stock, and the honey yield of every hive is saved

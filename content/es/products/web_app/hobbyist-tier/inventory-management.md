@@ -29,3 +29,4 @@ Los recuentos pueden actualizarse manualmente o **sincronizarse automáticamente
 - **Interruptor de sincronización automática** - descuenta automáticamente del almacén cuando se actualizan secciones o cuadros de una colmena.
 - **Indicador visual de stock** - una cuadrícula de cuadrados ofrece una vista rápida de cuánto material tienes.
 - **Edición manual del recuento** - aumenta, reduce o escribe valores exactos directamente.
+- **[Cosechas de miel](/products/web_app/hobbyist-tier/honey-harvests/)** - los cuadros y alzas cosechados vuelven al almacén y se guarda la producción de miel de cada colmena.
