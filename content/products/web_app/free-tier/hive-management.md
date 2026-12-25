@@ -5,7 +5,9 @@ layout: products
 ---
 
 ### 🎯 Purpose
-Create and manage individual hive records within your apiaries, tracking each colony's unique characteristics, equipment setup, and management history.
+Create and manage individual hive records within your apiaries, tracking each colony's queen, equipment setup, and management history.
+
+<!--VIDEO-->
 
 ### 🎭 User Story
 - As a beekeeper managing multiple colonies
@@ -13,17 +15,17 @@ Create and manage individual hive records within your apiaries, tracking each co
 - So that I can track each colony separately with its own photos, notes, and equipment
 
 ### 🚀 Key Benefits
-- **Digital Hive Records**: Create individual profiles for each colony with name, color, and notes
-- **Visual Organization**: Color-code your hives to match physical paint colors for easy identification
-- **Equipment Tracking**: Track boxes, frames, and sections within each hive structure
-- **Colony History**: View complete timeline of inspections, photos, and activities per hive
-- **Status Monitoring**: Mark hives as active, queenless, preparing to swarm, or collapsed
+- **Digital Hive Records**: One page per colony with its number, queen, box colors and notes
+- **Visual Organization**: Color each section to match the paint on the real box
+- **Equipment Tracking**: Track boxes, frames, queen excluder, feeder, entrance and other parts of each hive
+- **Colony History**: Added and removed parts are logged with the date, and you can write your own entries
+- **Lost Colonies**: Mark a colony as collapsed with the date and the cause, and keep its record
 - **Device Integration**: Connect entrance observers, scales, and sensors to specific hives
 
 ### 💡 Use Cases
 
 **New Hive Setup**
-Got a new package or nuc? Create a hive record with its starting configuration (1 box, 10 frames), add photos of the first inspection, and track growth over time.
+Got a new package or nuc? Create a hive record with its starting configuration (1 box, 10 frames), add frame photos from the first inspection, and track growth over time.
 
 **Color-Coded Identification**
 Paint your hives different colors? Set matching colors in the app so you can quickly identify which digital record corresponds to which physical hive in your yard.
@@ -36,25 +38,23 @@ Track how many boxes and frames each hive has. When adding supers or removing ho
 
 ### 🎓 How to Use
 
-1. **Create a hive** - Click "Add Hive" within your chosen apiary
-2. **Name your colony** - Give it a memorable name (or use auto-generated names)
-3. **Choose colors** - Select colors matching your physical hive paint
-4. **Set structure** - Define initial boxes and frame count
-5. **Add notes** - Record colony origin, queen type, or special characteristics
-6. **Track over time** - Add inspection records, photos, and observations
+1. **Create a hive** - Click **Add hive** next to the apiary name
+2. **Describe the box** - Choose the type (vertical, horizontal or nucleus), hive number, section count and frame count
+3. **Add the queen** - Take the suggested name or type your own, then add her race and year
+4. **Save** - Click **Install** to open the page of the new hive
+5. **Set colors and notes** - Click **Edit**, pick a color for each section, and write notes
+6. **Keep the structure current** - Use **Add super**, **Add queen excluder** and the other buttons when the real hive changes
 
 #### 🎨 Hive Identification Tips
-- Use distinctive names: "Yellow Powerhouse", "South Corner", "Gentle Giants"
+- Use the number painted on the box as the hive number, or leave it empty to get the next free number
 - Match digital colors to physical hive paint for easy field reference
 - Add notes about hive location within apiary: "closest to gate", "under oak tree"
-- Photo the hive exterior during setup for quick visual identification
+- Print a [QR code sticker](qr-code-generation.md) to open the record with your phone
 
 ### 📊 Hive Status Options
-- **Active** - Normal, healthy colony
-- **Queenless** - No queen detected, may need intervention
-- **Preparing to Swarm** - Queen cells present, consider split
-- **Weak** - Low bee population, may need support
-- **Collapsed** - Colony died or absconded (historical record)
+- **Active** - The colony is alive and you can edit its record
+- **Collapsed** - The colony died or left. Set it with **Mark as Collapsed** in the "…" menu
+- **Merged** - The colony was joined with another one, see [Join bee colonies](../hobbyist-tier/join-bee-colonies.md)
 
 ### 🔗 Integration Features
 - Connect entrance observers to track bee traffic
@@ -64,4 +64,4 @@ Track how many boxes and frames each hive has. When adding supers or removing ho
 
 
 ---
-**Last Updated**: December 5, 2025
+**Last Updated**: December 25, 2026

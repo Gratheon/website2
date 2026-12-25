@@ -8,23 +8,25 @@ layout: products
 ### 🎯 Zweck
 Erstellen und verwalten Sie einzelne Beuten innerhalb Ihrer Bienenstände. Jede Beute bekommt einen eigenen digitalen Datensatz mit Farbe, Aufbau, Notizen, Verlauf und Gerätebezug.
 
+<!--VIDEO-->
+
 ### 🎭 Nutzergeschichte
 - Als Imker mit mehreren Völkern
 - möchte ich jede Beute separat erfassen und organisieren,
 - damit Fotos, Durchsichten, Ausstattung und Beobachtungen sauber dem richtigen Volk zugeordnet bleiben.
 
 ### 🚀 Wichtigste Vorteile
-- **Digitale Beutenakten**: Name, Farbe, Standortnotiz und aktueller Zustand pro Beute.
-- **Visuelle Orientierung**: Farben in der App können zur Lackierung oder Markierung vor Ort passen.
-- **Ausstattung verfolgen**: Zargen, Rähmchen, Böden und weitere Abschnitte strukturiert dokumentieren.
-- **Völkerverlauf**: Durchsichten, Fotos, Behandlungen und Notizen bleiben historisch nachvollziehbar.
-- **Statusüberblick**: Beuten als aktiv, weisellos, schwarmbereit, schwach oder zusammengebrochen markieren.
+- **Digitale Beutenakten**: Nummer, Königin, Zargenfarben und Notizen auf einer Seite pro Volk.
+- **Visuelle Orientierung**: Jede Zarge bekommt in der App die Farbe der echten Zarge.
+- **Ausstattung verfolgen**: Zargen, Rähmchen, Absperrgitter, Futterzarge, Flugloch und weitere Teile dokumentieren.
+- **Völkerverlauf**: Hinzugefügte und entfernte Teile werden mit Datum protokolliert, eigene Einträge sind möglich.
+- **Verlorene Völker**: Ein Volk mit Datum und Ursache als zusammengebrochen markieren, der Datensatz bleibt erhalten.
 - **Geräteintegration**: Entrance Observer, Waagen und Sensoren einer konkreten Beute zuordnen.
 
 ### 💡 Anwendungsfälle
 
 **Neue Beute anlegen**
-Nach dem Einschlagen eines Kunstschwarms oder Ablegers legen Sie eine Beute mit Startaufbau an, fügen erste Fotos hinzu und verfolgen die Entwicklung über die Saison.
+Nach dem Einschlagen eines Kunstschwarms oder Ablegers legen Sie eine Beute mit Startaufbau an, fügen erste Rähmchenfotos hinzu und verfolgen die Entwicklung über die Saison.
 
 **Farbcodierte Orientierung**
 Wenn Beuten im Feld unterschiedliche Farben haben, können dieselben Farben in der App genutzt werden, um digitale und physische Beute schneller zuzuordnen.
@@ -36,25 +38,23 @@ Vergleichen Sie Völker am selben Bienenstand: Welche Beute sammelt mehr Pollen,
 Beim Aufsetzen von Honigräumen oder Entfernen von Zargen aktualisieren Sie die Struktur, damit die digitale Beute dem realen Aufbau entspricht.
 
 ### 🎓 Verwendung
-1. **Beute erstellen** – Im gewünschten Bienenstand auf „Beute hinzufügen“ klicken.
-2. **Volk benennen** – Einen eindeutigen Namen vergeben oder automatisch generieren lassen.
-3. **Farben wählen** – Farben passend zur physischen Beute setzen.
-4. **Aufbau festlegen** – Anfangszargen und Rähmchenzahl eintragen.
-5. **Notizen ergänzen** – Herkunft, Königin, Standortdetails oder Besonderheiten speichern.
-6. **Verlauf pflegen** – Durchsichten, Fotos und Beobachtungen regelmäßig ergänzen.
+1. **Beute erstellen** – Neben dem Namen des Bienenstands auf **Add hive** klicken.
+2. **Beute beschreiben** – Typ (vertikal, horizontal oder Ableger), Nummer, Anzahl der Zargen und Rähmchen eintragen.
+3. **Königin eintragen** – Den vorgeschlagenen Namen übernehmen oder einen eigenen eingeben, dazu Rasse und Jahr.
+4. **Speichern** – Mit **Install** öffnet sich die Seite der neuen Beute.
+5. **Farben und Notizen** – Auf **Edit** klicken, jeder Zarge eine Farbe geben und Notizen schreiben.
+6. **Aufbau aktuell halten** – Mit **Add super**, **Add queen excluder** und den anderen Schaltflächen Änderungen übernehmen.
 
 #### 🎨 Tipps zur Beutenidentifikation
-- Aussagekräftige Namen verwenden, z. B. „Gelbe Königin“, „Süd-Ecke“ oder „Ableger 2025“.
+- Die Nummer auf der Beute als Beutennummer verwenden oder das Feld leer lassen, dann wird die nächste freie Nummer vergeben.
 - Digitale Farben an die reale Markierung anpassen.
 - Standortdetails wie „am Tor“ oder „unter der Eiche“ notieren.
-- Beim Einrichten ein Außenfoto der Beute speichern.
+- Einen [QR-Aufkleber](qr-code-generation.md) drucken, um den Datensatz mit dem Handy zu öffnen.
 
 ### 📊 Statusoptionen
-- **Aktiv** – normales, gesundes Volk.
-- **Weisellos** – keine Königin gefunden, Eingriff möglich.
-- **Schwarmbereit** – Weiselzellen oder Schwarmzeichen vorhanden.
-- **Schwach** – niedrige Bienenmasse, Unterstützung prüfen.
-- **Zusammengebrochen** – Volk ist abgestorben oder ausgezogen; Datensatz bleibt historisch erhalten.
+- **Aktiv** – Das Volk lebt, der Datensatz ist bearbeitbar.
+- **Zusammengebrochen** – Das Volk ist abgestorben oder ausgezogen. Im Menü „…“ mit **Mark as Collapsed** setzen.
+- **Vereinigt** – Das Volk wurde mit einem anderen [vereinigt](../hobbyist-tier/join-bee-colonies.md).
 
 ### 🔗 Verwandte Funktionen
 - [Bienenstandsverwaltung](/de/products/web_app/free-tier/apiary-management/)
@@ -62,4 +62,4 @@ Beim Aufsetzen von Honigräumen oder Entfernen von Zargen aktualisieren Sie die 
 - [Telemetriespeicherung](/de/products/web_app/pro-tier/hive-telemetry-storage/)
 
 ---
-**Zuletzt aktualisiert**: 5. Dezember 2025
+**Zuletzt aktualisiert**: 25. Dezember 2026

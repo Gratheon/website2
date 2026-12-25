@@ -9,6 +9,8 @@ layout: products
 
 Crear y administrar registros individuales de colmenas dentro de los apiarios, con seguimiento de características de la colonia, configuración del equipo e historial de manejo.
 
+<!--VIDEO-->
+
 ### 🎭 Historia de usuario
 
 - Como apicultor que gestiona varias colonias,
@@ -17,18 +19,18 @@ Crear y administrar registros individuales de colmenas dentro de los apiarios, c
 
 ### 🚀 Beneficios clave
 
-- **Registros digitales de colmena**: perfiles con nombre, color y notas.
-- **Organización visual**: colores digitales que coinciden con la pintura física.
-- **Seguimiento del equipo**: cajas, cuadros y secciones de cada estructura.
-- **Historial de colonia**: línea temporal de inspecciones, fotos y actividades.
-- **Estado de la colmena**: activa, sin reina, preparándose para enjambrar, débil o colapsada.
+- **Registros digitales de colmena**: una página por colonia con número, reina, colores y notas.
+- **Organización visual**: cada sección tiene el color de la caja real.
+- **Seguimiento del equipo**: cajas, cuadros, excluidor de reina, alimentador, piquera y otras partes.
+- **Historial de colonia**: las partes añadidas y retiradas se registran con su fecha, y puedes escribir tus propias entradas.
+- **Colonias perdidas**: marca una colonia como colapsada con fecha y causa, y conserva su registro.
 - **Integración con dispositivos**: vincula observadores de piquera, básculas y sensores.
 
 ### 💡 Casos de uso
 
 **Alta de una nueva colmena**
 
-¿Recibiste un paquete o núcleo? Crea el registro con su configuración inicial, añade fotos de la primera revisión y sigue su crecimiento.
+¿Recibiste un paquete o núcleo? Crea el registro con su configuración inicial, añade fotos de los cuadros de la primera revisión y sigue su crecimiento.
 
 **Identificación por color**
 
@@ -44,27 +46,25 @@ Registra cuántas cajas y cuadros tiene cada colmena. Al añadir alzas o retirar
 
 ### 🎓 Cómo usarlo
 
-1. **Crear una colmena**: pulsa “Añadir colmena” dentro del apiario elegido.
-2. **Nombrar la colonia**: usa un nombre reconocible o nombres generados automáticamente.
-3. **Elegir colores**: selecciona colores que coincidan con la colmena física.
-4. **Definir estructura**: indica cajas iniciales y número de cuadros.
-5. **Añadir notas**: registra origen de la colonia, tipo de reina o rasgos especiales.
-6. **Hacer seguimiento**: añade inspecciones, fotos y observaciones.
+1. **Crear una colmena**: pulsa **Add hive** junto al nombre del apiario.
+2. **Describir la caja**: elige el tipo (vertical, horizontal o núcleo), el número, las secciones y los cuadros.
+3. **Añadir la reina**: acepta el nombre sugerido o escribe el tuyo, e indica raza y año.
+4. **Guardar**: pulsa **Install** para abrir la página de la nueva colmena.
+5. **Colores y notas**: pulsa **Edit**, elige un color para cada sección y escribe notas.
+6. **Mantener la estructura al día**: usa **Add super**, **Add queen excluder** y los demás botones cuando cambie la colmena real.
 
 #### 🎨 Consejos de identificación
 
-- Usa nombres distintivos como “Amarilla fuerte”, “Esquina sur” o “Gigantes tranquilas”.
+- Usa como número el que está pintado en la caja, o deja el campo vacío para recibir el siguiente número libre.
 - Haz coincidir los colores digitales con la pintura física.
 - Añade notas de ubicación: “cerca de la puerta” o “bajo el roble”.
-- Fotografía el exterior de la colmena al crear el registro.
+- Imprime una [etiqueta QR](qr-code-generation.md) para abrir el registro con el teléfono.
 
 ### 📊 Opciones de estado
 
-- **Activa**: colonia normal y sana.
-- **Sin reina**: no se detecta reina y puede requerir intervención.
-- **Preparándose para enjambrar**: hay celdas reales y conviene valorar una división.
-- **Débil**: población baja que puede necesitar apoyo.
-- **Colapsada**: colonia muerta o abandonada, conservada como histórico.
+- **Activa**: la colonia está viva y su registro se puede editar.
+- **Colapsada**: la colonia murió o se fue. Se marca con **Mark as Collapsed** en el menú “…”.
+- **Unida**: la colonia se [unió con otra](../hobbyist-tier/join-bee-colonies.md).
 
 ### 🔗 Integraciones
 
@@ -74,4 +74,4 @@ Registra cuántas cajas y cuadros tiene cada colmena. Al añadir alzas o retirar
 - Ver datos de sensores en el contexto de cada colmena.
 
 ---
-**Última actualización**: 5 de diciembre de 2025
+**Última actualización**: 25 de diciembre de 2026
