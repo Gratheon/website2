@@ -1,0 +1,9 @@
+{{/* Pieces shared by the generated templates/front-*.html pages. About goes last, the log-in link is placed by the page. */}}
+{{define "front_nav"}}
+{{range .HeaderNav}}{{if not (or (contains .URL "/about/") (contains .URL "app.gratheon.com"))}}<a href="{{.URL}}">{{.Title}}</a>{{end}}{{end}}
+{{range .HeaderNav}}{{if contains .URL "/about/"}}<a href="{{.URL}}">{{.Title}}</a>{{end}}{{end}}
+{{end}}
+
+{{define "front_languages"}}
+{{range .Languages}}<a href="{{.URL}}" hreflang="{{.Code}}" lang="{{.Code}}"{{if .Active}} aria-current="page"{{end}}>{{.Label}}</a>{{end}}
+{{end}}

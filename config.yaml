@@ -709,7 +709,7 @@ navigation:
         - title: "À propos"
           url: "/fr/about/"
         - title: "Produits"
-          url: "/products/"
+          url: "/fr/products/"
         - title: "Recherche"
           url: "/fr/research/"
         - title: "Blog"

@@ -1,7 +1,5 @@
-{{define "gratheon_head"}}
-<!DOCTYPE html>
-<html lang="{{.Page.Language}}" dir="{{if or (eq .Page.Language "ar") (eq .Page.Language "he")}}rtl{{else}}ltr{{end}}">
-<head>
+{{/* Also used by the homepage, which has its own styles instead of main.css. */}}
+{{define "gratheon_meta"}}
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{.Page.Title}}{{if .Site.Site.Title}} | {{.Site.Site.Title}}{{end}}</title>
@@ -19,6 +17,13 @@
   {{if .MetaDescription}}<meta name="twitter:description" content="{{.MetaDescription}}">{{end}}
   {{if .SocialImageURL}}<meta name="twitter:image" content="{{.SocialImageURL}}">{{end}}
   {{end}}
+{{end}}
+
+{{define "gratheon_head"}}
+<!DOCTYPE html>
+<html lang="{{.Page.Language}}" dir="{{if or (eq .Page.Language "ar") (eq .Page.Language "he")}}rtl{{else}}ltr{{end}}">
+<head>
+  {{template "gratheon_meta" .}}
   {{if .CSSPath}}<link rel="stylesheet" href="{{.CSSPath}}">{{end}}
 </head>
 {{end}}
