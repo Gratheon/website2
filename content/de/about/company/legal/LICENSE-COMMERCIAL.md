@@ -1,189 +1,177 @@
 ---
-title: "KOMMERZIELLES LIZENZABKOMMEN GRATHEON"
+title: "Gratheon Kommerzielle Lizenzvereinbarung"
 ---
 
 Copyright (c) 2025 Gratheon OÜ
 
-Dieses kommerzielle Lizenzabkommen ("Vereinbarung") wird zwischen Gratheon ("Lizenzgeber") und dem Kunden, der im Bestellformular identifiziert ist ("Lizenznehmer"), geschlossen.
+Diese kommerzielle Lizenzvereinbarung ("Vereinbarung") wird zwischen Gratheon ("Lizenzgeber") und dem im Bestellformular genannten Kunden ("Lizenznehmer") geschlossen.
 
-WOHLWOLLER, der Lizenzgeber hat eine proprietäre Software für die Bienenstockverwaltung und -analyse entwickelt und besitzt (die "Software"); und
+Der Lizenzgeber hat proprietäre Software für die Verwaltung und Analyse von Bienenstöcken (die "Software") entwickelt und ist deren Eigentümer.
 
-WOHLWOLLER möchte der Lizenznehmer eine kommerzielle Lizenz erhalten, um die Software unter anderen Bedingungen als der GNU Affero General Public License v3 zu nutzen.
+Der Lizenznehmer möchte eine kommerzielle Lizenz erwerben, um die Software unter anderen Bedingungen als denen der GNU Affero General Public License v3 zu nutzen.
 
-JETZT IN ANBETRACHT DER GEGENSEITIGEN ZUSAGEN UND VEREINBARUNGEN HIERIN STIMMEN DIE PARTEIEN WIE FOLGT ZU:
+Unter Berücksichtigung der hierin enthaltenen gegenseitigen Zusagen und Vereinbarungen vereinbaren die Parteien daher Folgendes:
 
-## 1. DEFINITIONEN
+## 1. Definitionen
 
-### 1.1 "Software" bedeutet die Gratheon Bienenstockverwaltungsplattform, einschließlich aller damit verbundenen Dienste, APIs und zugehöriger Dokumentation.
+1.1 **"Software"** bezeichnet die Gratheon-Plattform zur Bienenstockverwaltung, einschließlich aller im Bestellformular angegebenen Komponenten, Module und Dienste.
 
-### 1.2 "Order Form" bedeutet ein vom Lizenzgeber ausgestelltes Bestellformular oder eine andere schriftliche Vereinbarung zwischen den Parteien über die Nutzung der Software.
+1.2 **"Kommerzielle Nutzung"** bezeichnet die Nutzung der Software zu kommerziellen Zwecken, einschließlich, aber nicht beschränkt auf umsatzgenerierende Tätigkeiten.
 
-### 1.3 "Benutzer" bedeutet jede natürliche Person, die von dem Lizenznehmer autorisiert ist, die Software gemäß dieser Vereinbarung zu nutzen.
+1.3 **"Bestellformular"** bezeichnet das Dokument, in dem die lizenzierten Komponenten, die Anzahl der Benutzer und Bienenstöcke, die Bereitstellungsart, die Gebühren und die Laufzeit festgelegt sind.
 
-## 2. LIZENZIERUNG UND NUTZUNG
+## 2. Lizenzeinräumung
 
-### 2.1 Erteilung einer begrenzten Lizenz
+2.1 Vorbehaltlich der Bedingungen dieser Vereinbarung und der Zahlung der anfallenden Gebühren räumt der Lizenzgeber dem Lizenznehmer eine nicht ausschließliche, nicht übertragbare Lizenz ein:
 
-Der Lizenzgeber gewährt dem Lizenznehmer eine nicht-exklusive, übertragbare und zeitlich unbegrenzte Lizenz zur Nutzung der Software im Einklang mit den Bestimmungen dieser Vereinbarung und des Bestellformulars.
+- (a) die Software zu nutzen, auszuführen und anzuzeigen
+- (b) die Software für den internen Gebrauch zu verändern
+- (c) die Software auf der Infrastruktur des Lizenznehmers bereitzustellen (On-Premise-Lizenz) oder die gehostete Version zu nutzen (SaaS-Lizenz)
+- (d) die Software für die Kommerzielle Nutzung zu verwenden
 
-### 2.2 Benutzerdefinierte Nutzung
+2.2 Diese Lizenz befreit den Lizenznehmer ausdrücklich von den Anforderungen der GNU Affero General Public License v3, einschließlich:
 
-(a) Der Lizenznehmer darf die Software nur für interne Geschäfts- oder Forschungsaktivitäten nutzen.
-(b) Die Software darf nicht ohne vorherige schriftliche Genehmigung des Lizenzgebers an Dritte weitergegeben, unterlizenziert oder anderweitig verfügbar gemacht werden.
-(c) Das Recht auf Nutzung wird auf eine im Bestellformular angegebene Anzahl von Benutzern beschränkt.
+- (a) keine Pflicht zur Offenlegung des Quellcodes
+- (b) keine Pflicht, Änderungen unter der AGPL zu lizenzieren
+- (c) keine Copyleft-Verpflichtungen gegenüber nachgelagerten Nutzern
 
-### 2.3 Besondere Nutzungsbedingungen
+## 3. Beschränkungen
 
-(a) Der Lizenznehmer ist dafür verantwortlich, alle Benutzer zu autorisieren und über die Bestimmungen dieser Vereinbarung sowie jegliche interne Richtlinie oder Anweisung des Lizenzgebers zur Nutzung der Software zu informieren.
-(b) Die im Bestellformular festgelegten Bedingungen gelten für alle Nutzer.
+3.1 Der Lizenznehmer darf NICHT:
 
-## 3. VERGÜTUNG UND ZAHLUNGSBEDINGUNGEN
+- (a) die Software als eigenständiges Produkt weiterverbreiten, weiterverkaufen oder unterlizenzieren
+- (b) die Software nutzen, um Dritten konkurrierende SaaS-Dienste zur Bienenstockverwaltung anzubieten
+- (c) Eigentumshinweise, Kennzeichnungen oder Marken entfernen oder verändern
+- (d) die Software zurückentwickeln, dekompilieren oder disassemblieren (soweit nicht gesetzlich zulässig)
+- (e) Zugangsdaten oder Lizenzschlüssel an nicht autorisierte Benutzer weitergeben
 
-### 3.1 Lizenzgebühren und Zahlungsbedingungen
+3.2 Die Anzahl der Benutzer und Bienenstöcke sowie der Umfang der Bereitstellung sind gemäß den Angaben im Bestellformular beschränkt.
 
-(a) Der Lizenznehmer zahlt dem Lizenzgeber die in der Orderform angegebenen Gebühren unter den in dieser Vereinbarung festgelegten Bedingungen.
-(b) Alle Beträge in dieser Vereinbarung verstehen sich zuzüglich der gesetzlichen Umsatzsteuer (VAT), sofern nicht anders angegeben.
-(c) Wenn nicht anderweitig vereinbart, sind alle Gebühren bei oder vor Lieferung der Software fällig und sofort nach Ausstellung einer Rechnung zahlbar.
+## 4. Enterprise-Lizenz
 
-### 3.2 Verzug
+Die Enterprise-Lizenz umfasst:
 
-(a) Beträge, die überfällig sind, werden gemäß dem in Artikel 9 dieses Abkommens aufgeführten Zinssatz verzinst.
-(b) Zinsen gemäß Abs. (a) laufen ab Ablauf der Fälligkeit bis zum Tag der vollständigen Bezahlung.
-(c) Bei Zahlungsverzug kann der Lizenzgeber diese Vereinbarung mit sofortiger Wirkung kündigen und/oder die Nutzung der Software durch den Lizenznehmer einschränken oder beenden.
+4.1 Bereitstellungsoptionen
 
-### 3.3 Steuerliche Bestimmungen
+- On-Premise-Bereitstellung auf der Infrastruktur des Lizenznehmers
+- Cloud-/gehostete Bereitstellungsoption
+- Unterstützung bei individueller Bereitstellung
 
-Alle Steuern, Abgaben oder anderen staatlichen oder föderalen Gebühren (einschließlich Mehrwertsteuer) werden vom Lizenznehmer getragen und bezahlt.
+4.2 Support und Wartung
 
-## 4. KONFIDENTIALITÄT UND DATENSCHUTZ
+- E-Mail- und Ticket-Support
+- Fehlerbehebungen und Sicherheitspatches
+- Regelmäßige Softwareaktualisierungen
+- Technische Unterstützung bei Bereitstellung und Integration
 
-### 4.1 Vertraulichkeit
+4.3 Anpassungsrechte
 
-(a) Jede Partei ("empfangende Partei") verpflichtet sich, alle Informationen, die ihr im Zusammenhang mit dieser Vereinbarung oder der Nutzung der Software bekannt werden (die "vertraulichen Informationen"), vertraulich zu behandeln und nur für die Erfüllung ihrer Pflichten aus dieser Vereinbarung zu verwenden.
-(b) Die Vertraulichkeitsbestimmungen dieses Abschnitts gelten nicht für Informationen:
-    - die bereits öffentlich bekannt sind oder werden (außer aufgrund eines Verstoßes gegen diese Vereinbarung);
-    - die vor Offenlegung durch den anderen Teil rechtmäßig bekannt waren;
-    - die von der Empfangspartei unabhängig entwickelt und erstellt wurden, wie dies durch akzeptable Beweise nachgewiesen wird;
-    - die rechtmäßig von einem Dritten ohne Beschränkungen oder Verpflichtungen erhalten werden.
+- Veränderung der Software für den internen Gebrauch
 
-### 4.2 Datenschutz
+4.4 Umfang
 
-(a) Wenn der Lizenznehmer im Rahmen der Nutzung der Software personenbezogene Daten erhält, unterliegt er allen anwendbaren Datenschutzgesetzen und -vorschriften (einschließlich der DSGVO).
-(b) Der Lizenzgeber ist berechtigt, die Verarbeitung personenbezogener Daten durch den Lizenznehmer zu überwachen.
+- Anzahl der Benutzer, Bienenstöcke und Funktionen gemäß Bestellformular
+- Individuelle SLA-Garantien verfügbar (sofern im Bestellformular angegeben)
+- Optionen für Prioritäts-Support verfügbar (sofern im Bestellformular angegeben)
 
-## 5. GEISTIGES EIGENTUM
+## 5. Gebühren und Zahlung
 
-### 5.1 Eigentum an geistigem Eigentum
+5.1 Der Lizenznehmer verpflichtet sich, die im Bestellformular angegebenen Gebühren zu zahlen.
 
-(a) Alles geistige Eigentum in Bezug auf die Software und ihre Komponenten bleibt ausschließliches Eigentum des Lizenzgebers oder seiner Lizenzgeber.
-(b) Diese Vereinbarung überträgt keine Rechte am geistigen Eigentum des Lizenzgebers, außer wie ausdrücklich in dieser Vereinbarung gewährt.
+5.2 Die Gebühren richten sich nach:
 
-### 5.2 Rückgabe von Materialien
+- Anzahl der Benutzer
+- Anzahl der Bienenstöcke
+- Bereitstellungsart (Cloud oder On-Premise)
+- Support-Stufe
+- Vertragslaufzeit
 
-Bei Beendigung dieser Vereinbarung gibt der Lizenznehmer alle Materialien und Informationen zurück, die vom Lizenzgeber oder seinen Auftraggebern im Zusammenhang mit dieser Vereinbarung bereitgestellt werden.
+5.3 Zahlungsbedingungen: 30 Tage netto ab Rechnungsdatum.
 
-## 6. WIDERTELEISTUNG UND HAFUNGSAUSSCHLUSS
+5.4 Bei verspäteten Zahlungen fallen Zinsen in Höhe von 1,5 % pro Monat oder in der gesetzlich zulässigen Höchsthöhe an.
 
-### 6.1 Widerleistung
+## 6. Geistiges Eigentum
 
-(a) Der Lizenzgeber leistet dem Lizenznehmer gegenüber keine ausdrückliche oder stillschweigende Zusicherung, Gewährleistung oder Bedingung außer denjenigen, die in dieser Vereinbarung ausdrücklich dargelegt sind.
-(b) Die Software wird "WIE BESEHEN" und "WIE VERFÜGBAR" bereitgestellt.
+6.1 Der Lizenzgeber behält alle Rechte, Eigentumsrechte und Ansprüche an der Software.
 
-### 6.2 Haftungsbeschränkung
+6.2 Der Lizenznehmer ist Eigentümer der von ihm an der Software vorgenommenen Änderungen, räumt dem Lizenzgeber jedoch eine unbefristete, gebührenfreie Lizenz ein, solche Änderungen in die Software zu übernehmen.
 
-(a) Der Lizenzgeber haftet weder für indirekte oder Folgeschäden noch für spezielle, zufällige oder konventionelle Schäden jeglicher Art (einschließlich, aber nicht beschränkt auf entgangenen Gewinn, Verlust von Geschäften, Betriebsunterbrechung oder Datenverlust), die aus dieser Vereinbarung oder der Nutzung der Software entstehen.
-(b) Diese Haftungsbeschränkungen gelten unabhängig davon, ob der Lizenzgeber über die Möglichkeit solcher Schäden informiert wurde und unabhängig davon, ob eine vertragliche Haftung, Fahrlässigkeit oder andere Rechtstheorie vorliegt.
+6.3 Der Lizenznehmer ist Eigentümer aller Daten, die in die Software eingegeben oder von ihr erzeugt werden.
 
-### 6.3 Keine Gewährleistung
+## 7. Vertraulichkeit
 
-(a) Der Lizenzgeber gewährleistet nicht, dass die Software den Anforderungen des Lizenznehmers entspricht oder uneingeschränkt verfügbar sein wird.
-(b) Der Lizenzgeber schließt jegliche stillschweigenden Garantien einschließlich aller impliziten Garantien der Marktgängigkeit, Eignung für einen bestimmten Zweck und Nichtverletzung aus.
+7.1 Jede Partei verpflichtet sich, die Vertraulichen Informationen der anderen Partei vertraulich zu behandeln.
 
-### 6.4 Keine Zusicherung
+7.2 **"Vertrauliche Informationen"** umfassen Quellcode, Geschäftsstrategien, Kundenlisten und Preise.
 
-Der Lizenzgeber gewährleistet nicht, dass die Software fehlerfrei oder unterbrechungsfrei ist.
+## 8. Gewährleistung
 
-## 7. VERTRAGSBEENDIGUNG UND AUSSETZUNG DER NUTZUNG
+8.1 Der Lizenzgeber gewährleistet, dass er berechtigt ist, diese Lizenz einzuräumen.
 
-### 7.1 Beendigung durch den Lizenznehmer
+8.2 DIE SOFTWARE WIRD "WIE BESEHEN" OHNE AUSDRÜCKLICHE ODER STILLSCHWEIGENDE GEWÄHRLEISTUNG JEGLICHER ART BEREITGESTELLT, EINSCHLIESSLICH, ABER NICHT BESCHRÄNKT AUF GEWÄHRLEISTUNGEN DER MARKTGÄNGIGKEIT, DER EIGNUNG FÜR EINEN BESTIMMTEN ZWECK UND DER NICHTVERLETZUNG VON RECHTEN DRITTER.
 
-(a) Der Lizenznehmer kann diese Vereinbarung mit sofortiger Wirkung beenden, indem er dem Lizenzgeber eine schriftliche Mitteilung über die Kündigung der Lizenz erteilt.
-(b) Nach einer wirksamen Kündigung durch den Lizenznehmer wird der Lizenznehmer verpflichtet:
-    - sofort aufhören, die Software oder Teile davon zu nutzen;
-    - alle Kopien der Software zerstören oder vernichten; und
-    - jede Nutzung der Software einstellen.
+8.3 Der Lizenzgeber gewährleistet nicht, dass die Software fehlerfrei oder unterbrechungsfrei funktioniert.
 
-### 7.2 Beendigung durch den Lizenzgeber
+## 9. Haftungsbeschränkung
 
-(a) Der Lizenzgeber kann diese Vereinbarung mit sofortiger Wirkung beenden, indem er dem Lizenznehmer eine schriftliche Kündigungsnachricht erteilt:
-    - wenn der Lizenznehmer wesentliche Bestimmungen dieser Vereinbarung verletzt und der Verstoss innerhalb von 14 Tagen nach Mitteilung des Verstoßes nicht behoben wird; oder
-    - wenn der Lizenznehmer zahlungsunfähig ist oder ein Verfahren zur Zwangsverwaltung, Liquidation, Insolvenz oder Entlassung eines Treuhänders oder eines ähnlichen Verfahrens durchläuft.
+9.1 SOWEIT GESETZLICH MAXIMAL ZULÄSSIG, HAFTET DER LIZENZGEBER IN KEINEM FALL FÜR INDIREKTE, BEILÄUFIG ENTSTANDENE, BESONDERE, FOLGE- ODER STRAFSCHÄDEN.
 
-### 7.3 Auswirkungen einer Kündigung
+9.2 DIE GESAMTHAFTUNG DES LIZENZGEBERS ÜBERSTEIGT NICHT DIE GEBÜHREN, DIE DER LIZENZNEHMER IN DEN 12 MONATEN VOR DEM ANSPRUCH GEZAHLT HAT.
 
-(a) Bei Beendigung dieser Vereinbarung werden alle dem Lizenzgeber zustehenden Beträge fällig und sofort zahlbar.
-(b) Der Lizenznehmer verpflichtet sich nach einer wirksamen Kündigung, jegliche Nutzung der Software einzustellen und alle Kopien der Software zu zerstören oder zu vernichten.
+## 10. Laufzeit und Kündigung
 
-### 7.4 Verbleibende Bestimmungen
+10.1 Diese Vereinbarung beginnt mit dem Datum des Inkrafttretens und gilt für die im Bestellformular angegebene Laufzeit.
 
-Alle Bestimmungen dieser Vereinbarung, die nach ihrer Beendigung in Kraft bleiben sollen, werden durch diese Beendigung nicht beeinträchtigt.
+10.2 Jede Partei kann bei einer wesentlichen Vertragsverletzung kündigen, wenn die Verletzung nicht innerhalb von 30 Tagen nach schriftlicher Mitteilung behoben wird.
 
-## 8. ALLGEMEINE BESTIMMUNGEN
+10.3 Bei Beendigung:
 
-### 8.1 Übertragung
+- (a) muss der Lizenznehmer die Nutzung der Software einstellen
+- (b) darf der Lizenznehmer Daten behalten, muss jedoch Kopien der Software löschen
+- (c) besteht bei unbefristeten Lizenzen die Lizenz fort, der Support endet jedoch
+- (d) sind gezahlte Gebühren nicht erstattungsfähig
 
-(a) Der Lizenzgeber kann alle oder einen Teil seiner Rechte und Pflichten unter dieser Vereinbarung auf eine andere Partei übertragen.
-(b) Der Lizenznehmer darf seine Rechte unter dieser Vereinbarung nicht ohne vorherige schriftliche Zustimmung des Lizenzgebers an Dritte abtreten.
+## 11. Allgemeine Bestimmungen
 
-### 8.2 Verzögerung
+11.1 Anwendbares Recht: Estland
 
-Keine Versäumnis oder Verzögerung einer Partei, ein Recht gegenüber der anderen Partei auszuüben, das aus dieser Vereinbarung herrührt, wirkt als Verzicht auf dieses Recht oder die Ausübung eines anderen Rechts.
+11.2 Gesamte Vereinbarung: Diese Vereinbarung und das Bestellformular stellen die gesamte Vereinbarung dar.
 
-### 8.3 Trennbarkeit
+11.3 Änderungen: Bedürfen der Schriftform und der Unterschrift beider Parteien.
 
-Wenn eine Bestimmung dieser Vereinbarung von einem Gericht oder einer zuständigen Behörde für ungültig, nicht durchsetzbar oder unwirksam befunden wird, berührt dies die Gültigkeit und Durchsetzbarkeit der verbleibenden Bestimmungen in keiner Weise.
+11.4 Abtretung: Der Lizenznehmer darf ohne schriftliche Zustimmung des Lizenzgebers nicht abtreten.
 
-### 8.4 Änderung
+11.5 Salvatorische Klausel: Ist eine Bestimmung unwirksam, gelten die übrigen Bestimmungen fort.
 
-Der Lizenzgeber ist berechtigt, diese Vereinbarung jederzeit zu ändern, indem er den Lizenznehmer über die Änderungen benachrichtigt. Die geänderte Version dieser Vereinbarung tritt 30 Tage nach Zustellung an den Lizenznehmer in Kraft und gilt als von diesem akzeptiert, sofern er innerhalb dieses Zeitraums keine schriftliche Kündigung der Lizenz erteilt.
+## 12. Kontakt
 
-### 8.5 Vollständige Vereinbarung
+Bei Fragen zu dieser Lizenz wenden Sie sich an:
 
-Diese Vereinbarung bildet die vollständige Vereinbarung zwischen dem Lizenzgeber und dem Lizenznehmer über den Gegenstand dieser Vereinbarung und ersetzt alle vorherigen Vereinbarungen oder Verständnisse zwischen den Parteien in Bezug auf denselben Gegenstand.
-
-## 9. ANWENDBARES RECHT UND STREITBEILEGUNG
-
-### 9.1 Anwendbares Recht
-
-Diese Vereinbarung und nicht vertragliche Ansprüche, die damit verbunden sind, unterliegen dem estnischen Recht.
-
-### 9.2 Gerichtsstand
-
-(a) Für Streitigkeiten aus oder im Zusammenhang mit dieser Vereinbarung sind die Gerichte in Estland zuständig.
-(b) Der Lizenznehmer ist berechtigt, Klagen vor einem anderen zuständigen Gericht gemäß den anwendbaren Rechtsvorschriften einzureichen.
-
-## 10. KONTAKT
-
-Bei Fragen zu diesem Abkommen kontaktieren Sie:
-E-Mail: pilot@gratheon.com
-Website: [gratheon.com](../../../index.md)
+- E-Mail: pilot@gratheon.com
+- Website: [gratheon.com](../../../index.md)
 
 ---
 
-## AKZEPTANZ
+## Annahme
 
-Durch Unterzeichnung des Bestellformulars oder Nutzung der Software unter dieser kommerziellen Lizenz stimmt der Lizenznehmer den Bestimmungen dieses Abkommens zu.
+Durch Unterzeichnung des Bestellformulars oder Nutzung der Software unter dieser kommerziellen Lizenz erklärt sich der Lizenznehmer mit den Bedingungen dieser Vereinbarung einverstanden.
 
-_______________________________________________________________________________
+---
 
-Lizenzgeber: Gratheon OÜ
+**Lizenzgeber:** Gratheon OÜ
+
 Datum: _______________
+
 Unterschrift: _______________
 
-_______________________________________________________________________________
+---
 
-Lizenznehmer: [Firmenname]
+**Lizenznehmer:** [Firmenname]
+
 Datum: _______________
+
 Unterschrift: _______________
+
 Name: _______________
+
 Position: _______________

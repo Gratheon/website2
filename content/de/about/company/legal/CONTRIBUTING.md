@@ -1,12 +1,12 @@
 ---
-title: "MITARBEIT AN GRATHEON"
+title: "Zu Gratheon beitragen"
 ---
 
 Vielen Dank für Ihr Interesse, zu Gratheon beizutragen! Wir begrüßen Beiträge aus der Community.
 
 ## Mitwirkenden-Lizenzvereinbarung (CLA)
 
-Bevor wir Ihre Beiträge annehmen können, benötigen wir, dass Sie unsere Mitwirkenden-Lizenzvereinbarung (CLA) unterschreiben. Dies ist eine Standardpraxis für Open-Source-Projekte und hilft uns, klare Eigentums- und Lizenzierungsrechte am Code zu gewährleisten.
+Bevor wir Ihre Beiträge annehmen können, müssen Sie unsere Mitwirkenden-Lizenzvereinbarung (CLA) unterschreiben. Dies ist eine Standardpraxis für Open-Source-Projekte und hilft uns, klare Eigentums- und Lizenzierungsrechte am Code zu gewährleisten.
 
 ### Warum brauchen wir eine CLA?
 
@@ -67,7 +67,7 @@ Seien Sie respektvoll und konstruktiv in allen Interaktionen. Wir folgen den Sta
 4. **Testen Sie Ihre Änderungen** gründlich
 5. **Reichen Sie einen Pull Request ein** mit:
    - Klare Beschreibung der Änderungen
-   - Link zum related Issue, falls zutreffend
+   - Link zum zugehörigen Issue, falls zutreffend
    - Screenshots/Beispiele, falls relevant
 
 ### Codestandards

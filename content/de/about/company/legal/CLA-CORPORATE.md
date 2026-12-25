@@ -1,105 +1,149 @@
 ---
-title: "UNTERNEHMENS-MITARBEITERSCHRIFTLICHE VEREINBARUNG GRATHEON"
+title: "Gratheon Lizenzvereinbarung für Unternehmen als Mitwirkende (Corporate CLA)"
 ---
 
 Vielen Dank für Ihr Interesse, zu Gratheon ("Wir" oder "Uns") beizutragen.
 
-Diese Unternehmens-Mitarbeiterschriftliche Vereinbarung ("Vereinbarung") gilt für jeden Beitrag, der von einer Corporation an uns eingereicht wird. Sie dokumentiert die Rechte, die die Corporation uns einräumt.
+Diese Lizenzvereinbarung für Unternehmen als Mitwirkende ("Vereinbarung") gilt für jeden Beitrag, den ein Unternehmen bei Uns Einreicht. Sie dokumentiert die Rechte, die das Unternehmen Uns einräumt.
 
-Dies ist ein rechtlich verbindliches Dokument. Bitte lesen Sie es vor der Zustimmung sorgfältig durch. Die Vereinbarung kann mehr als eines von uns verwalteten Softwareprojekte abdecken.
+Dies ist ein rechtlich verbindliches Dokument. Bitte lesen Sie es sorgfältig durch, bevor Sie zustimmen. Die Vereinbarung kann mehr als ein von Uns verwaltetes Softwareprojekt abdecken.
 
-## 1. DEFINITIONEN
+## 1. Definitionen
 
-**"Sie"** bedeutet die Corporation, die diese Vereinbarung mit uns abschließt.
+**"Sie"** bezeichnet das Unternehmen, das diese Vereinbarung mit Uns abschließt.
 
-**"Corporation"** bedeutet eine Entität, die keine natürliche Person ist.
+**"Unternehmen"** bezeichnet einen Rechtsträger, der keine natürliche Person ist.
 
-**"Affiliates"** bedeutet andere Corporations, die kontrollieren, kontrolliert werden oder unter gemeinsamer Kontrolle mit der Corporation stehen.
+**"Verbundene Unternehmen"** bezeichnet andere Unternehmen, die das Unternehmen kontrollieren, von ihm kontrolliert werden oder mit ihm unter gemeinsamer Kontrolle stehen.
 
-**"Beitrag"** bedeutet jedes Werk der Urheberschaft, das Sie uns einreichen und bei dem Sie das Urheberrecht besitzen oder geltend machen. Beiträge schließen keine Arbeiten ein, die von Ihnen ausdrücklich schriftlich als "Kein Beitrag" markiert sind.
+**"Beitrag"** bezeichnet jedes urheberrechtlich geschützte Werk, das Sie bei Uns Einreichen und an dem Sie das Urheberrecht besitzen oder geltend machen. Werke, die von Ihnen schriftlich deutlich als "Kein Beitrag" gekennzeichnet sind, gelten nicht als Beiträge.
 
-**"Urheberrecht"** bedeutet alle Rechte, die Werke der Urheberschaft schützen, die Ihnen oder Ihren Affiliates gehören oder kontrolliert werden, einschließlich Urheberrecht, moralischer und nächster Rechte, wie angemessen für die volle Dauer ihres Bestehens.
+**"Urheberrecht"** bezeichnet alle Rechte zum Schutz von Werken, die Ihnen oder Ihren Verbundenen Unternehmen gehören oder von Ihnen oder diesen kontrolliert werden, einschließlich Urheberrechten, Urheberpersönlichkeitsrechten und verwandten Schutzrechten, soweit zutreffend, für die gesamte Dauer ihres Bestehens.
 
-**"Material"** bedeutet das Werk der Urheberschaft, das uns an Dritte zugänglich gemacht wird.
+**"Material"** bezeichnet das Werk, das Wir Dritten zur Verfügung stellen.
 
-**"Einreichen"** bedeutet jede Form elektronischer, mündlicher oder schriftlicher Kommunikation, die an uns oder unsere Vertreter gesendet wird.
+**"Einreichen"** bezeichnet jede Form elektronischer, mündlicher oder schriftlicher Kommunikation, die an Uns oder unsere Vertreter gesendet wird.
 
-**"Einreichungsdatum"** bedeutet das Datum, an dem Sie einen Beitrag bei uns einreichen.
+**"Einreichungsdatum"** bezeichnet das Datum, an dem Sie einen Beitrag bei Uns Einreichen.
 
-## 2. RECHTSÜBERLASSUNG
+## 2. Einräumung von Rechten
 
 ### 2.1 Urheberrechtslizenz
 
-(a) Sie behalten das Eigentum am Urheberrecht in Ihrem Beitrag und haben die gleichen Rechte zur Nutzung oder Lizenzierung des Beitrags, die Sie hätten, ohne diese Vereinbarung abzuschließen.
+(a) Sie behalten das Urheberrecht an Ihrem Beitrag und haben dieselben Rechte zur Nutzung oder Lizenzierung des Beitrags, die Sie ohne Abschluss der Vereinbarung gehabt hätten.
 
-(b) Soweit dies durch das einschlägige Recht gestattet ist, überlassen Sie uns eine unbefristete, weltweite, nicht-exklusive, übertragbare, lizenzgebührenfreie und unwiderrufliche Lizenz unter dem Urheberrecht, die den Beitrag umfasst, mit dem Recht zur Weiterlizenzierung dieser Rechte über mehrere Ebenen von Unterlizenznehmern hinweg, um den Beitrag als Teil des Materials zu vervielfältigen, zu ändern, darzustellen, aufzuführen und zu verbreiten; vorausgesetzt, dass diese Lizenz die Einhaltung von Abschnitt 2.3 bedingt ist.
+(b) Soweit nach dem anwendbaren Recht maximal zulässig, räumen Sie Uns eine unbefristete, weltweite, nicht ausschließliche, übertragbare, gebührenfreie und unwiderrufliche Lizenz an dem Urheberrecht am Beitrag ein, mit dem Recht, diese Rechte über mehrere Ebenen von Unterlizenznehmern unterzulizenzieren, um den Beitrag als Teil des Materials zu vervielfältigen, zu verändern, anzuzeigen, aufzuführen und zu verbreiten; diese Lizenz steht unter der Bedingung der Einhaltung von Abschnitt 2.3.
 
 ### 2.2 Patentlizenz
 
-Für Patentansprüche einschließlich, aber nicht beschränkt auf Verfahren-, Prozess- und Vorrichtungsansprüche, die Sie oder Ihre Affiliates besitzen, kontrollieren oder das Recht haben, jetzt oder in der Zukunft zu gewähren, überlassen Sie uns eine unbefristete, weltweite, nicht-exklusive, übertragbare, lizenzgebührenfreie und unwiderrufliche Patentlizenz, mit dem Recht zur Weiterlizenzierung dieser Rechte an mehrere Ebenen von Unterlizenznehmern, um den Beitrag und den Beitrag in Kombination mit dem Material (und Teile solcher Kombination) herzustellen, herstellen zu lassen, zu nutzen, zu verkaufen, anzubieten, zum Verkauf auszustellen, einzuführen und anderweitig zu übertragen.
+Für Patentansprüche, einschließlich, aber nicht beschränkt auf Methoden-, Verfahrens- und Vorrichtungsansprüche, die Sie oder Ihre Verbundenen Unternehmen jetzt oder in Zukunft besitzen, kontrollieren oder zu deren Einräumung Sie oder diese berechtigt sind, räumen Sie Uns eine unbefristete, weltweite, nicht ausschließliche, übertragbare, gebührenfreie und unwiderrufliche Patentlizenz ein, mit dem Recht, diese Rechte über mehrere Ebenen von Unterlizenznehmern unterzulizenzieren, um den Beitrag sowie den Beitrag in Kombination mit dem Material herzustellen, herstellen zu lassen, zu nutzen, zu verkaufen, zum Verkauf anzubieten, einzuführen und anderweitig zu übertragen.
 
-### 2.3 Ausgehende Lizenzierung
+### 2.3 Ausgehende Lizenz
 
-Basierend auf der Rechtsüberlassung in den Abschnitten 2.1 und 2.2 können wir Ihren Beitrag unter jeder Lizenz einbeziehen, einschließlich Copyleft-, Erlaubnis-, kommerzieller oder proprietärer Lizenzen, wenn wir Ihren Beitrag in ein Material aufnehmen. Als Bedingung für die Ausübung dieses Rechts stimmen wir zu, den Beitrag auch unter den Bedingungen der Lizenz oder Lizenzen zu lizenzieren, die wir zum Einreichungsdatum für das Material verwenden.
+Auf Grundlage der Rechteeinräumung in den Abschnitten 2.1 und 2.2 dürfen Wir, wenn Wir Ihren Beitrag in ein Material aufnehmen, den Beitrag unter jeder beliebigen Lizenz lizenzieren, einschließlich Copyleft-, permissiver, kommerzieller oder proprietärer Lizenzen. Als Bedingung für die Ausübung dieses Rechts verpflichten Wir Uns, den Beitrag auch unter den Bedingungen der Lizenz oder Lizenzen zu lizenzieren, die Wir am Einreichungsdatum für das Material verwenden.
 
-### 2.4 Moralische Rechte
+### 2.4 Urheberpersönlichkeitsrechte
 
-Wenn moralische Rechte auf den Beitrag anwendbar sind, verzichten Sie im maximal zulässigen Umfang nach dem geltenden Recht und verpflichten sich, solche moralischen Rechte weder gegen uns oder unsere Rechtsnachfolger noch gegenüber unseren Lizenznehmern, direkt oder indirekt, geltend zu machen.
+Soweit Urheberpersönlichkeitsrechte auf den Beitrag anwendbar sind, verzichten Sie im gesetzlich maximal zulässigen Umfang auf diese und verpflichten sich, sie weder gegen Uns oder unsere Rechtsnachfolger noch gegen unsere direkten oder indirekten Lizenznehmer geltend zu machen.
 
 ### 2.5 Unsere Rechte
 
-Sie erkennen an, dass wir nicht verpflichtet sind, Ihren Beitrag als Teil des Materials zu verwenden, und entscheiden selbst, ob Sie einen Beitrag aufnehmen, der Ihnen angemessen erscheint. Wir können jeden Beitrag aufnehmen, den wir für geeignet halten.
+Sie erkennen an, dass Wir nicht verpflichtet sind, Ihren Beitrag als Teil des Materials zu verwenden, und dass Wir jeden Beitrag aufnehmen können, den Wir für geeignet halten.
 
-## 3. BEITRAG DES UNTERNEHMENS
+### 2.6 Rechtevorbehalt
 
-### 3.1 Urheberrecht am Beitrag
+Alle Rechte, die in diesem Abschnitt nicht ausdrücklich lizenziert werden, bleiben Ihnen ausdrücklich vorbehalten.
 
-(a) Die Corporation behält das Eigentum an ihrem Beitrag. Die Einreichung eines Beitrags durch die Corporation bedeutet keine Übertragung des Urheberrechts an uns oder einen anderen.
-(b) Jede Corporation stellt sicher, dass ihre Beiträge original sind und ihr die notwendigen Rechte zur Einreichung bei uns zur Verfügung stehen.
+## 3. Zustimmung
 
-### 3.2 Zusicherungen der Corporation
+Sie bestätigen, dass:
 
-Die Corporation versichert:
-(a) Sie hat das Recht, den Beitrag unter der gewählten Lizenz an uns zu lizenzieren;
-(b) Der Beitrag verletzt nicht die Rechte Dritter; und
-(c) Die Corporation hat alle notwendigen Genehmigungen für diese Einreichung erhalten.
+(a) Sie rechtlich befugt sind, diese Vereinbarung abzuschließen.
 
-### 3.3 Benennung von Autoren
+(b) Sie oder Ihre Verbundenen Unternehmen Inhaber des Urheberrechts und der Patentansprüche am Beitrag sind, die zur Einräumung der Rechte nach Abschnitt 2 erforderlich sind.
 
-Die Corporation erkennt an, dass sie als Autor oder Mitautor eines Beitrags aufgeführt werden kann. Wenn der Beitrag aus einer Beschäftigung resultiert, muss die Corporation sicherstellen, dass alle erforderlichen Genehmigungen vorliegen.
+(c) die Rechteeinräumung nach Abschnitt 2 keine Rechteeinräumung verletzt, die Sie oder Ihre Verbundenen Unternehmen gegenüber Dritten vorgenommen haben.
 
-## 4. SONSTIGE BESTIMMUNGEN
+(d) Sie die gegebenenfalls im Material enthaltenen Anweisungen zum Verfahren für das Einreichen von Beiträgen befolgt haben.
 
-### 4.1 Übertragung
+(e) es Ihre Absicht ist, dass Wir Uns auf die Zusicherungen in dieser Vereinbarung verlassen.
 
-Die Corporation darf ihre Rechte unter dieser Vereinbarung nicht ohne vorherige schriftliche Zustimmung des Lizenzgebers an Dritte abtreten.
+## 4. Arbeitnehmer und Auftragnehmer
 
-### 4.2 Trennbarkeit
+Sie sichern zu, dass Sie rechtlich befugt sind, die oben genannten Lizenzen einzuräumen. Sie sichern zu, dass jeder Arbeitnehmer oder Auftragnehmer von Ihnen oder Ihren Verbundenen Unternehmen, der Beiträge Einreicht, befugt ist, Beiträge in Ihrem Namen einzureichen.
 
-Wenn eine Bestimmung dieser Vereinbarung von einem Gericht oder einer zuständigen Behörde für ungültig, nicht durchsetzbar oder unwirksam befunden wird, berührt dies die Gültigkeit und Durchsetzbarkeit der verbleibenden Bestimmungen in keiner Weise.
+## 5. Unterstützung für Beiträge
 
-### 4.3 Anwendbares Recht
+Von Ihnen wird nicht erwartet, dass Sie Unterstützung für Ihre Beiträge leisten, außer in dem Umfang, in dem Sie dies wünschen. Sie können Unterstützung kostenlos, gegen Entgelt oder gar nicht leisten. Sofern nicht durch anwendbares Recht vorgeschrieben oder schriftlich vereinbart, stellen Sie Ihre Beiträge "WIE BESEHEN" BEREIT, OHNE AUSDRÜCKLICHE ODER STILLSCHWEIGENDE GEWÄHRLEISTUNGEN ODER BEDINGUNGEN JEGLICHER ART, einschließlich, aber nicht beschränkt auf Gewährleistungen oder Bedingungen hinsichtlich RECHTSINHABERSCHAFT, NICHTVERLETZUNG VON RECHTEN DRITTER, MARKTGÄNGIGKEIT oder EIGNUNG FÜR EINEN BESTIMMTEN ZWECK.
 
-Diese Vereinbarung unterliegt dem estnischen Recht. Für Streitigkeiten aus oder im Zusammenhang mit dieser Vereinbarung sind die Gerichte in Estland zuständig.
+## 6. Gewährleistungsausschluss
 
-## 5. KONAKT
+MIT AUSNAHME DER AUSDRÜCKLICHEN ZUSICHERUNGEN IN ABSCHNITT 3 WIRD DER BEITRAG "WIE BESEHEN" BEREITGESTELLT. INSBESONDERE SCHLIESSEN SIE UNS GEGENÜBER ALLE AUSDRÜCKLICHEN ODER STILLSCHWEIGENDEN GEWÄHRLEISTUNGEN AUSDRÜCKLICH AUS, EINSCHLIESSLICH, ABER NICHT BESCHRÄNKT AUF STILLSCHWEIGENDE GEWÄHRLEISTUNGEN DER MARKTGÄNGIGKEIT, DER EIGNUNG FÜR EINEN BESTIMMTEN ZWECK UND DER NICHTVERLETZUNG VON RECHTEN DRITTER. SOWEIT SOLCHE GEWÄHRLEISTUNGEN NICHT AUSGESCHLOSSEN WERDEN KÖNNEN, IST IHRE DAUER AUF DEN GESETZLICH ZULÄSSIGEN MINDESTZEITRAUM BESCHRÄNKT.
 
-Bei Fragen zu dieser Vereinbarung kontaktieren Sie uns:
-E-Mail: contributors@gratheon.com
-Website: [gratheon.com](../../../index.md)
+## 7. Ausschluss der Haftung für Folgeschäden
+
+SOWEIT NACH ANWENDBAREM RECHT MAXIMAL ZULÄSSIG, HAFTEN SIE IN KEINEM FALL FÜR ENTGANGENEN GEWINN, ENTGANGENE ERWARTETE EINSPARUNGEN, DATENVERLUST SOWIE INDIREKTE, BESONDERE, BEILÄUFIG ENTSTANDENE, FOLGE- UND STRAFSCHÄDEN, DIE SICH AUS DIESER VEREINBARUNG ERGEBEN, UNABHÄNGIG VON DER RECHTSGRUNDLAGE (VERTRAG, UNERLAUBTE HANDLUNG ODER SONSTIGE), AUF DIE DER ANSPRUCH GESTÜTZT WIRD.
+
+## 8. Verschiedenes
+
+8.1 Diese Vereinbarung unterliegt dem Recht Estlands unter Ausschluss seiner Kollisionsnormen und ist nach diesem auszulegen. Unter bestimmten Umständen könnte das in diesem Abschnitt genannte anwendbare Recht durch das Übereinkommen der Vereinten Nationen über Verträge über den internationalen Warenkauf ("UN-Kaufrecht") verdrängt werden; die Parteien beabsichtigen, die Anwendung des UN-Kaufrechts auf diese Vereinbarung zu vermeiden, und schließen daher dessen Anwendung auf diese Vereinbarung vollständig aus.
+
+8.2 Diese Vereinbarung stellt die gesamte Vereinbarung zwischen Ihnen und Uns über Ihre Beiträge an Uns dar und geht allen anderen Vereinbarungen oder Absprachen vor.
+
+8.3 Wenn Sie oder Wir die durch diese Vereinbarung erlangten Rechte oder Pflichten an einen Dritten abtreten, muss sich dieser Dritte als Bedingung der Abtretung schriftlich verpflichten, alle Rechte und Pflichten der Vereinbarung einzuhalten.
+
+8.4 Verlangt eine Partei in einem Fall nicht die Erfüllung einer Bestimmung dieser Vereinbarung durch die andere Partei, berührt dies nicht ihr Recht, die Erfüllung jederzeit in der Zukunft zu verlangen.
+
+8.5 Wird eine Bestimmung dieser Vereinbarung für nichtig und nicht durchsetzbar befunden, wird sie, soweit möglich, durch eine durchsetzbare Bestimmung ersetzt, die der Bedeutung der ursprünglichen Bestimmung am nächsten kommt.
 
 ---
 
-## UNTERZEICHNUNG DES UNTERNEHMENS
-
-Durch Unterzeichnung dieses Dokuments stimmt die Corporation den Bestimmungen dieser Vereinbarung zu.
+## Unternehmen
 
 Name des Unternehmens: _______________
 
-Name des Unterzeichners: _______________
+Postanschrift: _______________
 
-Position des Unterzeichners: _______________
+Land: _______________
+
+Ansprechpartner (Name): _______________
+
+Ansprechpartner (E-Mail): _______________
+
+Ansprechpartner (Telefon): _______________
+
+**Zeichnungsberechtigte Person:**
+
+Name: _______________
+
+Position: _______________
 
 Unterschrift: _______________
 
 Datum: _______________
+
+---
+
+## Anhang A: Anfängliche Liste der benannten Mitarbeiter
+
+Die folgenden Mitarbeiter sind befugt, Beiträge im Namen des Unternehmens einzureichen. Das Unternehmen kann diese Liste jederzeit per E-Mail an pilot@gratheon.com aktualisieren.
+
+1. _______________
+2. _______________
+3. _______________
+4. _______________
+5. _______________
+
+(Bei Bedarf weitere Seiten hinzufügen)
+
+---
+
+Bitte drucken Sie das Dokument aus, unterschreiben Sie es und senden Sie es per E-Mail an pilot@gratheon.com.
+
+---
+
+**Basierend auf den Harmony Agreements**
+
+Diese Vereinbarung basiert auf dem Harmony Entity Contributor License Agreement, Version 1.0 (http://harmonyagreements.org).
+
+Die Harmony Agreements sind unter einer Creative Commons Attribution 3.0 Unported License lizenziert.
