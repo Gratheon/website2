@@ -4,7 +4,7 @@ hide_table_of_contents: true
 ---
 
 
-**[Last updated](https://github.com/Gratheon/website2/commits/main/content/privacy.md) July 10, 2026**
+**[Last updated](https://github.com/Gratheon/website2/commits/main/content/privacy.md) December 25, 2026**
 
 This privacy policy explains what information we collect, how we use it, and your rights regarding your information. Please read it carefully. If you disagree with any terms, please discontinue using our Sites and services.
 
@@ -79,9 +79,10 @@ We may obtain limited non-personal information from external sources to enrich t
 
 Our application uses third-party AI services to process certain user-uploaded content:
 *   **Image Analysis:** User-uploaded images of beehive frames may be sent to Clarifai and/or our own AI models for object detection (e.g., detecting bees, queen cells, diseases).
+*   **Brood and Pest Check:** When you press the check button on a frame photo, that photo is sent to TypeSafe AI, Inc. (USA) to look for wax moth, spotty brood and drone brood. Photos are not sent there unless you start the check. Photo metadata, such as location, is removed before sending.
 *   **Beekeeping Assistant:** Our AI-powered beekeeping assistant may use data you provide about your hives and apiaries (such as inspection results and hive conditions) to generate personalized recommendations. This data may be processed by Google Gemini.
 
-This processing is performed solely to provide application features and is not used for advertising or unrelated purposes. Please refer to the respective privacy policies of [Clarifai](https://www.clarifai.com/privacy) and [Google](https://policies.google.com/privacy) for details on how they handle data.
+This processing is performed solely to provide application features and is not used for advertising or unrelated purposes. Please refer to the respective privacy policies of [Clarifai](https://www.clarifai.com/privacy), [Google](https://policies.google.com/privacy) and [TypeSafe AI](https://typesafe.ai/legal/privacy-policy) for details on how they handle data.
 
 ### 2. How Do We Use Your Information?
 
@@ -154,6 +155,7 @@ We only share and disclose your information with the following third parties. We
 | Infrastructure - Hosting                 | [Digital Ocean](https://www.digitalocean.com/)                            | Hosting the servers and infrastructure required for the Sites and Apps. |
 | Infrastructure - AI Inference            | [Clarifai](https://www.clarifai.com/)                                     | Running AI models to detect objects on user-uploaded images and videos.  |
 | Infrastructure - AI Inference            | [Google Gemini](https://ai.google.dev/)                                   | AI-powered features including beekeeping assistant and translations.     |
+| Infrastructure - AI Inference            | [TypeSafe AI](https://typesafe.ai/)                                       | Checking frame photos for pests and brood problems when you request it. |
 | Cloud Storage & File Hosting             | [Amazon Web Services S3](https://aws.amazon.com/)                         | Storing user-uploaded files like images and videos securely.            |
 | Website Error and Performance Monitoring | [Sentry](https://sentry.io/)                                              | Identifying and diagnosing errors and performance issues. Includes session replay on errors to help reproduce and fix issues. |
 | Authentication                           | [Google OAuth](https://developers.google.com/identity)                    | Enabling sign-in with Google accounts.                                  |
