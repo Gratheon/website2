@@ -58,10 +58,12 @@ description: "Engineering documentation for Gratheon products: web app, hive sen
 }
 .docs-hub .product-card,
 .docs-hub .product-card:visited {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto 1fr auto;
+  column-gap: 16px;
   min-height: 100%;
-  padding: 22px 22px 20px;
+  padding: 18px 20px;
   border: 1px solid var(--hub-line);
   border-radius: 18px;
   background: var(--hub-paper);
@@ -78,10 +80,12 @@ description: "Engineering documentation for Gratheon products: web app, hive sen
 }
 .docs-hub .product-card__icon {
   display: grid;
+  grid-row: 1 / -1;
   place-items: center;
+  align-self: start;
   width: 2.7rem;
   height: 2.7rem;
-  margin: 0 0 14px;
+  margin: 0;
   border-radius: 999px;
   background: var(--hub-accent);
   font-size: 1.35rem;
@@ -94,8 +98,7 @@ description: "Engineering documentation for Gratheon products: web app, hive sen
   letter-spacing: -0.02em;
 }
 .docs-hub .product-card p {
-  margin: 0 0 16px;
-  flex: 1;
+  margin: 0 0 12px;
   color: var(--hub-muted);
   font-size: 0.98rem;
   line-height: 1.5;
