@@ -55,7 +55,9 @@ Published releases are stored under `releases/`, and the active site is the
 
 Pushes to `main` deploy through `.github/workflows/deploy.yml`. The workflow expects a GitHub Actions self-hosted runner on the production server, builds the target commit in a temporary Git worktree, publishes it under `/www/website/releases`, flips `/www/website/current` atomically, updates `/www/website`, reloads nginx, and verifies `https://gratheon.com/`.
 
-The production runner must be able to write `/www/website`, execute `/www/blog-engine-md/bin/blog-engine`, and reload nginx. Nginx should use the checked-in `config/nginx.conf`, which serves `/www/website/current`.
+Each deploy first updates `/www/blog-engine-md` to `origin/main` and rebuilds its binary. An engine push does not deploy the site by itself: run the `Deploy website` workflow manually after it.
+
+The production runner must be able to write `/www/website`, write and build `/www/blog-engine-md` (Go in `/usr/local/go`), and reload nginx. Nginx should use the checked-in `config/nginx.conf`, which serves `/www/website/current`.
 
 Production keeps only the active immutable release under `/www/website/releases`. During a deploy, the new release reuses unchanged files from the active release via hardlinks when `rsync` is available; after the atomic `current` symlink switch succeeds, the old release is removed. Release pruning also runs before the build and after failed builds so stale output cannot permanently fill the server. Set `KEEP_RELEASES` to a larger positive integer for temporary rollback retention. The deploy script symlinks the build `.cache` directory to `/www/website/shared/cache` so processed image variants survive between deploys; this avoids re-encoding hundreds of large images on every run and keeps memory use low on the self-hosted runner. Image processing is intentionally configured with one parallel worker and a 1600px full-size variant to keep the first uncached deploy below typical small-runner memory limits.
 

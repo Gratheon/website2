@@ -25,6 +25,16 @@ jobs:
           mkdir -p "$RUNNER_TEMP/deploy"
           git -C /www/website archive origin/main scripts | tar -x -C "$RUNNER_TEMP/deploy"
 
+      # WHY: the site is built with the engine binary on this server. Without this step
+      # engine fixes reach the site only after another site's deploy rebuilds the binary.
+      - name: Update blog engine
+        working-directory: /www/blog-engine-md
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+          /usr/local/go/bin/go build -buildvcs=false -o bin/blog-engine.next ./cmd/blog-engine
+          mv -f bin/blog-engine.next bin/blog-engine
+
       - name: Deploy production website
         run: |
           "$RUNNER_TEMP"/deploy/scripts/deploy-production.sh
