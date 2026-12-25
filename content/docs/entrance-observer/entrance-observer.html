@@ -488,7 +488,7 @@ if (host) {
 <li><strong>Upload metrics</strong> - the edge device sends movement telemetry to <a href="../API/rest/telemetry-api/"><code>telemetry-api</code></a> using the device REST API.</li>
 <li><strong>Start live stream on demand</strong> - when a beekeeper opens a hive section and requests live video, <code>web-app</code> starts a short-lived session through <code>gate-video-stream</code>. The edge device publishes only while the session is active, using outbound control/media connections to the cloud video gateway.</li>
 <li><strong>Record clips when useful</strong> - the edge app or <code>gate-video-stream</code> recorder can still store selected clips for playback, debugging, and model retraining.</li>
-<li><strong>Read in web-app</strong> - the Gratheon web-app uses <a href="../API/GraphQL/"><code>graphql-router</code></a> for user-facing queries and renders time-series charts directly from telemetry data.</li>
+<li><strong>Read in web-app</strong> - the Gratheon web-app uses <a href="../API/graphql/"><code>graphql-router</code></a> for user-facing queries and renders time-series charts directly from telemetry data.</li>
 <li><strong>Improve model</strong> - selected stored clips are used to validate detections, retrain the model, and compare cloud inference with edge inference.</li>
 </ol>
 <h2 id="api-responsibilities">API responsibilities</h2>

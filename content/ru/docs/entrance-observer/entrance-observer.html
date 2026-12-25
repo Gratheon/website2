@@ -489,7 +489,7 @@ if (host) {
 <li><strong>Upload metrics</strong> — edge-устройство отправляет movement telemetry в <a href="../API/rest/telemetry-api/"><code>telemetry-api</code></a> через device REST API.</li>
 <li><strong>Start live stream on demand</strong> — когда пчеловод открывает секцию улья и просит live video, <code>web-app</code> запускает короткую сессию через <code>gate-video-stream</code>. Edge-устройство публикует видео только пока сессия активна.</li>
 <li><strong>Record clips when useful</strong> — edge app или recorder в <code>gate-video-stream</code> могут сохранять выбранные клипы для playback, debugging и model retraining.</li>
-<li><strong>Read in web-app</strong> — Gratheon web-app использует <a href="../API/GraphQL/"><code>graphql-router</code></a> для user-facing queries и строит time-series charts из telemetry data.</li>
+<li><strong>Read in web-app</strong> — Gratheon web-app использует <a href="../API/graphql/"><code>graphql-router</code></a> для user-facing queries и строит time-series charts из telemetry data.</li>
 <li><strong>Improve model</strong> — выбранные клипы используются для проверки detections, retraining модели и сравнения cloud inference с edge inference.</li>
 </ol>
 <h2 id="otvetstvennost-api">Ответственность API</h2>

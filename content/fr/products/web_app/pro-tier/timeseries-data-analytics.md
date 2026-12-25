@@ -171,4 +171,4 @@ Comparer les métriques avant et après une intervention pour évaluer récupér
 
 - [Documentation technique](/docs/web-app/features/timeseries-analytics/)
 - [Web-app sur GitHub](https://github.com/Gratheon/web-app)
-- [Telemetry API](/docs/API/GraphQL/)
+- [Telemetry API](https://gratheon.com/docs/API/graphql/)
