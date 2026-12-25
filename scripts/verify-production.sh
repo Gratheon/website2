@@ -27,8 +27,9 @@ case "$url" in
       exit 1
     fi
 
-    if ! grep -Eqi "<link[^>]+rel=[\"']?stylesheet" "$output"; then
-      echo "No stylesheet link found at $url" >&2
+    # The homepage inlines its styles instead of linking main.css.
+    if ! grep -Eqi "<link[^>]+rel=[\"']?stylesheet|<style[ >]" "$output"; then
+      echo "No styles found at $url" >&2
       exit 1
     fi
 
