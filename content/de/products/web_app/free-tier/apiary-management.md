@@ -5,6 +5,10 @@ navTitle: Bienenstandsverwaltung
 layout: products
 ---
 
+### 🎬 Demo
+
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/YJqAqLw-cKY" title="Demo der Bienenstandsverwaltung (Englisch)" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ### 🎯 Zweck
 Organisieren Sie Ihre Beuten nach Standort oder Bewirtschaftungsgruppe in Bienenständen. Das ist besonders hilfreich, wenn mehrere Standorte betreut, verschiedene Außenstände verglichen oder Völker nach Arbeitsabläufen gruppiert werden.
 
@@ -38,9 +42,9 @@ Dokumentieren Sie Beuten, die für Bestäubungsaufträge bewegt werden, über Bi
 
 1. **Bienenstand anlegen** – Klicken Sie im Dashboard auf „Bienenstand hinzufügen“.
 2. **Standort benennen** – Verwenden Sie einen aussagekräftigen Namen, z. B. „Garten“ oder „Nordhof“.
-3. **Standort ergänzen** – Fügen Sie optional GPS-Koordinaten oder eine Adresse hinzu.
-4. **Beuten hinzufügen** – Erstellen Sie neue Beuten im Bienenstand oder verschieben Sie bestehende.
-5. **Auf Karte ansehen** – Prüfen Sie alle Bienenstände in der Kartenansicht.
+3. **Standort ergänzen** – Lassen Sie sich orten oder ziehen Sie die Markierung auf der Karte.
+4. **Beuten hinzufügen** – Erstellen Sie Beuten im Bienenstand.
+5. **Auf Karte ansehen** – Öffnen Sie einen Bienenstand, um seinen Standort auf der Karte und das aktuelle Wetter zu sehen.
 
 #### 📍 Organisationstipps
 - Verwenden Sie klare Standortnamen statt generischer Namen wie „Bienenstand 1“.
@@ -49,4 +53,4 @@ Dokumentieren Sie Beuten, die für Bestäubungsaufträge bewegt werden, über Bi
 - Gruppieren Sie Beuten, die normalerweise gemeinsam kontrolliert werden.
 
 ---
-**Zuletzt aktualisiert**: 5. Dezember 2025
+**Zuletzt aktualisiert**: 25. Dezember 2026

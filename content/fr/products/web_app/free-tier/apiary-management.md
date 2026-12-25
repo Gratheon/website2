@@ -5,6 +5,10 @@ navTitle: Ruchers
 layout: products
 ---
 
+### 🎬 Démonstration
+
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/YJqAqLw-cKY" title="Démonstration de la gestion des ruchers (en anglais)" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ### 🎯 Objectif
 
 Organiser les ruches par emplacement ou par groupe de gestion grâce aux ruchers. Cette structure convient aux apiculteurs qui gèrent plusieurs sites, des emplacements saisonniers de pollinisation ou des colonies regroupées par tournée d’inspection.
@@ -45,9 +49,9 @@ Suivre les ruches déplacées pour des contrats de pollinisation en créant des 
 
 1. **Créer un rucher** : cliquer sur « Ajouter un rucher » depuis le tableau de bord.
 2. **Nommer le lieu** : utiliser un nom explicite, par exemple « Jardin nord » ou « Ferme d’été ».
-3. **Ajouter l’emplacement** : renseigner éventuellement une adresse ou des coordonnées GPS.
-4. **Ajouter des ruches** : créer de nouvelles ruches dans ce rucher ou y déplacer des ruches existantes.
-5. **Voir sur la carte** : consulter tous les ruchers dans une vue géographique.
+3. **Ajouter l’emplacement** : utiliser sa position actuelle ou déplacer le repère sur la carte.
+4. **Ajouter des ruches** : créer des ruches dans ce rucher.
+5. **Voir sur la carte** : ouvrir un rucher pour voir son emplacement sur la carte et la météo actuelle.
 
 #### 📍 Conseils d’organisation
 
@@ -57,4 +61,4 @@ Suivre les ruches déplacées pour des contrats de pollinisation en créant des 
 - Regrouper les ruches qui sont normalement inspectées dans la même tournée.
 
 ---
-**Dernière mise à jour** : 5 décembre 2025
+**Dernière mise à jour** : 25 décembre 2026

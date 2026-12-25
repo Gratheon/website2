@@ -4,6 +4,10 @@ title: 📦 Apiary Management
 layout: products
 ---
 
+### 🎬 Demo
+
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/YJqAqLw-cKY" title="Apiary management demo" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ### 🎯 Purpose
 Organize your hives by location or management group with apiaries - perfect for beekeepers managing multiple sites, tracking different locations, or organizing colonies by operational needs.
 
@@ -35,11 +39,11 @@ Track hives moved for pollination contracts by creating apiaries for different s
 
 ### 🎓 How to Use
 
-1. **Create apiary** - Click "Add Apiary" from your dashboard
+1. **Create apiary** - Click "Setup new apiary" on the Hives page
 2. **Name your location** - Give it a meaningful name (e.g., "Backyard", "North Farm")
-3. **Add location** - Optionally add GPS coordinates or address
-4. **Add hives** - Create new hives within the apiary or move existing ones
-5. **View on map** - See all your apiaries visualized on a map
+3. **Add location** - Press "Locate me" or drag the marker on the map
+4. **Add hives** - Create hives within the apiary
+5. **View on map** - Open an apiary to see its location on a map and the current weather
 
 #### 📍 Organization Tips
 - Use clear location names (avoid generic names like "Apiary 1")
@@ -49,5 +53,5 @@ Track hives moved for pollination contracts by creating apiaries for different s
 
 
 ---
-**Last Updated**: December 5, 2025
+**Last Updated**: December 25, 2026
 

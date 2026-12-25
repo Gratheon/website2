@@ -5,6 +5,10 @@ navTitle: Apiarios
 layout: products
 ---
 
+### 🎬 Demostración
+
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/YJqAqLw-cKY" title="Demostración de la gestión de apiarios (en inglés)" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ### 🎯 Propósito
 
 Organiza tus colmenas por ubicación o grupo de gestión mediante apiarios. Es útil para apicultores con varias parcelas, ubicaciones temporales de polinización o colonias que se revisan siguiendo rutas distintas.
@@ -45,9 +49,9 @@ Registra colmenas movidas por contratos de polinización creando apiarios para c
 
 1. **Crear apiario**: haz clic en “Añadir apiario” desde el panel principal.
 2. **Nombrar la ubicación**: usa un nombre claro, por ejemplo “Huerto norte” o “Finca de verano”.
-3. **Añadir ubicación**: opcionalmente guarda coordenadas GPS o una dirección.
-4. **Añadir colmenas**: crea nuevas colmenas dentro del apiario o mueve colmenas existentes.
-5. **Ver en el mapa**: consulta todos tus apiarios en una vista geográfica.
+3. **Añadir ubicación**: usa tu ubicación actual o arrastra el marcador en el mapa.
+4. **Añadir colmenas**: crea colmenas dentro del apiario.
+5. **Ver en el mapa**: abre un apiario para ver su ubicación en el mapa y el tiempo actual.
 
 #### 📍 Consejos de organización
 
@@ -57,4 +61,4 @@ Registra colmenas movidas por contratos de polinización creando apiarios para c
 - Agrupa colmenas que normalmente inspeccionas juntas.
 
 ---
-**Última actualización**: 5 de diciembre de 2025
+**Última actualización**: 25 de diciembre de 2026
