@@ -1463,23 +1463,78 @@ html[data-theme='dark'] .founder-letter .future {
   background: var(--knowledge-paper);
 }
 
+.knowledge-prev-next,
+.knowledge-map {
+  border: 1px solid var(--knowledge-line);
+  border-radius: 14px;
+  background: var(--knowledge-paper);
+}
+
+.knowledge-prev-next {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 42px;
+  padding: 8px;
+}
+
+.knowledge-prev-next a,
+.knowledge-prev-next a:visited {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  color: var(--knowledge-ink);
+  line-height: 1.35;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.knowledge-prev-next .next-link {
+  grid-column: -2 / -1;
+  text-align: end;
+}
+
+.knowledge-prev-next :is(.prev-label, .next-label) {
+  color: var(--knowledge-muted);
+  font-size: 0.88rem;
+}
+
+.knowledge-prev-next :is(.prev-title, .next-title) {
+  font-weight: 700;
+}
+
 .knowledge-map {
   display: grid;
-  grid-template-columns: minmax(240px, 0.32fr) minmax(0, 1fr);
-  gap: clamp(24px, 4vw, 56px);
-  align-items: start;
-  margin-bottom: clamp(42px, 6vw, 96px);
-  padding: clamp(24px, 4vw, 48px) 0;
-  border-top: 1px solid var(--knowledge-line);
-  border-bottom: 1px solid var(--knowledge-line);
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  margin-top: 42px;
+  padding: 22px 8px 16px;
+}
+
+.knowledge-prev-next + .knowledge-map {
+  margin-top: 16px;
+}
+
+.knowledge-map:has(.sidebar-menu:empty) {
+  display: none;
+}
+
+.knowledge-map-intro {
+  padding: 0 14px;
 }
 
 .knowledge-map-intro h2 {
   margin: 0;
   color: var(--knowledge-ink);
-  font-size: clamp(1.55rem, 2.7vw, 2.8rem);
-  line-height: 1.04;
-  letter-spacing: -0.05em;
+  font-size: clamp(1.25rem, 2vw, 1.6rem);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+.knowledge-map-intro .knowledge-map-kicker {
+  margin-bottom: 6px;
 }
 
 .knowledge-map-nav {
@@ -1489,6 +1544,7 @@ html[data-theme='dark'] .founder-letter .future {
 .knowledge-map-nav .sidebar {
   position: static;
   width: auto;
+  max-width: none;
   max-height: none;
   overflow: visible;
   padding: 0;
@@ -1497,48 +1553,35 @@ html[data-theme='dark'] .founder-letter .future {
   font-size: 1rem;
 }
 
-/* WHY: generated knowledge navigation is a deep tree. On landing pages it should
-   read as a scannable card map instead of a table with browser-default bullets. */
 .knowledge-map-nav .sidebar-menu,
 .knowledge-map-nav .sidebar-submenu {
   margin: 0;
   padding: 0;
+  border: 0;
   list-style: none;
-  list-style-type: none;
 }
 
 .knowledge-map-nav .sidebar-menu {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
-  gap: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 16px;
+  align-items: flex-start;
   background: transparent;
-  border: 0;
 }
 
 .knowledge-map-nav .sidebar-menu > .sidebar-item {
-  align-self: start;
-  min-width: 0;
-  padding: clamp(18px, 2.5vw, 26px);
-  border: 1px solid var(--knowledge-line);
-  border-radius: 18px;
-  background: var(--knowledge-paper);
-  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.06);
+  flex: 1 1 190px;
+  max-width: 380px;
 }
 
 .knowledge-map-nav .sidebar-submenu {
   display: grid !important;
-  gap: 8px;
-  margin: 16px 0 0;
-  padding: 16px 0 0;
-  border-top: 1px solid var(--knowledge-line);
-  border-left: 0;
+  gap: 2px;
+  margin-top: 2px;
 }
 
 .knowledge-map-nav .sidebar-submenu .sidebar-submenu {
-  margin: 4px 0 0 12px;
-  padding: 4px 0 0 12px;
-  border-top: 0;
-  border-left: 1px solid var(--knowledge-line);
+  margin-inline-start: 14px;
 }
 
 .knowledge-map-nav .sidebar-item {
@@ -1556,15 +1599,12 @@ html[data-theme='dark'] .founder-letter .future {
 }
 
 .knowledge-map-nav .sidebar-item a,
-.knowledge-map-nav .sidebar-section-head a,
-.knowledge-map-nav .sidebar-item a:visited,
-.knowledge-map-nav .sidebar-section-head a:visited {
-  display: inline-flex;
-  align-items: center;
+.knowledge-map-nav .sidebar-item a:visited {
+  display: block;
   min-width: 0;
-  padding: 0;
+  padding: 6px 14px;
+  border-radius: 8px;
   color: var(--knowledge-ink);
-  border-radius: 0;
   white-space: normal;
   overflow: visible;
   text-overflow: clip;
@@ -1573,52 +1613,22 @@ html[data-theme='dark'] .founder-letter .future {
   text-decoration: none;
 }
 
-.knowledge-page-research .knowledge-map-nav .sidebar-menu > .sidebar-item:not(.sidebar-section) > a {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 12px;
-}
-
-.knowledge-page-research .knowledge-map-nav .sidebar-menu > .sidebar-item:not(.sidebar-section) > a::after {
-  content: "Open section →";
-  display: inline-flex;
-  align-items: center;
-  color: var(--knowledge-muted);
-  font-size: 0.88rem;
-  font-weight: 700;
-  letter-spacing: 0;
-}
-
-.knowledge-page-research .knowledge-map-nav .sidebar-menu > .sidebar-item:not(.sidebar-section) > a:hover::after,
-.knowledge-page-research .knowledge-map-nav .sidebar-menu > .sidebar-item:not(.sidebar-section) > a:focus-visible::after {
-  color: black;
-}
-
 .knowledge-map-nav .sidebar-menu > .sidebar-item > a,
 .knowledge-map-nav .sidebar-menu > .sidebar-section > .sidebar-section-head > a {
-  font-size: clamp(1.08rem, 1.35vw, 1.35rem);
-  font-weight: 850;
-  letter-spacing: -0.03em;
+  font-size: 1.12rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.knowledge-map-nav .sidebar-menu > .sidebar-item:not(.sidebar-section) > a::after {
+  content: " →";
+  color: var(--knowledge-muted);
+  font-weight: 400;
 }
 
 .knowledge-map-nav .sidebar-submenu .sidebar-item a {
-  position: relative;
   color: var(--knowledge-muted);
   font-size: 0.95rem;
-  padding-left: 18px;
-}
-
-.knowledge-map-nav .sidebar-submenu .sidebar-item a::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0.68em;
-  width: 7px;
-  height: 7px;
-  border: 1px solid currentColor;
-  border-radius: 999px;
-  transform: translateY(-50%);
 }
 
 .knowledge-map-nav .sidebar-submenu .sidebar-section > .sidebar-section-head > a {
@@ -1626,35 +1636,32 @@ html[data-theme='dark'] .founder-letter .future {
   font-weight: 700;
 }
 
-.knowledge-map-nav .sidebar-item.active > a,
-.knowledge-map-nav .sidebar-section.active > .sidebar-section-head > a,
-.knowledge-map-nav .sidebar-item a:hover,
-.knowledge-map-nav .sidebar-section-head a:hover,
-.knowledge-map-nav .sidebar-item a:focus-visible,
-.knowledge-map-nav .sidebar-section-head a:focus-visible {
-  color: black !important;
-  background: var(--brand-yellow);
-  box-shadow: 0 0 0 5px var(--brand-yellow);
+.knowledge-prev-next a:is(:hover, :focus-visible),
+.knowledge-map-nav .sidebar-item a:is(:hover, :focus-visible) {
+  background: var(--knowledge-soft);
+  color: var(--knowledge-ink) !important;
   text-decoration: none;
-  outline: 0;
 }
 
-.knowledge-page-research .knowledge-map {
-  /* WHY: research map cards should sit below the section heading, not beside it.
-     The map now lives under the article, so drop the large mid-page margin. */
-  grid-template-columns: 1fr;
-  gap: clamp(8px, 1.2vw, 14px);
-  margin-top: clamp(12px, 2vw, 24px);
-  margin-bottom: 0;
-  padding: clamp(8px, 1.2vw, 14px) 0 0;
-  border-bottom: 0;
-  max-width: none;
+.knowledge-prev-next a:focus-visible,
+.knowledge-map-nav .sidebar-item a:focus-visible {
+  outline: 2px solid var(--link-color);
+  outline-offset: -2px;
 }
 
-.knowledge-page-research .knowledge-map-intro h2 {
-  max-width: none;
-  font-size: clamp(1.25rem, 2vw, 1.85rem);
-  line-height: 1.1;
+.knowledge-map-nav .sidebar-item.active > a,
+.knowledge-map-nav .sidebar-section.active > .sidebar-section-head > a {
+  background: var(--brand-yellow) !important;
+  color: black !important;
+}
+
+.knowledge-map-nav .sidebar-item.active > a:focus-visible,
+.knowledge-map-nav .sidebar-section.active > .sidebar-section-head > a:focus-visible {
+  outline-color: black;
+}
+
+.knowledge-map-nav .sidebar-item.active > a::after {
+  color: inherit !important;
 }
 
 /* WHY: research landing child previews and map cards should use the shell width. */
@@ -1777,31 +1784,6 @@ html[data-theme='dark'] .founder-letter .future {
   }
 }
 
-.knowledge-page-research .knowledge-map-nav,
-.knowledge-page-research .knowledge-map-nav .sidebar {
-  width: 100%;
-  max-width: none;
-}
-
-@media (min-width: 900px) {
-  .knowledge-page-research .knowledge-map-nav .sidebar-menu {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: clamp(12px, 1.8vw, 16px);
-  }
-}
-
-.knowledge-page-research .knowledge-map-nav .sidebar-menu > .sidebar-item {
-  padding: clamp(10px, 1.5vw, 16px);
-  border-radius: 14px;
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.04);
-}
-
-.knowledge-page-research .knowledge-map-nav .sidebar-submenu {
-  margin: 10px 0 0;
-  padding: 10px 0 0;
-  gap: 6px;
-}
-
 .knowledge-page-research .knowledge-content > .research-page {
   gap: clamp(22px, 3vw, 44px);
 }
@@ -1816,17 +1798,6 @@ html[data-theme='dark'] .founder-letter .future {
   margin-bottom: 0;
 }
 
-.knowledge-page-products .knowledge-map-nav .sidebar-menu {
-  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
-  align-items: start;
-}
-
-.knowledge-page-products .knowledge-map {
-  grid-template-columns: 1fr;
-  gap: clamp(18px, 3vw, 32px);
-  padding: clamp(20px, 3vw, 36px) 0;
-}
-
 /* WHY: on /products/ the original map is emptied after the web-app feature grid
    moved to /products/web_app/. Hide that leftover heading until JS removes it
    or promotes a hardware/web-app variant. */
@@ -1834,11 +1805,13 @@ html[data-theme='dark'] .founder-letter .future {
   display: none;
 }
 
-.knowledge-page-products .knowledge-map-intro {
-  display: block;
+.knowledge-page-products .knowledge-map--web-app-features .knowledge-map-kicker {
+  margin-bottom: 16px;
 }
 
-.knowledge-page-products .knowledge-map-intro h2 {
+.knowledge-page-products .knowledge-map--web-app-features .knowledge-map-intro h2 {
+  line-height: 1.04;
+  letter-spacing: -0.05em;
   max-width: 16ch;
   margin-top: 10px;
   font-size: clamp(1.45rem, 2.2vw, 2.35rem);
@@ -1885,17 +1858,18 @@ html[data-theme='dark'] .founder-letter .future {
   margin: 0;
 }
 
-.knowledge-page-products .knowledge-map-nav .knowledge-product-submenu-map > .sidebar-item {
-  max-height: none;
-  overflow: visible;
-  padding: 18px 20px;
+.knowledge-page-products .knowledge-map--web-app-features {
+  gap: clamp(18px, 3vw, 32px);
+  margin-top: clamp(24px, 4vw, 48px);
+  margin-bottom: clamp(28px, 4vw, 56px);
+  padding: clamp(14px, 2.5vw, 28px) 0;
+  border-width: 1px 0;
+  border-radius: 0;
 }
 
-.knowledge-page-products .knowledge-map--web-app-features {
-  grid-template-columns: 1fr;
-}
 .knowledge-page-products .knowledge-map--web-app-features .knowledge-map-intro {
   max-width: 780px;
+  padding: 0;
 }
 
 .knowledge-map-description {
@@ -2262,10 +2236,6 @@ html[data-theme='dark'] .founder-letter .future {
   padding-top: 10px;
 }
 
-.knowledge-page-products .knowledge-map-nav .knowledge-map-product-card > .sidebar-submenu > .sidebar-item:not(.sidebar-section) {
-  margin-top: 12px;
-}
-
 .knowledge-page-products .knowledge-map-nav .knowledge-map-web-app-card > .knowledge-web-app-tier-grid > .knowledge-web-app-tier-card,
 .knowledge-page-products .knowledge-map-nav .knowledge-map-web-app-card > .knowledge-web-app-tier-grid > .knowledge-web-app-tier-card:first-child {
   margin-top: 0;
@@ -2279,13 +2249,6 @@ html[data-theme='dark'] .founder-letter .future {
 
 .knowledge-page-products .knowledge-map-nav .knowledge-map-product-links {
   grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
-}
-
-.knowledge-page-products .knowledge-map-nav .sidebar-submenu .sidebar-submenu {
-  margin-left: 14px;
-  padding-left: 14px;
-  border-left: 1px solid var(--knowledge-line);
-  border-top: 0;
 }
 
 .knowledge-content-layout {
@@ -2952,11 +2915,6 @@ article .content code:not(pre code),
 
 .knowledge-page-research .research-assets-overview {
   margin-bottom: clamp(22px, 3.5vw, 44px);
-}
-
-.knowledge-page-research:has(.research-assets-overview) .knowledge-map {
-  margin-bottom: 0;
-  padding-top: clamp(8px, 1.5vw, 16px);
 }
 
 .knowledge-page-research .research-assets-overview h2 {
@@ -3834,10 +3792,6 @@ html[data-theme='dark'] .knowledge-content .research-source-card--primary {
   max-width: none;
 }
 
-.knowledge-page-products .knowledge-map {
-  margin-top: clamp(24px, 4vw, 48px);
-}
-
 /* WHY: /products/ landing hero and cards felt too airy in browser review. */
 .knowledge-page-products:not(:has(.knowledge-hero--text-only)) .knowledge-hero {
   margin-bottom: clamp(20px, 3vw, 44px);
@@ -3858,15 +3812,6 @@ html[data-theme='dark'] .knowledge-content .research-source-card--primary {
   margin-top: 0;
   padding-top: 0;
   border-top: 0;
-}
-
-.knowledge-page-products .knowledge-map {
-  padding: clamp(14px, 2.5vw, 28px) 0;
-  margin-bottom: clamp(28px, 4vw, 56px);
-}
-
-.knowledge-page-products .knowledge-map-nav .sidebar-menu > .sidebar-item {
-  padding: clamp(14px, 2vw, 20px);
 }
 
 .knowledge-page-products .knowledge-content .product-feature-card,
@@ -4118,31 +4063,8 @@ html[data-theme='dark'] .knowledge-content .research-source-card--primary {
   padding: 0;
 }
 
-.knowledge-tags,
-.knowledge-prev-next {
+.knowledge-tags {
   margin-top: 42px;
-}
-
-.knowledge-prev-next {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1px;
-  background: var(--knowledge-line);
-  border: 1px solid var(--knowledge-line);
-}
-
-.knowledge-prev-next a,
-.knowledge-prev-next a:visited {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  padding: 18px;
-  background: var(--knowledge-paper);
-  color: var(--knowledge-ink);
-}
-
-.knowledge-prev-next .next-link {
-  text-align: right;
 }
 
 html[data-theme='dark'] .knowledge-page {
@@ -4192,8 +4114,7 @@ html[data-theme='dark'] .knowledge-content .product-card--accent {
   .knowledge-page-research .knowledge-content > .research-page > section:has(> .research-highlight-grid) .research-highlight-grid,
   .knowledge-content .product-card-grid,
   .knowledge-content .product-system-grid,
-  .knowledge-content .product-feature-grid,
-  .knowledge-prev-next {
+  .knowledge-content .product-feature-grid {
     grid-template-columns: 1fr;
   }
 
@@ -4436,11 +4357,6 @@ html[data-theme='dark'] .knowledge-content .product-card--accent {
   margin-top: 12px;
   font-size: clamp(1rem, 1.2vw, 1.15rem);
   line-height: 1.4;
-}
-
-.knowledge-page-research:has(.knowledge-hero--bibliography) .knowledge-map {
-  margin-top: clamp(16px, 2.5vw, 28px);
-  margin-bottom: 0;
 }
 
 .research-paper-meta {

@@ -47,24 +47,25 @@
     {{end}}
   </div>
   {{end}}
-
-  {{if .PrevNext}}
-  <nav class="knowledge-prev-next" aria-label="{{.UI.PageNavigation}}">
-    {{if .PrevNext.Prev}}
-    <a href="{{.PrevNext.Prev.URL}}" class="prev-link">
-      <span class="prev-label">← {{.UI.Previous}}</span>
-      <span class="prev-title">{{.PrevNext.Prev.Title}}</span>
-    </a>
-    {{end}}
-    {{if .PrevNext.Next}}
-    <a href="{{.PrevNext.Next.URL}}" class="next-link">
-      <span class="next-label">{{.UI.Next}} →</span>
-      <span class="next-title">{{.PrevNext.Next.Title}}</span>
-    </a>
-    {{end}}
-  </nav>
-  {{end}}
 </article>
+{{end}}
+{{define "knowledge_prev_next"}}
+{{if .PrevNext}}
+<nav class="knowledge-prev-next" aria-label="{{.UI.PageNavigation}}">
+  {{if .PrevNext.Prev}}
+  <a href="{{.PrevNext.Prev.URL}}" class="prev-link">
+    <span class="prev-label">← {{.UI.Previous}}</span>
+    <span class="prev-title">{{.PrevNext.Prev.Title}}</span>
+  </a>
+  {{end}}
+  {{if .PrevNext.Next}}
+  <a href="{{.PrevNext.Next.URL}}" class="next-link">
+    <span class="next-label">{{.UI.Next}} →</span>
+    <span class="next-title">{{.PrevNext.Next.Title}}</span>
+  </a>
+  {{end}}
+</nav>
+{{end}}
 {{end}}
 {{define "research_paper_meta"}}
 {{with .Frontmatter.Params}}
@@ -496,6 +497,7 @@
       {{end}}
     </div>
 
+    {{template "knowledge_prev_next" .}}
     {{if eq .Page.Layout "products"}}
       {{ $hideProductMap := false }}
       {{with .Frontmatter.Params}}{{with index . "hideProductMap"}}{{ $hideProductMap = . }}{{end}}{{end}}

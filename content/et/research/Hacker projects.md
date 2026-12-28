@@ -2,7 +2,7 @@
 title: Häkkeriprojektid
 navTitle: Häkkeriprojektid
 layout: research
-order: 4
+order: 6
 hideToc: true
 ---
 
