@@ -29,7 +29,7 @@ showChildren: true
       <span>notas de artículos registradas</span>
     </div>
     <div class="research-stat-card">
-      <strong>2009–2026</strong>
+      <strong>2009 - 2026</strong>
       <span>rango de publicaciones</span>
     </div>
     <div class="research-stat-card">

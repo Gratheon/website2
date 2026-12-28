@@ -30,7 +30,7 @@ heroImage: /assets/img/research/img/research.jpg
       <span>jälgitavat artiklimärkust</span>
     </div>
     <div class="research-stat-card">
-      <strong>2009–2026</strong>
+      <strong>2009 - 2026</strong>
       <span>publikatsioonide ajavahemik</span>
     </div>
     <div class="research-stat-card">

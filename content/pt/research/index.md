@@ -31,7 +31,7 @@ showChildren: true
       <span>notas de artigos acompanhadas</span>
     </div>
     <div class="research-stat-card">
-      <strong>2009–2026</strong>
+      <strong>2009 - 2026</strong>
       <span>intervalo de publicações</span>
     </div>
     <div class="research-stat-card">

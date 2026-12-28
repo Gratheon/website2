@@ -2891,6 +2891,7 @@ article .content code:not(pre code),
   font-size: clamp(1.9rem, 3.4vw, 3.8rem);
   line-height: 0.95;
   letter-spacing: -0.06em;
+  white-space: nowrap;
 }
 
 .knowledge-content .research-stat-card span,
@@ -3720,19 +3721,17 @@ html[data-theme='dark'] .knowledge-content .research-source-card--primary {
   flex: 0 0 auto;
   width: clamp(52px, 5vw, 68px);
   height: clamp(52px, 5vw, 68px);
-  color: var(--brand-yellow);
+  color: #1f1f1f;
   fill: none;
   stroke: currentColor;
-  stroke-width: 2.2;
+  stroke-width: 2.4;
   stroke-linecap: round;
   stroke-linejoin: round;
-  filter: drop-shadow(0 8px 14px rgba(255, 212, 0, 0.2));
 }
 
 .knowledge-content .research-card-icon .research-card-icon__plate {
-  fill: color-mix(in srgb, var(--brand-yellow) 16%, transparent);
-  stroke: color-mix(in srgb, var(--brand-yellow) 42%, transparent);
-  stroke-width: 1.5;
+  fill: var(--brand-yellow);
+  stroke: none;
 }
 
 .knowledge-content .research-card-icon path,
@@ -3742,8 +3741,13 @@ html[data-theme='dark'] .knowledge-content .research-source-card--primary {
   vector-effect: non-scaling-stroke;
 }
 
-.knowledge-content .research-card-icon circle {
-  fill: color-mix(in srgb, var(--brand-yellow) 22%, transparent);
+.knowledge-content .research-card-icon .research-card-icon__solid {
+  fill: currentColor;
+}
+
+.knowledge-content .research-card-icon .research-card-icon__label {
+  stroke: var(--brand-yellow);
+  stroke-width: 2;
 }
 
 /* WHY: the stats row and highlighted papers row are promoted editorial blocks on the research landing page.

@@ -29,7 +29,7 @@ showChildren: true
       <span>notatki o publikacjach</span>
     </div>
     <div class="research-stat-card">
-      <strong>2009–2026</strong>
+      <strong>2009 - 2026</strong>
       <span>zakres lat publikacji</span>
     </div>
     <div class="research-stat-card">

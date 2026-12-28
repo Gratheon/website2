@@ -31,7 +31,7 @@ heroImage: /assets/img/research/img/research.jpg
       <span>заметок по статьям в базе</span>
     </div>
     <div class="research-stat-card">
-      <strong>2009–2026</strong>
+      <strong>2009 - 2026</strong>
       <span>диапазон публикаций</span>
     </div>
     <div class="research-stat-card">

@@ -30,7 +30,7 @@ description: "Gratheon Research is a working knowledge base for digital beekeepi
       <span>paper notes tracked</span>
     </div>
     <div class="research-stat-card">
-      <strong>2009–2026</strong>
+      <strong>2009 - 2026</strong>
       <span>publication range</span>
     </div>
     <div class="research-stat-card">
