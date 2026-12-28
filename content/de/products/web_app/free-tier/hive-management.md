@@ -8,7 +8,9 @@ layout: products
 ### 🎯 Zweck
 Erstellen und verwalten Sie einzelne Beuten innerhalb Ihrer Bienenstände. Jede Beute bekommt einen eigenen digitalen Datensatz mit Farbe, Aufbau, Notizen, Verlauf und Gerätebezug.
 
-<!--VIDEO-->
+### 🎬 Demo
+
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/N5viDOk6IOg" title="Beehive Records: Colors, Queens and History" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🎭 Nutzergeschichte
 - Als Imker mit mehreren Völkern

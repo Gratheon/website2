@@ -6,7 +6,7 @@ status: complete
 
 Salvesta taru seis pärast iga külastust ja vaata varasemaid ülevaatusi koos raamifotodega.
 
-<iframe width="100%" height="400" src="https://www.youtube.com/embed/5tYttNWfQPA" title="Beehive inspections feature" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/7DJt5DVISc4" title="Beehive Inspections: Save Every Visit" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Seotud tulevikuidee: [ülevaatusrežiim](/products/web_app/future-ideas/hobbyist-tier-ideas/inspection-mode/) välitööde jaoks, koos häälmärkmete ja juhendatud raamifotodega.
 

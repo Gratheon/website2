@@ -54,7 +54,7 @@ Toggle visibility for:
 
 ### 📹 Demo
 
-<iframe width="1082" height="480" src="https://www.youtube.com/embed/TRV6SWhUmqM" title="Features - Zoom, pan &amp; draw on canvas" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/7tuzazbNcOE" title="Look Closer at Your Beehive Frame Photos" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### ✏️ Drawing Tools
 - **Freehand drawing**: Mark areas with mouse or stylus

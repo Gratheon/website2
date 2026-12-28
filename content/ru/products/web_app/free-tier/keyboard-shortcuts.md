@@ -10,7 +10,9 @@ title: 🖮 Горячие клавиши
 
 Поддержка клавиатуры также является функцией доступности: она сохраняет типовые сценарии для людей, использующих клавиатуру, переключатели, скринридеры и другие вспомогательные технологии.
 
-<!--VIDEO-->
+### 🎬 Демо
+
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/srLQo6A96i4" title="Keyboard Shortcuts for Faster Hive Reviews" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🎭 Пользовательская история
 

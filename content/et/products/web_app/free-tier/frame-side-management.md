@@ -42,7 +42,7 @@ Vaata üle tehisaru leitud varroalestad, suurenda kahtlast kohta ja märgi see j
 
 ### 📹 Demo
 
-<iframe width="100%" height="400" src="https://www.youtube.com/embed/TRV6SWhUmqM" title="Zoom, pan and draw on canvas" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/7tuzazbNcOE" title="Look Closer at Your Beehive Frame Photos" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🔗 Seotud funktsioonid
 - [📦 Tarude haldus](hive-management.md)

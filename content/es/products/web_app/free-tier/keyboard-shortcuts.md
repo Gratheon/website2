@@ -11,7 +11,9 @@ Ofrecer navegación y acciones mediante teclado en la aplicación web de Gratheo
 
 El soporte de teclado también mejora la accesibilidad para personas que usan lectores de pantalla, dispositivos conmutadores u otras tecnologías de asistencia.
 
-<!--VIDEO-->
+### 🎬 Demo
+
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/srLQo6A96i4" title="Keyboard Shortcuts for Faster Hive Reviews" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🎭 Historia de usuario
 

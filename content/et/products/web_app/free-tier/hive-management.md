@@ -7,7 +7,9 @@ layout: products
 ### 🎯 Eesmärk
 Loo ja halda iga taru digitaalset kirjet koos pere eripärade, varustuse, fotode, märkmete ja ajalooga.
 
-<!--VIDEO-->
+### 🎬 Demo
+
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/N5viDOk6IOg" title="Beehive Records: Colors, Queens and History" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🎭 Kasutajalugu
 - Mesiniku jaoks, kes haldab mitut peret,

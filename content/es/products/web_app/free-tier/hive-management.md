@@ -9,7 +9,9 @@ layout: products
 
 Crear y administrar registros individuales de colmenas dentro de los apiarios, con seguimiento de características de la colonia, configuración del equipo e historial de manejo.
 
-<!--VIDEO-->
+### 🎬 Demo
+
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/N5viDOk6IOg" title="Beehive Records: Colors, Queens and History" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🎭 Historia de usuario
 

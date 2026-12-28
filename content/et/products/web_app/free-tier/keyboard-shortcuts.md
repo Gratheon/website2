@@ -9,7 +9,9 @@ Gratheoni veebirakendus toetab klaviatuuriga navigeerimist ja toiminguid, et mes
 
 Klaviatuuritugi on ka ligipääsetavuse osa: see aitab kasutajaid, kes kasutavad klaviatuuri, lülitiseadmeid, ekraanilugejaid või muid abivahendeid.
 
-<!--VIDEO-->
+### 🎬 Demo
+
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/srLQo6A96i4" title="Keyboard Shortcuts for Faster Hive Reviews" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🎭 Kasutajalugu
 - Mesiniku jaoks, kes haldab kirjeid sülearvuti, tahvliklaviatuuri või abitehnoloogiaga,

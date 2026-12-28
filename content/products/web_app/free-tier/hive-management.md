@@ -7,7 +7,9 @@ layout: products
 ### 🎯 Purpose
 Create and manage individual hive records within your apiaries, tracking each colony's queen, equipment setup, and management history.
 
-<!--VIDEO-->
+### 🎬 Demo
+
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/N5viDOk6IOg" title="Beehive Records: Colors, Queens and History" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🎭 User Story
 - As a beekeeper managing multiple colonies

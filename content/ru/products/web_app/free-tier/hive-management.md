@@ -8,7 +8,9 @@ layout: products
 
 Создавайте и ведите отдельные записи ульев внутри пасек, отслеживая характеристики каждой семьи, комплектацию оборудования и историю управления.
 
-<!--VIDEO-->
+### 🎬 Демо
+
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/N5viDOk6IOg" title="Beehive Records: Colors, Queens and History" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🎭 Пользовательская история
 

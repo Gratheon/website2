@@ -9,7 +9,9 @@ Provides keyboard-first navigation and actions in the Gratheon web app so beekee
 
 Keyboard support is also an accessibility feature: it keeps common workflows available to people who use keyboards, switch devices, screen readers, or other assistive technologies.
 
-<!--VIDEO-->
+### 🎬 Demo
+
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/srLQo6A96i4" title="Keyboard Shortcuts for Faster Hive Reviews" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🎭 User Story
 - As a beekeeper managing records from a laptop, tablet keyboard, or assistive technology

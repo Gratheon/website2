@@ -10,7 +10,9 @@ Tastaturkürzel ermöglichen schnelle Navigation und Bedienung in der Gratheon W
 
 Tastaturunterstützung ist zugleich eine Barrierefreiheitsfunktion für Nutzer mit Tastaturen, Switch-Geräten, Screenreadern oder anderen assistiven Technologien.
 
-<!--VIDEO-->
+### 🎬 Demo
+
+<iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/srLQo6A96i4" title="Keyboard Shortcuts for Faster Hive Reviews" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### 🎭 Nutzergeschichte
 - Als Imker am Laptop, Tablet-Keyboard oder mit assistiver Technologie
