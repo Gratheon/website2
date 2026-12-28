@@ -19,9 +19,8 @@ Need dokumendid toetavad [mesipuu kaalud](/et/products/scales/) toodet. Andurite
 flowchart LR
 	beehive-sensors[<a href="https://github.com/Gratheon/beehive-sensors">beehive-sensors</a>] -."send metrics every 1 min".-> telemetry-api
 
-	telemetry-api --"update beehive entrance daily traffic counters"--> mysql[(<a href="https://github.com/Gratheon/mysql">mysql</a>)]
+	telemetry-api --"store sensor and bee traffic timeseries"--> postgres[(postgres)]
 	
-	telemetry-api --"store bee traffic timeseries" --> influx[(influx-db v2)]
 	
 
 	telemetry-api --"verify API tokens for REST calls"--> user-cycle[<a href="https://github.com/Gratheon/user-cycle">user-cycle</a>]

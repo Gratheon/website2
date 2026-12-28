@@ -66,4 +66,4 @@ Allow the beekeeper to configure:
 - [📊 Timeseries data analytics](../../pro-tier/timeseries-data-analytics.md)
 - [⚖️ Colony comparison analytics](../../pro-tier/colony-comparison-analytics.md)
 - [🔔 Alerts](../../flexible-tier/alerts.md)
-- [🔔 Timeseries Anomaly detection](timeseries-anomaly-detection.md)
+- [🔔 Timeseries Anomaly detection](../../pro-tier/timeseries-anomaly-detection.md)

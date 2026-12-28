@@ -191,6 +191,7 @@ Compare colonies before and after interventions:
 
 - [📈 Hive telemetry storage](hive-telemetry-storage.md) - Data collection and storage
 - [⚖️ Colony comparison analytics](colony-comparison-analytics.md) - Statistical analysis tools
+- [🔔 Timeseries anomaly detection](timeseries-anomaly-detection.md) - Unusual weight changes without thresholds
 - [🔔 Alerts](../flexible-tier/alerts.md) - Threshold-based notifications
 
 ## Resources

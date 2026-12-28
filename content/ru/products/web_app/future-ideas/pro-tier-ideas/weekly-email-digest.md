@@ -66,4 +66,4 @@ title: "📬 Еженедельная email-рассылка"
 - [📊 Аналитика временных рядов](../../pro-tier/timeseries-data-analytics.md)
 - [⚖️ Сравнительная аналитика семей](../../pro-tier/colony-comparison-analytics.md)
 - [🔔 Оповещения](../../flexible-tier/alerts.md)
-- [🔔 Обнаружение аномалий во временных рядах](timeseries-anomaly-detection.md)
+- [🔔 Обнаружение аномалий во временных рядах](../../pro-tier/timeseries-anomaly-detection.md)
