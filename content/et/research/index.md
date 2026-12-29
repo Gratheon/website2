@@ -24,7 +24,8 @@ heroImage: /assets/img/research/img/research.jpg
     </div>
   </section>
 
-  <section class="research-stats" aria-label="Uuringute ülevaade">
+  <h2 id="tracked-research-papers">Jälgitavad teadusartiklid</h2>
+  <section class="research-stats" aria-labelledby="tracked-research-papers">
     <div class="research-stat-card">
       <strong>142</strong>
       <span>jälgitavat artiklimärkust</span>

@@ -23,7 +23,8 @@ heroImage: /assets/img/research/img/research.jpg
     </div>
   </section>
 
-  <section class="research-stats" aria-label="Forschungs-Snapshot">
+  <h2 id="tracked-research-papers">Erfasste wissenschaftliche Publikationen</h2>
+  <section class="research-stats" aria-labelledby="tracked-research-papers">
     <div class="research-stat-card">
       <strong>142</strong>
       <span>Papiernotizen verfolgt</span>

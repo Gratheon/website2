@@ -23,7 +23,8 @@ showChildren: true
     </div>
   </section>
 
-  <section class="research-stats" aria-label="Resumen de investigación">
+  <h2 id="tracked-research-papers">Artículos académicos registrados</h2>
+  <section class="research-stats" aria-labelledby="tracked-research-papers">
     <div class="research-stat-card">
       <strong>142</strong>
       <span>notas de artículos registradas</span>

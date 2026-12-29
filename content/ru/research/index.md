@@ -25,7 +25,8 @@ heroImage: /assets/img/research/img/research.jpg
     </div>
   </section>
 
-  <section class="research-stats" aria-label="Сводка исследований">
+  <h2 id="tracked-research-papers">Отслеживаемые научные статьи</h2>
+  <section class="research-stats" aria-labelledby="tracked-research-papers">
     <div class="research-stat-card">
       <strong>142</strong>
       <span>заметок по статьям в базе</span>

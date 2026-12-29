@@ -25,7 +25,8 @@ showChildren: true
     </div>
   </section>
 
-  <section class="research-stats" aria-label="Resumo da pesquisa">
+  <h2 id="tracked-research-papers">Artigos acadêmicos acompanhados</h2>
+  <section class="research-stats" aria-labelledby="tracked-research-papers">
     <div class="research-stat-card">
       <strong>142</strong>
       <span>notas de artigos acompanhadas</span>

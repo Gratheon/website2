@@ -23,7 +23,8 @@ showChildren: true
     </div>
   </section>
 
-  <section class="research-stats" aria-label="Podsumowanie badań">
+  <h2 id="tracked-research-papers">Śledzone publikacje naukowe</h2>
+  <section class="research-stats" aria-labelledby="tracked-research-papers">
     <div class="research-stat-card">
       <strong>142</strong>
       <span>notatki o publikacjach</span>

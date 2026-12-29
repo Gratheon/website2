@@ -24,7 +24,8 @@ description: "Gratheon Research is a working knowledge base for digital beekeepi
     </div>
   </section>
 
-  <section class="research-stats" aria-label="Research snapshot">
+  <h2 id="tracked-research-papers">Tracked academic research papers</h2>
+  <section class="research-stats" aria-labelledby="tracked-research-papers">
     <div class="research-stat-card">
       <strong>142</strong>
       <span>paper notes tracked</span>
