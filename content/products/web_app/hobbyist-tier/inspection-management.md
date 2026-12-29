@@ -9,9 +9,21 @@ Save the state of a hive after every visit, and look back at earlier inspections
 <iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/7DJt5DVISc4" title="Beehive Inspections: Save Every Visit" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
-Related future idea: [Inspection mode](../future-ideas/hobbyist-tier-ideas/inspection-mode.md) for a field-first wizard with voice notes and guided frame photo capture.
+Related future idea: [Inspection mode](../future-ideas/hobbyist-tier-ideas/inspection-mode.md) with voice commands for the camera.
 
-## Creating inspection
+The **Inspections** page in the menu shows a chart of your past inspections and two ways to start a new one: a field inspection and an inspection from photos.
+
+## Field inspection
+
+Use it on your phone while you stand at the hive.
+
+- Click **Field inspection** and choose the hive
+- The app leads you through the frames, one side at a time. Take a photo or go on without it
+- Tags, text and voice notes are about the whole hive. Start a voice note once and keep talking while you go from frame to frame
+- Without a connection everything is stored on the phone. Open the app when you are back online to finish the upload
+- Check the summary and click **Save inspection**
+
+## Completing an inspection on the hive page
 
 - User as beekeeper did manual beehive inspection and took the photos
 - User has created a hive with boxes and uploaded frame photos
@@ -27,10 +39,11 @@ Related future idea: [Inspection mode](../future-ideas/hobbyist-tier-ideas/inspe
 - Inspection timeline link is shown near the menu with amount of inspections
 
 
-## Inspecting several hives in one day
+## Inspection from photos
 
-- The **Inspections** page in the menu shows a chart of your past inspections
-- Click **New inspection** and select the hives you visited
+Use it at home, when you have already taken photos of one or several hives.
+
+- Click **Inspection from photos** and select the hives you visited
 - Click **Choose photos** to add photos from the whole visit, then select some or use **Select all**
 - Pick a hive, box and frame, and click **Place selected photos**
 - Click **Upload photos**, check the date and finish with **Complete Inspection**
