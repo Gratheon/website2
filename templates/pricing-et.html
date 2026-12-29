@@ -42,7 +42,7 @@
               <li><span class="feature-icon" aria-hidden="true">📅</span><span class="feature-text"><a href="/et/products/web_app/free-tier/varroa-treatment-diary/">Ravipäevik</a></span></li>
               <li><span class="feature-icon" aria-hidden="true">🍭</span><span class="feature-text"><a href="/et/products/web_app/free-tier/feeding-history/">Söötmise ajalugu</a></span></li>
               <li><span class="feature-icon" aria-hidden="true">👑</span><span class="feature-text"><a href="/et/products/web_app/free-tier/live-queen-finder/">Elus mesilasema leidja</a></span></li>
-              <li><span class="feature-icon" aria-hidden="true">♻️</span><span class="feature-text"><a href="/et/products/web_app/free-tier/hive-ownership-transfer/">Taru omandiõiguse üleandmine (arendamisel)</a></span></li>
+              <li><span class="feature-icon" aria-hidden="true">♻️</span><span class="feature-text"><a href="/et/products/web_app/free-tier/hive-ownership-transfer/">Taru omandiõiguse üleandmine</a></span></li>
             </ul>
           </div>
           <div class="pricing-limitations-section">
@@ -144,8 +144,8 @@
             <ul class="pricing-card-features">
               <li><span class="feature-icon" aria-hidden="true">📦</span><span class="feature-text"><a href="/et/products/web_app/pro-tier/hive-telemetry-storage/">Taru telemeetria säilitamine</a></span></li>
               <li><span class="feature-icon" aria-hidden="true">📈</span><span class="feature-text"><a href="/et/products/web_app/pro-tier/timeseries-data-analytics/">Aegridade andmeanalüütika</a></span></li>
-              <li><span class="feature-icon" aria-hidden="true">⚖️</span><span class="feature-text"><a href="/et/products/web_app/pro-tier/colony-comparison-analytics/">Perede võrdlev analüütika (arendamisel)</a></span></li>
-              <li><span class="feature-icon" aria-hidden="true">🔔</span><span class="feature-text"><a href="/et/products/web_app/pro-tier/timeseries-anomaly-detection/">AI-põhine anomaaliate tuvastus (arendamisel)</a></span></li>
+              <li><span class="feature-icon" aria-hidden="true">⚖️</span><span class="feature-text"><a href="/et/products/web_app/pro-tier/colony-comparison-analytics/">Perede võrdlev analüütika</a></span></li>
+              <li><span class="feature-icon" aria-hidden="true">🔔</span><span class="feature-text"><a href="/et/products/web_app/pro-tier/timeseries-anomaly-detection/">AI-põhine anomaaliate tuvastus</a></span></li>
               <li><span class="feature-icon" aria-hidden="true">🎮</span><span class="feature-text"><a href="/et/products/web_app/future-ideas/pro-tier-ideas/device-management/">Seadmete haldus</a></span></li>
             </ul>
           </div>
@@ -182,9 +182,39 @@
         </div>
         <div class="pricing-card-footer"><a href="mailto:pilot@gratheon.com" class="pricing-button">Võta ühendust</a></div>
       </div>
+
+      <section class="pricing-devices" aria-labelledby="pricing-devices-title">
+        <div class="pricing-devices-intro">
+          <h2 id="pricing-devices-title">Seadmed, mis toidavad sinu analüütikat</h2>
+          <p>Ühenda seadmed tarudega ja nende mõõdikud jõuavad Professional-paketti. Seadmed ei sisaldu paketi hinnas.</p>
+        </div>
+        <article class="pricing-device pricing-device-sensors">
+          <a class="pricing-device-header" href="/et/products/scales/">
+            <img src="/assets/img/products/scales/img/beehive-scale-3d-preview.webp" alt="" width="112" height="96" loading="lazy">
+            <h3>Taru IoT-andurid</h3>
+          </a>
+          <ul class="pricing-device-metrics">
+            <li><span class="feature-icon" aria-hidden="true">⚖️</span><span class="pricing-metric"><strong>Taru kaal</strong><small>Korje, sülemlemine, talvevarud</small></span></li>
+            <li><span class="feature-icon" aria-hidden="true">🌡️</span><span class="pricing-metric"><strong>Temperatuur</strong><small>Haudme areng ja talvekobar</small></span></li>
+            <li><span class="feature-icon" aria-hidden="true">💧</span><span class="pricing-metric"><strong>Niiskus</strong><small>Liigniiskus ja halb ventilatsioon</small></span></li>
+          </ul>
+        </article>
+        <article class="pricing-device pricing-device-observer">
+          <a class="pricing-device-header" href="/et/products/entrance_observer/">
+            <img src="/assets/img/products/entrance_observer/img/entrance-observer-3d-preview.webp" alt="" width="112" height="96" loading="lazy">
+            <h3>Entrance Observer</h3>
+          </a>
+          <ul class="pricing-device-metrics">
+            <li><span class="feature-icon" aria-hidden="true">🐝</span><span class="pricing-metric"><strong>Sisse ja välja lendavad mesilased</strong><small>Korjeaktiivsus päeva jooksul</small></span></li>
+            <li><span class="feature-icon" aria-hidden="true">🔄</span><span class="pricing-metric"><strong>Netovoog</strong><small>Sülemlemine ja naasmata mesilased</small></span></li>
+            <li><span class="feature-icon" aria-hidden="true">⚡</span><span class="pricing-metric"><strong>Liikumiskiirus</strong><small>Keskmine ja tipptempo lennuaval</small></span></li>
+            <li><span class="feature-icon" aria-hidden="true">👭</span><span class="pricing-metric"><strong>Mesilaste kokkupuuted</strong><small>Mesilastevahelised kontaktid lennuaval</small></span></li>
+            <li><span class="feature-icon" aria-hidden="true">⏸️</span><span class="pricing-metric"><strong>Paigal püsivad mesilased</strong><small>Kogunemine lennulaual</small></span></li>
+            <li><span class="feature-icon" aria-hidden="true">👁️</span><span class="pricing-metric"><strong>Mesilased kaadris</strong><small>Kui elav on lennuava</small></span></li>
+          </ul>
+        </article>
+      </section>
     </div>
-
-
   </main>
 
   {{template "gratheon_footer" .}}

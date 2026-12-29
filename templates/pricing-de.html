@@ -42,7 +42,7 @@
               <li><span class="feature-icon" aria-hidden="true">📅</span><span class="feature-text"><a href="/de/products/web_app/free-tier/varroa-treatment-diary/">Behandlungsjournal</a></span></li>
               <li><span class="feature-icon" aria-hidden="true">🍭</span><span class="feature-text"><a href="/de/products/web_app/free-tier/feeding-history/">Fütterungshistorie</a></span></li>
               <li><span class="feature-icon" aria-hidden="true">👑</span><span class="feature-text"><a href="/de/products/web_app/free-tier/live-queen-finder/">Live-Königinnenfinder</a></span></li>
-              <li><span class="feature-icon" aria-hidden="true">♻️</span><span class="feature-text"><a href="/de/products/web_app/free-tier/hive-ownership-transfer/">Übertragung des Bienenstock-Eigentums (in Entwicklung)</a></span></li>
+              <li><span class="feature-icon" aria-hidden="true">♻️</span><span class="feature-text"><a href="/de/products/web_app/free-tier/hive-ownership-transfer/">Übertragung des Bienenstock-Eigentums</a></span></li>
             </ul>
           </div>
           <div class="pricing-limitations-section">
@@ -144,8 +144,8 @@
             <ul class="pricing-card-features">
               <li><span class="feature-icon" aria-hidden="true">📦</span><span class="feature-text"><a href="/de/products/web_app/pro-tier/hive-telemetry-storage/">Speicherung von Bienenstock-Telemetrie</a></span></li>
               <li><span class="feature-icon" aria-hidden="true">📈</span><span class="feature-text"><a href="/de/products/web_app/pro-tier/timeseries-data-analytics/">Zeitreihen-Datenanalyse</a></span></li>
-              <li><span class="feature-icon" aria-hidden="true">⚖️</span><span class="feature-text"><a href="/de/products/web_app/pro-tier/colony-comparison-analytics/">Vergleichsanalysen von Völkern (in Entwicklung)</a></span></li>
-              <li><span class="feature-icon" aria-hidden="true">🔔</span><span class="feature-text"><a href="/de/products/web_app/pro-tier/timeseries-anomaly-detection/">KI-gestützte Anomalieerkennung (in Entwicklung)</a></span></li>
+              <li><span class="feature-icon" aria-hidden="true">⚖️</span><span class="feature-text"><a href="/de/products/web_app/pro-tier/colony-comparison-analytics/">Vergleichsanalysen von Völkern</a></span></li>
+              <li><span class="feature-icon" aria-hidden="true">🔔</span><span class="feature-text"><a href="/de/products/web_app/pro-tier/timeseries-anomaly-detection/">KI-gestützte Anomalieerkennung</a></span></li>
               <li><span class="feature-icon" aria-hidden="true">🎮</span><span class="feature-text"><a href="/de/products/web_app/future-ideas/pro-tier-ideas/device-management/">Geräteverwaltung</a></span></li>
             </ul>
           </div>
@@ -182,9 +182,39 @@
         </div>
         <div class="pricing-card-footer"><a href="mailto:pilot@gratheon.com" class="pricing-button">Kontakt aufnehmen</a></div>
       </div>
+
+      <section class="pricing-devices" aria-labelledby="pricing-devices-title">
+        <div class="pricing-devices-intro">
+          <h2 id="pricing-devices-title">Hardware am Bienenstock, die Ihre Analysen speist</h2>
+          <p>Verbinden Sie Geräte mit Ihren Bienenstöcken, und die Messwerte fließen in den Professional-Tarif. Die Hardware ist nicht im Tarifpreis enthalten.</p>
+        </div>
+        <article class="pricing-device pricing-device-sensors">
+          <a class="pricing-device-header" href="/de/products/scales/">
+            <img src="/assets/img/products/scales/img/beehive-scale-3d-preview.webp" alt="" width="112" height="96" loading="lazy">
+            <h3>IoT-Sensoren für den Bienenstock</h3>
+          </a>
+          <ul class="pricing-device-metrics">
+            <li><span class="feature-icon" aria-hidden="true">⚖️</span><span class="pricing-metric"><strong>Stockgewicht</strong><small>Tracht, Schwärmen, Wintervorräte</small></span></li>
+            <li><span class="feature-icon" aria-hidden="true">🌡️</span><span class="pricing-metric"><strong>Temperatur</strong><small>Brutaufzucht und Wintertraube</small></span></li>
+            <li><span class="feature-icon" aria-hidden="true">💧</span><span class="pricing-metric"><strong>Luftfeuchtigkeit</strong><small>Nässe und schlechte Belüftung</small></span></li>
+          </ul>
+        </article>
+        <article class="pricing-device pricing-device-observer">
+          <a class="pricing-device-header" href="/de/products/entrance_observer/">
+            <img src="/assets/img/products/entrance_observer/img/entrance-observer-3d-preview.webp" alt="" width="112" height="96" loading="lazy">
+            <h3>Entrance Observer</h3>
+          </a>
+          <ul class="pricing-device-metrics">
+            <li><span class="feature-icon" aria-hidden="true">🐝</span><span class="pricing-metric"><strong>Ein- und ausfliegende Bienen</strong><small>Sammelaktivität im Tagesverlauf</small></span></li>
+            <li><span class="feature-icon" aria-hidden="true">🔄</span><span class="pricing-metric"><strong>Nettofluss</strong><small>Schwärmen und nicht zurückgekehrte Bienen</small></span></li>
+            <li><span class="feature-icon" aria-hidden="true">⚡</span><span class="pricing-metric"><strong>Bewegungsgeschwindigkeit</strong><small>Durchschnitts- und Spitzentempo am Flugloch</small></span></li>
+            <li><span class="feature-icon" aria-hidden="true">👭</span><span class="pricing-metric"><strong>Interaktionen der Bienen</strong><small>Kontakte zwischen Bienen am Flugloch</small></span></li>
+            <li><span class="feature-icon" aria-hidden="true">⏸️</span><span class="pricing-metric"><strong>Ruhende Bienen</strong><small>Gedränge auf dem Anflugbrett</small></span></li>
+            <li><span class="feature-icon" aria-hidden="true">👁️</span><span class="pricing-metric"><strong>Bienen im Bild</strong><small>Wie belebt das Flugloch ist</small></span></li>
+          </ul>
+        </article>
+      </section>
     </div>
-
-
   </main>
 
   {{template "gratheon_footer" .}}

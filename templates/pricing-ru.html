@@ -42,7 +42,7 @@
               <li><span class="feature-icon" aria-hidden="true">📅</span><span class="feature-text"><a href="/products/web_app/free-tier/varroa-treatment-diary/">Дневник обработок</a></span></li>
               <li><span class="feature-icon" aria-hidden="true">🍭</span><span class="feature-text"><a href="/products/web_app/free-tier/feeding-history/">История подкормок</a></span></li>
               <li><span class="feature-icon" aria-hidden="true">👑</span><span class="feature-text"><a href="/products/web_app/free-tier/live-queen-finder/">Поиск матки в реальном времени</a></span></li>
-              <li><span class="feature-icon" aria-hidden="true">♻️</span><span class="feature-text"><a href="/products/web_app/free-tier/hive-ownership-transfer/">Передача владения ульем (в разработке)</a></span></li>
+              <li><span class="feature-icon" aria-hidden="true">♻️</span><span class="feature-text"><a href="/products/web_app/free-tier/hive-ownership-transfer/">Передача владения ульем</a></span></li>
             </ul>
           </div>
           <div class="pricing-limitations-section">
@@ -144,8 +144,8 @@
             <ul class="pricing-card-features">
               <li><span class="feature-icon" aria-hidden="true">📦</span><span class="feature-text"><a href="/products/web_app/pro-tier/hive-telemetry-storage/">Хранение телеметрии ульев</a></span></li>
               <li><span class="feature-icon" aria-hidden="true">📈</span><span class="feature-text"><a href="/products/web_app/pro-tier/timeseries-data-analytics/">Аналитика временных рядов</a></span></li>
-              <li><span class="feature-icon" aria-hidden="true">⚖️</span><span class="feature-text"><a href="/products/web_app/pro-tier/colony-comparison-analytics/">Сравнительная аналитика семей (в разработке)</a></span></li>
-              <li><span class="feature-icon" aria-hidden="true">🔔</span><span class="feature-text"><a href="/products/web_app/pro-tier/timeseries-anomaly-detection/">Обнаружение аномалий на базе ИИ (в разработке)</a></span></li>
+              <li><span class="feature-icon" aria-hidden="true">⚖️</span><span class="feature-text"><a href="/products/web_app/pro-tier/colony-comparison-analytics/">Сравнительная аналитика семей</a></span></li>
+              <li><span class="feature-icon" aria-hidden="true">🔔</span><span class="feature-text"><a href="/products/web_app/pro-tier/timeseries-anomaly-detection/">Обнаружение аномалий на базе ИИ</a></span></li>
               <li><span class="feature-icon" aria-hidden="true">🎮</span><span class="feature-text"><a href="/products/web_app/future-ideas/pro-tier-ideas/device-management/">Управление устройствами</a></span></li>
             </ul>
           </div>
@@ -182,9 +182,39 @@
         </div>
         <div class="pricing-card-footer"><a href="mailto:pilot@gratheon.com" class="pricing-button">Связаться с нами</a></div>
       </div>
+
+      <section class="pricing-devices" aria-labelledby="pricing-devices-title">
+        <div class="pricing-devices-intro">
+          <h2 id="pricing-devices-title">Устройства, которые наполняют вашу аналитику</h2>
+          <p>Подключите устройства к ульям, и их метрики будут поступать в тариф Professional. Стоимость устройств не входит в тариф.</p>
+        </div>
+        <article class="pricing-device pricing-device-sensors">
+          <a class="pricing-device-header" href="/ru/products/scales/">
+            <img src="/assets/img/products/scales/img/beehive-scale-3d-preview.webp" alt="" width="112" height="96" loading="lazy">
+            <h3>IoT-сенсоры улья</h3>
+          </a>
+          <ul class="pricing-device-metrics">
+            <li><span class="feature-icon" aria-hidden="true">⚖️</span><span class="pricing-metric"><strong>Вес улья</strong><small>Медосбор, роение, зимние запасы</small></span></li>
+            <li><span class="feature-icon" aria-hidden="true">🌡️</span><span class="pricing-metric"><strong>Температура</strong><small>Развитие расплода и зимний клуб</small></span></li>
+            <li><span class="feature-icon" aria-hidden="true">💧</span><span class="pricing-metric"><strong>Влажность</strong><small>Сырость и плохая вентиляция</small></span></li>
+          </ul>
+        </article>
+        <article class="pricing-device pricing-device-observer">
+          <a class="pricing-device-header" href="/ru/products/entrance_observer/">
+            <img src="/assets/img/products/entrance_observer/img/entrance-observer-3d-preview.webp" alt="" width="112" height="96" loading="lazy">
+            <h3>Entrance Observer</h3>
+          </a>
+          <ul class="pricing-device-metrics">
+            <li><span class="feature-icon" aria-hidden="true">🐝</span><span class="pricing-metric"><strong>Влёт и вылет пчёл</strong><small>Лётная активность в течение дня</small></span></li>
+            <li><span class="feature-icon" aria-hidden="true">🔄</span><span class="pricing-metric"><strong>Баланс потока</strong><small>Роение и невернувшиеся пчёлы</small></span></li>
+            <li><span class="feature-icon" aria-hidden="true">⚡</span><span class="pricing-metric"><strong>Скорость движения</strong><small>Средний и пиковый темп у летка</small></span></li>
+            <li><span class="feature-icon" aria-hidden="true">👭</span><span class="pricing-metric"><strong>Взаимодействия пчёл</strong><small>Контакты между пчёлами у летка</small></span></li>
+            <li><span class="feature-icon" aria-hidden="true">⏸️</span><span class="pricing-metric"><strong>Неподвижные пчёлы</strong><small>Скопления на прилётной доске</small></span></li>
+            <li><span class="feature-icon" aria-hidden="true">👁️</span><span class="pricing-metric"><strong>Пчёлы в кадре</strong><small>Насколько оживлён леток</small></span></li>
+          </ul>
+        </article>
+      </section>
     </div>
-
-
   </main>
 
   {{template "gratheon_footer" .}}
