@@ -51,4 +51,4 @@ Gratheon OÜ verwendet ein **doppeltes Lizenzierungsmodell**:
 - Prioritäts-Support & SLA
 - Individuelle Integrationen
 
-Details siehe unsere [Preisliste](../../../pricing.md).
+Details siehe unsere [Preisliste](../../../pricing/index.md).

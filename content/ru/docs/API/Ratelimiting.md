@@ -4,7 +4,7 @@ order: 5
 ---
 Сейчас traffic не ограничивается rate limit, но это будет добавлено.
 
-В зависимости от [pricing plan](../../pricing.md) мы будем ограничивать частоту запросов.
+В зависимости от [pricing plan](../../pricing/index.md) мы будем ограничивать частоту запросов.
 Queries и mutations в [GraphQL](GraphQL.md) API ограничиваются по complexity.
 
 | Plan     | Read endpoints | Write/Delete endpoints |
