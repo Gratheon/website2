@@ -17,12 +17,12 @@ Gratheon обучает и поддерживает модели машинно�
         <div class="research-asset-card__heading">
           <svg class="research-card-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
             <rect class="research-card-icon__plate" x="5" y="5" width="38" height="38" rx="12" />
-            <ellipse cx="24" cy="28" rx="10" ry="6.5" />
-            <path d="M15 25c2.5-2.5 6-3.5 9-2.5s6.5 0 9 2.5" />
-            <path d="M15 31c2.5 2.5 6 3.5 9 2.5s6.5 0 9-2.5" />
-            <ellipse cx="17" cy="24" rx="5" ry="3" />
-            <ellipse cx="31" cy="24" rx="5" ry="3" />
-            <path d="M20 28h8M20 31h8" />
+            <path d="M22.5 11.5 20 8.5M25.5 11.5 28 8.5" />
+            <circle class="research-card-icon__solid" cx="24" cy="14.5" r="3" />
+            <path d="M19.3 23C15 15.5 8.5 16 8.8 21c.3 4.6 6 6 10 4" />
+            <path d="M28.7 23C33 15.5 39.5 16 39.2 21c-.3 4.6-6 6-10 4" />
+            <ellipse cx="24" cy="29" rx="6" ry="10" />
+            <path d="M18.5 26h11M18 30.5h12M19.5 35h9" />
           </svg>
           <h3><a href="/ru/research/models/bee-detection/">Детекция пчёл</a></h3>
         </div>
@@ -32,12 +32,12 @@ Gratheon обучает и поддерживает модели машинно�
         <div class="research-asset-card__heading">
           <svg class="research-card-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
             <rect class="research-card-icon__plate" x="5" y="5" width="38" height="38" rx="12" />
-            <path d="M17 17h14l-1.5 3h-11L17 17Z" />
-            <path d="M18.5 17 19 14h10l.5 3M21 14v1.5M24 14v1.5M27 14v1.5" />
-            <ellipse cx="24" cy="30" rx="9" ry="6" />
-            <ellipse cx="17" cy="27" rx="4.5" ry="2.8" />
-            <ellipse cx="31" cy="27" rx="4.5" ry="2.8" />
-            <path d="M21 30h6" />
+            <path class="research-card-icon__solid" d="M19.5 12.5 18.5 8l3.3 2L24 7l2.2 3 3.3-2-1 4.5Z" />
+            <circle class="research-card-icon__solid" cx="24" cy="17.5" r="2.6" />
+            <path d="M19.6 24.5C16 18 10 18 10 22.3c0 4 5 5.2 9 3.7" />
+            <path d="M28.4 24.5C32 18 38 18 38 22.3c0 4-5 5.2-9 3.7" />
+            <path d="M24 21.5c4 0 5.6 3.2 5.2 7.2C28.8 33 26.5 37 24 40.5c-2.5-3.5-4.8-7.5-5.2-11.8-.4-4 1.2-7.2 5.2-7.2Z" />
+            <path d="M19 27h10M19.5 31.5h9M22 36h4" />
           </svg>
           <h3><a href="/ru/research/models/queen-bee-detection/">Детекция матки</a></h3>
         </div>
@@ -64,12 +64,11 @@ Gratheon обучает и поддерживает модели машинно�
         <div class="research-asset-card__heading">
           <svg class="research-card-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
             <rect class="research-card-icon__plate" x="5" y="5" width="38" height="38" rx="12" />
-            <ellipse cx="22" cy="28" rx="9" ry="6" />
-            <ellipse cx="15" cy="25" rx="4" ry="2.6" />
-            <ellipse cx="29" cy="25" rx="4" ry="2.6" />
-            <circle cx="30" cy="26" r="4.2" />
-            <path d="M28.5 24.5v3M31.5 24.5v3M30 27.5v2.5" />
-            <path d="M19 28h5" />
+            <path d="M21 12.5 18.5 9M27 12.5 29.5 9" />
+            <path class="research-card-icon__solid" d="M19.5 17a4.5 4.5 0 0 1 9 0Z" />
+            <ellipse cx="24" cy="27.5" rx="8" ry="10" />
+            <path d="M24 18v19" />
+            <path d="M17 22.5 12.5 20.5 11 17M16 28H9.5M17 32.5 12.5 34.5 11 38M31 22.5 35.5 20.5 37 17M32 28h6.5M31 32.5 35.5 34.5 37 38" />
           </svg>
           <h3><a href="/ru/research/models/varroa-on-bee-detection/">Детекция varroa-on-bee</a></h3>
         </div>
