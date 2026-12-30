@@ -2341,8 +2341,65 @@ html[data-theme='dark'] .founder-letter .future {
   max-width: 88ch;
 }
 
+.knowledge-content h2:where(:not(.product-page *, .research-page *)) {
+  margin: clamp(32px, 3vw, 44px) 0 12px;
+  padding-top: 0;
+  border-top: 0;
+  font-size: clamp(1.5rem, 2vw, 1.875rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.knowledge-content > h3 {
+  margin: 26px 0 8px;
+  font-size: clamp(1.2rem, 1.5vw, 1.4rem);
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.knowledge-content > :first-child {
+  margin-top: 0;
+}
+
+.knowledge-content > p:empty {
+  display: none;
+}
+
+.knowledge-content :is(h2, h3, h4)[id] {
+  scroll-margin-top: calc(var(--navbar-height, 60px) + 20px);
+}
+
 .knowledge-content table {
   font-size: 0.94rem;
+}
+
+.knowledge-content :where(table:not([class], [class*="table-wrap"] *)) {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 20px 0 24px;
+  overflow-x: auto;
+  border: 1px solid var(--knowledge-line);
+  border-radius: 8px;
+  border-collapse: separate;
+  border-spacing: 0;
+  line-height: 1.45;
+}
+
+.knowledge-content :where(table:not([class], [class*="table-wrap"] *) :is(th, td)) {
+  padding: 11px 16px;
+  border-bottom: 1px solid var(--knowledge-line);
+  text-align: start;
+  vertical-align: top;
+}
+
+.knowledge-content :where(table:not([class], [class*="table-wrap"] *) th) {
+  background: var(--knowledge-soft);
+  font-weight: 700;
+}
+
+.knowledge-content :where(table:not([class], [class*="table-wrap"] *) tbody tr:last-child td) {
+  border-bottom: 0;
 }
 
 /* Wide research tables: keep the Hacker projects comparison tables readable.
@@ -2606,6 +2663,13 @@ html[data-theme='dark'] .founder-letter .future {
   background: var(--knowledge-soft);
   color: var(--knowledge-ink);
   font-style: normal;
+}
+
+.knowledge-content .md-image figcaption {
+  margin-top: 10px;
+  color: var(--knowledge-muted);
+  font-size: 0.95rem;
+  line-height: 1.45;
 }
 
 .knowledge-content .md-image,
@@ -3792,6 +3856,47 @@ html[data-theme='dark'] .knowledge-content .research-source-card--primary {
   max-width: none;
 }
 
+.knowledge-content--feature-detail {
+  font-size: 1.2rem;
+  line-height: 1.55;
+}
+
+.knowledge-content--feature-detail > p:first-child {
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.knowledge-content--feature-detail :is(p, ul, ol) {
+  margin-block: 0 0.85em;
+}
+
+.knowledge-content--feature-detail li > :is(ul, ol) {
+  margin-block: 0.25em 0;
+}
+
+.knowledge-content--feature-detail li + li {
+  margin-top: 0.3em;
+}
+
+.knowledge-content--feature-detail .md-image {
+  margin-block: 24px;
+}
+
+.knowledge-content--feature-detail .md-image img {
+  height: auto;
+}
+
+@media (min-width: 1181px) {
+  .knowledge-page-products .knowledge-content-layout:has(.knowledge-content--feature-detail):has(.knowledge-onpage) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 260px;
+  }
+
+  .knowledge-page-products .knowledge-article:has(.knowledge-content--feature-detail) {
+    max-width: 880px;
+  }
+}
+
 /* WHY: /products/ landing hero and cards felt too airy in browser review. */
 .knowledge-page-products:not(:has(.knowledge-hero--text-only)) .knowledge-hero {
   margin-bottom: clamp(20px, 3vw, 44px);
@@ -4061,6 +4166,41 @@ html[data-theme='dark'] .knowledge-content .research-source-card--primary {
   width: auto;
   max-height: none;
   padding: 0;
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+
+.knowledge-onpage .toc-title {
+  margin: 0 0 10px;
+  color: var(--knowledge-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.knowledge-onpage :is(.toc-list, .toc-sublist) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.knowledge-onpage .toc-sublist {
+  padding-inline-start: 12px;
+}
+
+.knowledge-onpage .toc-item a {
+  display: block;
+  padding: 4px 0 4px 10px;
+  border-left: 2px solid transparent;
+  color: var(--knowledge-muted);
+  text-decoration: none;
+}
+
+.knowledge-onpage .toc-item a:is(:hover, :focus-visible, .is-active) {
+  border-left-color: var(--nav-active);
+  background: transparent;
+  color: var(--nav-active);
 }
 
 .knowledge-tags {
@@ -4094,6 +4234,10 @@ html[data-theme='dark'] .knowledge-content .product-card--accent {
     border-left: 0;
     border-top: 1px solid var(--knowledge-line);
     padding: 20px 0 0;
+  }
+
+  .knowledge-page-products .knowledge-content-layout:has(.knowledge-content--feature-detail) .knowledge-onpage {
+    display: none;
   }
 }
 

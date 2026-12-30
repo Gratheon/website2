@@ -542,6 +542,41 @@
         purposeHeading.remove();
       }
     }
+    document.querySelectorAll('.knowledge-content figure.md-image').forEach(function(figure) {
+      var image = figure.querySelector('img');
+      var text = image && image.alt.trim();
+      if (!text || figure.querySelector('figcaption') || figure.closest('.photo-grid, .product-page, .research-page, a')) return;
+      var caption = document.createElement('figcaption');
+      caption.textContent = text;
+      figure.appendChild(caption);
+    });
+
+    var tocEntries = Array.prototype.map.call(document.querySelectorAll('.knowledge-onpage .toc-item a[href^="#"]'), function(link) {
+      return { link: link, heading: document.getElementById(decodeURIComponent(link.hash.slice(1))) };
+    }).filter(function(entry) { return entry.heading; });
+    if (tocEntries.length) {
+      var tocFrame = 0;
+      var updateToc = function() {
+        tocFrame = 0;
+        var atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+        var current = atEnd ? tocEntries[tocEntries.length - 1] : tocEntries[0];
+        if (!atEnd) tocEntries.forEach(function(entry) {
+          if (entry.heading.getBoundingClientRect().top <= 120) current = entry;
+        });
+        tocEntries.forEach(function(entry) {
+          entry.link.classList.toggle('is-active', entry === current);
+          if (entry === current) entry.link.setAttribute('aria-current', 'location');
+          else entry.link.removeAttribute('aria-current');
+        });
+      };
+      var scheduleToc = function() {
+        if (!tocFrame) tocFrame = requestAnimationFrame(updateToc);
+      };
+      window.addEventListener('scroll', scheduleToc, { passive: true });
+      window.addEventListener('resize', scheduleToc);
+      updateToc();
+    }
+
     if (!productsMap) return;
 
     // Keep knowledge-map section labels navigable when the products map is rebuilt
