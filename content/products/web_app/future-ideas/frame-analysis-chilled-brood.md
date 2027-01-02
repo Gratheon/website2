@@ -12,4 +12,4 @@ some of the brood may be healthy
 
 may be the result of a beekeeper mismanagement + bad weather
 
-![](../../../../about/img/chilled-brood.png)
+![Close-up of brood comb showing uncapped cells with chilled brood and worker bees](../../../../about/img/chilled-brood.png)

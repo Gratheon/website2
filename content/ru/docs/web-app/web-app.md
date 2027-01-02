@@ -91,7 +91,7 @@ flowchart LR
 - gate-video-stream
 - models-gate-tracker
 
-![](docs/img/Screenshot%202024-04-08%20at%2012.29.45.png)
+![Список Docker-контейнеров микросервисов и баз данных Gratheon с назначенными портами](docs/img/Screenshot%202024-04-08%20at%2012.29.45.png)
 
 ## Функции
 

@@ -18,8 +18,8 @@
 | AMD | Спартанец 7 |          |
 |                      |                                                           |          |
 
-![](docs/img/NVIDIA-Jetson-Orin-Production-Modules--1536x888.jpg.webp)
-![](docs/img/Screenshot%202024-10-20%20at%2000.12.49.png)
+![Сравнительная таблица семейства NVIDIA Jetson Orin: характеристики Orin Nano, Orin NX и AGX Orin](docs/img/NVIDIA-Jetson-Orin-Production-Modules--1536x888.jpg.webp)
+![Слайд с характеристиками микроархитектур NVIDIA Hopper H100 и Blackwell B100](docs/img/Screenshot%202024-10-20%20at%2000.12.49.png)
 
-![](docs/img/Screenshot%202024-10-20%20at%2000.12.01.png)
+![Сравнительная таблица микроархитектур GPU NVIDIA с 1999 по 2020 год с указанием серий, техпроцесса и числа транзисторов](docs/img/Screenshot%202024-10-20%20at%2000.12.01.png)
 

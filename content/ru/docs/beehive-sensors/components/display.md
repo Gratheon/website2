@@ -6,9 +6,9 @@ hideNav: true
 https://www.aliexpress.com/item/1005006100081942.html
 https://github.com/blackhack/LCD_I2C
 
-![](docs/beehive-sensors/components/img/20250119_131627.webp)
+![Плата расширения ESP32, подключённая к дисплею LCD1602 с зелёной подсветкой и надписью Gratheon IoT Sensors](docs/beehive-sensors/components/img/20250119_131627.webp)
 
-![](docs/beehive-sensors/components/img/esp32_LCD_bb.webp)
+![Схема подключения платы ESP32 через GPIO 21 и GPIO 22 к I2C-дисплею LCD1602](docs/beehive-sensors/components/img/esp32_LCD_bb.webp)
 
 ```cpp
 #include <LCD_I2C.h>

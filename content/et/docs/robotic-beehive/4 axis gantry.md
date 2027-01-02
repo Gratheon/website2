@@ -4,19 +4,19 @@ title: "4 teljega portaal"
 
 See on ajurünnaku ideede loend, kuidas raame fotode tegemiseks liigutada, et kontrolle automatiseerida:
 
-![](docs/robotic-beehive/img/Screenshot%202023-11-15%20at%2022.04.35.png)
+![FUYU XYZ kuulkruviga lineaarportaal samm-mootorite ja mustade kaablikettidega](docs/robotic-beehive/img/Screenshot%202023-11-15%20at%2022.04.35.png)
 
 ## Riistvaralahendus
 
 Kopeerime Júlia Torras Amati lahendust biomeditsiinitehnika kraadide valdkonnas
 
-![](docs/robotic-beehive/img/Screenshot%202023-11-17%20at%2000.16.26.png)
+![Elektroonikaskeem, mis ühendab Grbl-iga arvuti, Arduino Nano, piirlülitid, Meanwell 24V toiteallika, kolm TB6600 draiverit ja neli Nema23 mootorit](docs/robotic-beehive/img/Screenshot%202023-11-17%20at%2000.16.26.png)
 
-![](docs/robotic-beehive/img/Screenshot%202023-11-17%20at%2000.01.03.png)
+![Plokkskeem, mis ühendab Grbl sülearvuti, Arduino Nano, TB6600 draiveri, Meanwell 24V toiteploki ja Fuyu XYZ portaali](docs/robotic-beehive/img/Screenshot%202023-11-17%20at%2000.01.03.png)
 
-![](docs/robotic-beehive/img/Screenshot%202023-11-17%20at%2000.20.08.png)
+![Portaali juhtimisahela plokkskeem Universal G-Code Senderist ja Grbl püsivarast samm-mootoriteni](docs/robotic-beehive/img/Screenshot%202023-11-17%20at%2000.20.08.png)
 
-![](docs/robotic-beehive/img/Screenshot%202023-11-16%20at%2023.55.38.png)
+![TB6600 ja DM542 samm-mootori draiverite võrdlustabel voolu, pinge, eraldusvõime ja hinnaga](docs/robotic-beehive/img/Screenshot%202023-11-16%20at%2023.55.38.png)
 
 
 - Suurus
@@ -56,8 +56,8 @@ Süsteemi jaoks sobiva draiveri valimisel tuleb seda teha vastavalt voolule, mis
 
 
 
-![](docs/robotic-beehive/img/Raspberry-Pi-Pinout-Random-Nerd-Tutorials.webp)
+![Raspberry Pi 4 Model B 40-kontaktilise GPIO viigustiku skeem](docs/robotic-beehive/img/Raspberry-Pi-Pinout-Random-Nerd-Tutorials.webp)
 
-![](docs/robotic-beehive/img/Screenshot%202023-12-29%20at%2016.59.55.png)
+![Pythoni skript RPi.GPIO teegiga samm-mootori juhtimiseks päri- ja vastupäeva suuna- ja impulsiviikude kaudu](docs/robotic-beehive/img/Screenshot%202023-12-29%20at%2016.59.55.png)
 
-![](docs/robotic-beehive/img/FE0B4TLKF6TQ13E.webp)
+![Ühendusskeem Raspberry Pi 3B GPIO-viikude, 24 VDC toiteallika, 3,3 V muunduri, TB6600 draiveri ja samm-mootori vahel](docs/robotic-beehive/img/FE0B4TLKF6TQ13E.webp)

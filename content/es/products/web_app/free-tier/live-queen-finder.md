@@ -11,7 +11,7 @@ Live Queen Finder ayuda a los apicultores a localizar reinas durante las inspecc
 
 Abre la aplicación de Gratheon, apunta la cámara a un cuadro y el detector dibuja un recuadro alrededor de detecciones similares a una reina mientras inspeccionas.
 
-![](/about/blog/img/live-queen-finder-mobile.jpg)
+![Vista móvil de Queen finder en Gratheon con imagen en vivo de un cuadro y un recuadro azul de detección queen 82%](/about/blog/img/live-queen-finder-mobile.jpg)
 
 ### 🎭 Historia de usuario
 
@@ -35,7 +35,7 @@ Abre la aplicación de Gratheon, apunta la cámara a un cuadro y el detector dib
 
 Enlace directo: [app.gratheon.com/warehouse/queens/detect](https://app.gratheon.com/warehouse/queens/detect)
 
-![](/about/blog/img/live-queen-finder-detection.png)
+![Interfaz web de Gratheon Queen finder con recuadro de detección azul al 85 % y resultados en vivo](/about/blog/img/live-queen-finder-detection.png)
 
 ### 🔧 Resumen técnico
 

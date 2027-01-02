@@ -33,7 +33,7 @@ Varroa mites are the biggest danger to colonies today
 - display mite infection % per frame and per hive in web-app
 - generate an alert beekeeper if its above some treshold after some period of time (blocked by another issue)
 
-![](../../../../about/img/varroa-1.png)
+![Macro view of a reddish-brown varroa mite on the thorax of a honeybee](../../../../about/img/varroa-1.png)
 
 ## Related possible detections
 
@@ -44,8 +44,8 @@ Varroa mites are the biggest danger to colonies today
 [https://github.com/Gratheon/image-splitter/assets/445122/c5b2954a-0239-4946-91e5-525f2c92ccff](https://github.com/Gratheon/image-splitter/assets/445122/c5b2954a-0239-4946-91e5-525f2c92ccff)
 
 
-![](../../../../about/img/varroa-2.png)
-![](../../../../about/img/varroa-3.png)
+![Bees with deformed wings on brood comb (left) and spotty uncapped brood cells (right)](../../../../about/img/varroa-2.png)
+![Chart comparing seasonal bee and varroa mite populations alongside a table of mite percentage treatment thresholds by colony phase](../../../../about/img/varroa-3.png)
 
 ## Solution
 

@@ -4,8 +4,8 @@
 
 [https://www.amazon.com/Varroa-Counting-Monitoring-Bee-8-Frame/dp/B08CY61FPP?th=1](https://www.amazon.com/Varroa-Counting-Monitoring-Bee-8-Frame/dp/B08CY61FPP?th=1)
 
-![](../../../../about/img/varroa-bottom.png)
+![Схема с подписями дна улья BeeSmart Ultimate IPM со встроенной сеткой из нержавеющей стали и выдвижным контрольным лотком](../../../../about/img/varroa-bottom.png)
 
-![](../../../../about/img/varroa-bottom-2.png)
+![Белая счётная доска с сеткой для мониторинга варроа с ульевым мусором и опавшими клещами](../../../../about/img/varroa-bottom-2.png)
 
-![](../../../../about/img/varroa-bottom-3.png)
+![Белая многоразовая доска с сеткой для подсчёта клещей варроа на деревянном настиле](../../../../about/img/varroa-bottom-3.png)

@@ -9,7 +9,7 @@ We want our devices as well as customer’s own hack-projects to be able to stre
 2. beekeepers can correlate data to get insights
 3. we can generate [Alerts](../../web_app/flexible-tier/alerts.md)
 
-![](../../../about/img/Screenshot%202024-05-25%20at%2020.03.49.png)
+![Line chart showing daily weight dynamics in kilograms for ten monitored bee colonies from June 4 to June 21, 2021](../../../about/img/Screenshot%202024-05-25%20at%2020.03.49.png)
 
 [Evaluation of the honey bee colonies weight gain during the intensive foraging period](../../../research/papers/Evaluation%20of%20the%20honey%20bee%20colonies%20weight%20gain%20during%20theintensive%20foraging%20period.md)
 

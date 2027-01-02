@@ -22,7 +22,7 @@ Dies setzt vieles voraus:
 - Erstellt oder öffnet einen Bienenstock seiner Wahl
     
 - Erstellt eine Bienenstock-Basissektion
-![](../../../about/img/Screenshot%202024-07-24%20at%2022.31.19.png)
+![Dropdown-Menü für Bienenstock-Sektionen mit hervorgehobener Option Add base und Tooltip Add gate](../../../about/img/Screenshot%202024-07-24%20at%2022.31.19.png)
 
     
 - Navigiert zu diesem Eingangsbereich
@@ -31,4 +31,4 @@ Dies setzt vieles voraus:
     
 - Klickt auf Stream starten, Video sollte zu streamen und aufzunehmen beginnen
     
-![](../../../about/img/Screenshot%202024-07-24%20at%2022.29.32.png)
+![Gratheon-Ansicht Beehive entrance camera mit Kameraauswahl, Start-stream-Schaltfläche, Aufnahmeliste und Videoplayer](../../../about/img/Screenshot%202024-07-24%20at%2022.29.32.png)

@@ -4,7 +4,7 @@ hideNav: true
 Датчик качества воздуха (TZT MQ135 MQ-135)
 https://www.aliexpress.com/item/1005005264725457.html?spm=a2g0o.order_list.order_list_main.95.768b1802ichOiR
 
-![](docs/img/Screenshot%202024-07-21%20at%2002.03.38.png)
+![Вид спереди и сзади модуля датчика качества воздуха MQ-135](docs/img/Screenshot%202024-07-21%20at%2002.03.38.png)
 
 Обзор продукта:
 

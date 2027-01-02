@@ -8,8 +8,8 @@ title: "🪝 Интеграция webhooks"
 
 Естественно, дизайн нужно переработать самостоятельно с помощью [Designer (UX / UI / Industrial)](https://www.notion.so/Designer-UX-UI-Industrial-454c89d18d7e4eeb822c54d9966bc169?pvs=21).
 
-![](/about/img/Screenshot%202024-06-20%20at%2013.58.03.png)
+![Форма создания нового вебхука в Pipedrive с полями события, прав, URL и авторизации](/about/img/Screenshot%202024-06-20%20at%2013.58.03.png)
 
-![](/about/img/Screenshot%202024-06-20%20at%2013.57.43.png)
+![Таблица управления вебхуками в Pipedrive со списком настроенных URL-адресов, событий и кнопками удаления](/about/img/Screenshot%202024-06-20%20at%2013.57.43.png)
 
-![](/about/img/Screenshot%202024-06-20%20at%2013.57.39.png)
+![Выделенный пункт меню Webhooks со значком вебхука](/about/img/Screenshot%202024-06-20%20at%2013.57.39.png)

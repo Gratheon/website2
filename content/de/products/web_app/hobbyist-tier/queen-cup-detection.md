@@ -13,4 +13,4 @@ Das Problem ist, dass es im Bienenkampf verschiedene Arten von Königinnenzellen
 Erstelle und trainiere entweder zwei verschiedene Modelle oder besser — ein Modell mit zwei Klassen.
 
 
-![](img/queen-cup.png)
+![Schema zur Unterscheidung von Nachschaffungszellen in der Wabenmitte und Schwarmzellen am unteren Rand, mit vergrößerter Weiselzelle](img/queen-cup.png)

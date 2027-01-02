@@ -19,8 +19,8 @@
 | AMD                  | Spartan 7                                                 |          |
 |                      |                                                           |          |
 
-![](/docs/img/NVIDIA-Jetson-Orin-Production-Modules--1536x888.jpg.webp)
-![](/docs/img/Screenshot%202024-10-20%20at%2000.12.49.png)
+![NVIDIA Jetson Orin family comparison chart: Orin Nano, Orin NX, and AGX Orin specs](/docs/img/NVIDIA-Jetson-Orin-Production-Modules--1536x888.jpg.webp)
+![Slide listing NVIDIA Hopper H100 and Blackwell B100 microarchitecture specifications](/docs/img/Screenshot%202024-10-20%20at%2000.12.49.png)
 
-![](/docs/img/Screenshot%202024-10-20%20at%2000.12.01.png)
+![Comparison table of NVIDIA GPU micro-architectures from 1999 to 2020 showing series, process node, and transistor counts](/docs/img/Screenshot%202024-10-20%20at%2000.12.01.png)
 

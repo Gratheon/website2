@@ -15,12 +15,12 @@ List of potential vendors for robot (parts)
 - FANUC
 - [UFactory](https://www.ufactory.cc/cost-effective-cobot-robots/) ~ 5300 EUR
 
-![](docs/robotic-beehive/img/Screenshot%202023-11-16%20at%2023.53.51.png)
+![Igus, Fuyu FSK40 ja Toseastars XYZ portaalsüsteemide võrdlustabel liikumisulatuse, mootorite, kandevõime ja hinna järgi](docs/robotic-beehive/img/Screenshot%202023-11-16%20at%2023.53.51.png)
 
-![](docs/robotic-beehive/img/1730367851883.jpg)
+![Kollane roomikutega autonoomne inspekteerimisrobot ExR-2 kaamera ja andurimooduliga messiboksis](docs/robotic-beehive/img/1730367851883.jpg)
 
-![](docs/robotic-beehive/img/1730367833273.jpg)
+![Mitmeliigendiline tööstuslik robotkäsi Hibot Float Arm näituseboksis](docs/robotic-beehive/img/1730367833273.jpg)
 
-![](docs/robotic-beehive/img/1730367850604.jpg)
+![Clearpath Robotics neljarattaline mobiilne platvorm Dobot Magician E6 robotkäega õues](docs/robotic-beehive/img/1730367850604.jpg)
 
-![](docs/robotic-beehive/img/1730367851650.jpg)
+![Rohelise-musta värvi Taurob roomik-inspektsioonirobot anduritorniga dokkimisjaama ees](docs/robotic-beehive/img/1730367851650.jpg)

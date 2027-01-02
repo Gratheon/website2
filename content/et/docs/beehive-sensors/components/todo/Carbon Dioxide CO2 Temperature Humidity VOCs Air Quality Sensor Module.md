@@ -4,7 +4,7 @@ title: "Süsinikdioksiid CO2 Temperatuuri niiskus VOCs Õhukvaliteedi anduri moo
 
 Süsinikdioksiid CO2 Temperatuuri niiskus VOCs Õhukvaliteedi anduri moodul (CS811 HDC1080)
 
-![](docs/img/Screenshot%202024-07-21%20at%2002.04.16.png)
+![Lilla CJMCU-8118 CO2, VOC, temperatuuri ja niiskuse andurimoodul 8-kontaktilise tihvtliistuga](docs/img/Screenshot%202024-07-21%20at%2002.04.16.png)
 **Toote kirjeldus**
 
 CJMCU-8118 on gaasianduri süsteem-kiibil (SSoC) + temperatuuri- ja niiskusandur, mis kasutab siseruumides lenduvate orgaaniliste ühendite tuvastamiseks väikese võimsusega sensortehnoloogiat (VOCs).

@@ -15,15 +15,15 @@ Idea is to show when specific flower within apiary vicinity is blooming.
 1. Import field information data from public governmental sources (likely needs to be done on continous basis and depends on a country) → will need separate features. Use PRIA for Estonia
     
 2. Allow editing of fields that grow around the apiary
-    ![](../../../../about/img/agriculture-13-00669-g010.webp)
+    ![Agricultural field map with selected crop polygon popup and Field info editing panel](../../../../about/img/agriculture-13-00669-g010.webp)
  
     
 3. Show what grows around the apiary
     
 
-![](../../../../about/img/agriculture-13-00669-g001.webp)
+![BeeWeather map of color-coded crop fields around an apiary with field details and a crop area pie chart](../../../../about/img/agriculture-13-00669-g001.webp)
 
 4. Depending on time of the year, highlight what is activewly blooming
 5. Allow to go forward-backward in time with a selector
 
-![](../../../../about/img/agriculture-13-00669-g007.webp)
+![BeeWeather flowering map showing blooming crop fields around an apiary, week selector slider, and crop area pie chart](../../../../about/img/agriculture-13-00669-g007.webp)

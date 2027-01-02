@@ -29,16 +29,16 @@ Some ideas
 
 More for [R**obotic Beehive**](https://www.notion.so/Robotic-Beehive-fd9559a2950b44bc8291972299ced18e?pvs=21)
 
-![](docs/img/pro-1.jpg)
+![Warm-toned slatted wooden panels arranged in alternating patterns as a classic enclosure design reference](docs/img/pro-1.jpg)
 
-![](docs/img/Color-Evolution_All-Species-2.jpg)
+![Wood weathering color chart from 0% to 100% for ash, pine, clear pine, spruce, and red oak](docs/img/Color-Evolution_All-Species-2.jpg)
 
 ## 3. Nature-inspired, sustainable
-![](docs/img/439319727_375865652105538_2137747319015441158_n.jpg)
+![Nature-inspired wooden rocking chair built from timber framing and stacked branches](docs/img/439319727_375865652105538_2137747319015441158_n.jpg)
 
 ## 4. Playful / Lego like
 
-![](docs/img/Screenshot%202024-07-19%20at%2002.05.58.png)
+![Colorful beehive built from LEGO bricks on a wooden stand outdoors](docs/img/Screenshot%202024-07-19%20at%2002.05.58.png)
 
 <iframe width="100%" height="400" src="https://www.youtube.com/embed/BFh3cO8KrgY" title="Real Beehive Built From LEGO!" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

@@ -22,7 +22,7 @@ title: "ML töötlemisseadmed"
 | AMD | Spartan 7 |          |
 |                      |                                                           |          |
 
-![](docs/img/NVIDIA-Jetson-Orin-Production-Modules--1536x888.jpg.webp)
-![](docs/img/Screenshot%202024-10-20%20at%2000.12.49.png)
+![NVIDIA Jetson Orini seeria võrdlustabel: Orin Nano, Orin NX ja AGX Orini näitajad](docs/img/NVIDIA-Jetson-Orin-Production-Modules--1536x888.jpg.webp)
+![Slaid NVIDIA Hopper H100 ja Blackwell B100 mikroarhitektuuride näitajatega](docs/img/Screenshot%202024-10-20%20at%2000.12.49.png)
 
-![](docs/img/Screenshot%202024-10-20%20at%2000.12.01.png)
+![NVIDIA GPU mikroarhitektuuride võrdlustabel aastatest 1999 kuni 2020 koos seeriate, tootmisprotsessi ja transistoride arvuga](docs/img/Screenshot%202024-10-20%20at%2000.12.01.png)

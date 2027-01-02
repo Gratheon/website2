@@ -2,4 +2,4 @@
 
 Пример программного обеспечения VarroDetector:
 
-![](../../../../products/robotic_beehive/ideas/img/Screenshot%202025-09-16%20at%2016.47.44.png)
+![Интерфейс программы VarroDetector с выделенными красными рамками клещами варроа на соре со дна улья](../../../../products/robotic_beehive/ideas/img/Screenshot%202025-09-16%20at%2016.47.44.png)

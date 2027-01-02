@@ -5,9 +5,9 @@ price: "2.64"
 https://www.aliexpress.com/item/1005006100081942.html
 https://github.com/blackhack/LCD_I2C
 
-![](docs/beehive-sensors/components/img/20250119_131627.webp)
+![ESP32 arendusplaat ühendatud rohelise taustvalgustusega LCD1602 ekraaniga, millel on tekst Gratheon IoT Sensors](docs/beehive-sensors/components/img/20250119_131627.webp)
 
-![](docs/beehive-sensors/components/img/esp32_LCD_bb.webp)
+![Ühendusskeem ESP32 plaadi ühendamiseks GPIO 21 ja GPIO 22 kaudu I2C LCD1602 ekraaniga](docs/beehive-sensors/components/img/esp32_LCD_bb.webp)
 
 
 ```

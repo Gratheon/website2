@@ -8,7 +8,7 @@ layout: products
 
 💡 Entrance Observer ist ein System aus Kameras und Hardwaregeräten, das das Flugloch eines Bienenstocks analysiert. Es zeichnet Videostreams auf, führt KI-Analysen aus und sendet Metriken sowie Videos zur Vorschau und für Warnungen an unsere [Web-App](/de/products/web_app/).
 
-![](/products/entrance_observer/img/Screenshot%202025-10-22%20at%2020.43.55.png)
+![Vorder- und Seitenansicht des Gratheon Entrance Observer v4.0 mit Kamera über dem Flugloch und Rechenbox am Boden](/products/entrance_observer/img/Screenshot%202025-10-22%20at%2020.43.55.png)
 
 Installieren und prüfen Sie unseren [Open-Source-Code für **entrance-observer**](https://github.com/Gratheon/entrance-observer/).
 
@@ -53,11 +53,11 @@ Von allen imkerlichen Problemen unterstützt dieses Produkt besonders bei:
 - Corporate-Hive-Sponsorship-Programme
 
 ### Versionsverlauf
-![](/about/img/436202645_10161734083722973_395574856169740131_n.jpg)
+![Entrance Observer Prototyp v4 an der Beutenfront: schwarzes Kameragehäuse nach unten auf ein weißes Anflugbrett gerichtet](/about/img/436202645_10161734083722973_395574856169740131_n.jpg)
 Prototyp v4 im Feldtest. Die Kamera hat ein Schutzgehäuse. Der Schutzkegel am Anflugbrett fehlt noch, da dafür künstliche Beleuchtung benötigt wird.
 
-![](/about/img/gatehousev3.jpg)
+![Entrance Observer Prototyp v3: Kamera und grünes Rechnergehäuse über einem weißen Schutzkegel am Anflugbrett](/about/img/gatehousev3.jpg)
 Prototyp v3. Ein Schutzkegel wurde ergänzt. Die Idee ist nun, CPU/GPU-Block getrennt im Beutendach zu platzieren, weniger Geräte am Flugloch zu haben, die Kamera in den Kegel zu integrieren und WLAN-Antenne sowie Stromversorgung weiter von den Bienen zu entfernen.
 
-![](/about/img/1000004899.jpg)
+![Entrance Observer Prototyp v1: Kamera mit Objektiv über grünem Jetson Orin Nano Gehäuse in schwarzem Rahmen](/about/img/1000004899.jpg)
 Prototyp v1. Kamera mittig auf einem Einbeinstativ, Jetson Orin Nano in der Mitte, Verkabelung und Antennen nach unten ausgerichtet.

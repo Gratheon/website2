@@ -6,7 +6,7 @@ hideNav: true
 ---
 https://www.aliexpress.com/item/1005006827930173.html
 [https://www.amazon.de/-/en/gp/product/B079FQNJJH/](https://www.amazon.de/-/en/gp/product/B079FQNJJH/)
-![](docs/img/612ornIvHHL._SL1000_.jpg)
+![Bar-type aluminum load cell with leads next to a green HX711 amplifier board and pin headers](docs/img/612ornIvHHL._SL1000_.jpg)
 ### Wiring
 
 #### Single Load Cell Setup
@@ -204,7 +204,7 @@ GND → All HX711 GND pins
 
 
 
-![](docs/img/HX711.png)
+![Bar-type aluminum load cell wired to an HX711 amplifier module and Arduino Pro Mini on a breadboard](docs/img/HX711.png)
 
 
 ## Features

@@ -30,7 +30,7 @@ flowchart LR
 
 
 Kaamera kaitsekate
-![](docs/entrance-observer/img/Screenshot%202025-09-13%20at%2012.30.27.png)
+![Punase kaamera kaitsekatte 3D-CAD mudel millimeetriruudustikuga töölaual](docs/entrance-observer/img/Screenshot%202025-09-13%20at%2012.30.27.png)
 
 ## Töötlemisarhitektuuri valimine
 

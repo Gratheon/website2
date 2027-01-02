@@ -80,7 +80,7 @@ Función de cumplimiento regulatorio requerida para distribución en Google Play
 - Haz clic en “Eliminar cuenta”.
 - Confirma que el borrado no es reversible.
 
-![](/about/img/Screenshot%202024-06-02%20at%2014.13.40.png)
+![Panel Danger Zone con el botón Delete Account y aviso de acción irreversible](/about/img/Screenshot%202024-06-02%20at%2014.13.40.png)
 
 ---
 **Última actualización**: 18 de noviembre de 2025

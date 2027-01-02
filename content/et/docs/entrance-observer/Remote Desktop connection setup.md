@@ -147,4 +147,4 @@ kus `192.168.1.223` on jetsoni IP
     
 - avage brauseri link, mida see soovitab
 
-![](docs/img/Screenshot%202024-06-20%20at%2019.13.32.png)
+![Jetson Ubuntu töölaud brauseri VNC-s video üleslaadimise logide ja taru lennuava eelvaatega](docs/img/Screenshot%202024-06-20%20at%2019.13.32.png)

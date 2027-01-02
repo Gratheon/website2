@@ -4,8 +4,8 @@ The idea here is to have hive bottom painted white and have it extracted into th
 
 [https://www.amazon.com/Varroa-Counting-Monitoring-Bee-8-Frame/dp/B08CY61FPP?th=1](https://www.amazon.com/Varroa-Counting-Monitoring-Bee-8-Frame/dp/B08CY61FPP?th=1)
 
-![](../../../about/img/varroa-bottom.png)
+![Labeled diagram of the BeeSmart Ultimate IPM bottom board with embedded stainless steel mesh and slide-out inspection board](../../../about/img/varroa-bottom.png)
 
-![](../../../about/img/varroa-bottom-2.png)
+![Gridded white varroa monitoring board with hive debris and fallen mites](../../../about/img/varroa-bottom-2.png)
 
-![](../../../about/img/varroa-bottom-3.png)
+![White gridded reusable Varroa mite count board resting on wooden decking](../../../about/img/varroa-bottom-3.png)

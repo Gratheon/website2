@@ -16,10 +16,10 @@ layout: products
 
 - La aplicación actualiza la vista de la cara del cuadro y muestra la cantidad de abejas detectadas, por ejemplo `Abejas obreras (120)`.
 
-  ![](/products/web_app/hobbyist-tier/img/screenshot-2024-07-10-at-21-04-24.png)
+  ![Vista de la cara del cuadro en Gratheon con abejas sobre panal de cría y filtros de detección para abejas, ácaros y celdas](/products/web_app/hobbyist-tier/img/screenshot-2024-07-10-at-21-04-24.png)
 
 - La aplicación actualiza la vista de la colmena y muestra el recuento total de abejas.
 
-  ![](/products/web_app/hobbyist-tier/img/screenshot-2024-07-10-at-21-02-31.png)
+  ![Vista de colmena en Gratheon con icono de colmena apilada y conteo total de 8743 abejas](/products/web_app/hobbyist-tier/img/screenshot-2024-07-10-at-21-02-31.png)
 
 - La aplicación actualiza la lista de apiarios y muestra el recuento total de abejas por colmena.

@@ -8,6 +8,6 @@ And this would also mean that we need to have vision/cameras pointing not only t
 
 We also need a remote control of this robot to give commands where to drive.
 
-![](../../../about/img/1699263962062.jpg)
+![Milrem Robotics THeMIS tracked unmanned ground vehicle on display at an exhibition](../../../about/img/1699263962062.jpg)
 
-![](../../../about/img/1699265286667.jpg)
+![Two quadruped robots on display at a Boston Dynamics AI Institute booth](../../../about/img/1699265286667.jpg)

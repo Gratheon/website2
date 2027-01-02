@@ -6,7 +6,7 @@ ESP32 Arendusplaat WiFi+Bluetoothi moodul Ülimadala energiatarbega kahetuumalin
 
 https://www.aliexpress.com/item/1005006422498371.html?spm=a2g0o.order_list.order_list_main.65.768b1802ichOiR
 
-![](docs/img/Screenshot%202024-07-21%20at%2001.43.48.png)
+![30-kontaktiline ESP32 USB Type-C arendusplaat CH340C kiibiga kruviklemmidega adapterplaadi kõrval](docs/img/Screenshot%202024-07-21%20at%2001.43.48.png)
 
 ESP32 Breakout Board GPIO 1 kuni 2 + ESP32 CP2102 NodeMCU-32S Lua 30 Pin GPIO WiFi+Bluetoothiga ühilduv arendusplaat
 

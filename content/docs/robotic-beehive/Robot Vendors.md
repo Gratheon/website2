@@ -15,12 +15,12 @@ List of potential vendors for robot (parts)
 - FANUC
 - [UFactory](https://www.ufactory.cc/cost-effective-cobot-robots/) ~ 5300 EUR
 
-![](docs/robotic-beehive/img/Screenshot%202023-11-16%20at%2023.53.51.png)
+![Comparison table of Igus, Fuyu FSK40, and Toseastars XYZ gantry systems by travel, motors, payload, and price](docs/robotic-beehive/img/Screenshot%202023-11-16%20at%2023.53.51.png)
 
-![](docs/robotic-beehive/img/1730367851883.jpg)
+![Yellow ExR-2 tracked autonomous inspection robot with mounted camera and sensor unit at a trade show booth](docs/robotic-beehive/img/1730367851883.jpg)
 
-![](docs/robotic-beehive/img/1730367833273.jpg)
+![Hibot Float Arm multi-jointed articulated robotic inspection arm on display at an exhibition](docs/robotic-beehive/img/1730367833273.jpg)
 
-![](docs/robotic-beehive/img/1730367850604.jpg)
+![Clearpath Robotics four-wheeled mobile platform carrying a Dobot Magician E6 robotic arm outdoors](docs/robotic-beehive/img/1730367850604.jpg)
 
-![](docs/robotic-beehive/img/1730367851650.jpg)
+![Green-and-black Taurob tracked inspection robot with sensor turret in front of a docking station](docs/robotic-beehive/img/1730367851650.jpg)

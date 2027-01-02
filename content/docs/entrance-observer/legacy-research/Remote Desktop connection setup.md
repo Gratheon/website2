@@ -148,4 +148,4 @@ where `192.168.1.223` is the IP of the jetson
     
 - open browser link that it suggests
 
-![](/docs/img/Screenshot%202024-06-20%20at%2019.13.32.png)
+![Jetson Ubuntu desktop in browser VNC showing video upload logs and live hive entrance preview](/docs/img/Screenshot%202024-06-20%20at%2019.13.32.png)

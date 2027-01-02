@@ -23,7 +23,7 @@ This has separate task for [Automatic sugar syrup feeder](../../robotic_beehive/
     
 - App displays `last feeding time` in Apiary list view (new column needed)
     
-    ![](../../../about/img/Screenshot%202024-07-19%20at%2001.06.39.png)
+    ![Apiary hive list table showing name, bee count, colony status, last treatment, and last inspection](../../../about/img/Screenshot%202024-07-19%20at%2001.06.39.png)
     
 - I get a reminder [Alerts](../flexible-tier/alerts.md) if I added less than 10L of sugar syrup in september and 5 days have passed since last feeding (to remind to feed fully)
     

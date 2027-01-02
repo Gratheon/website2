@@ -26,22 +26,22 @@ Miinused
 <object data="/assets/img/docs/robotic-beehive/img/a2aaef96.pdf" type="application/pdf" width="100%" height="800"></object>
 
 <iframe width="708" height="399" src="https://www.youtube.com/embed/8gxms9ys1wY" title="AMC4030 Controler card wiring operation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-![](docs/robotic-beehive/img/20240531_094816.jpg)
+![FUYU kuulkruviga lineaarportaali teljed ja samm-mootor paigaldatuna kollase puidust tarukorpuse ümber](docs/robotic-beehive/img/20240531_094816.jpg)
 
-![](docs/robotic-beehive/img/20240531_094751.jpg)
+![Külgvaade kokkupandud FUYU kuulkruviga lineaarsele portaalraamile puidust tarukasti kõrval](docs/robotic-beehive/img/20240531_094751.jpg)
 
-![](docs/robotic-beehive/img/1000004374.jpg)
+![FUYU kasutusjuhendi ühendusskeem kolmefaasilistele samm-mootori draiveritele koos impulsi-, suuna-, lubamis-, mootori- ja toiteühendustega](docs/robotic-beehive/img/1000004374.jpg)
 
-![](docs/robotic-beehive/img/1000004373.jpg)
+![FUYU kasutusjuhendi üldine kaabeldusskeem kahefaasilistele samm-mootori draiveritele ja mootoritele](docs/robotic-beehive/img/1000004373.jpg)
 
-![](docs/robotic-beehive/img/20240531_094916.jpg)
+![Kahe haaraga hammasratastega metallist haarats paigaldatuna FUYU kuulkruviga lineaarportaali kelgule](docs/robotic-beehive/img/20240531_094916.jpg)
 
-![](docs/robotic-beehive/img/20240531_094912.jpg)
+![Pealtvaade FUYU lineaarse portaali risttalast ja kahesõrmelisest haaratsist puidust tarukasti ees](docs/robotic-beehive/img/20240531_094912.jpg)
 
-![](docs/robotic-beehive/img/20240531_094856.jpg)
+![Kuulkruviga ühendatud FUYU samm-mootor koos juhtmete värvikoodide sildiga A+, A-, B+ ja B-](docs/robotic-beehive/img/20240531_094856.jpg)
 
-![](docs/robotic-beehive/img/20240531_094845.jpg)
+![Lähivaade FUYU kuulkruviga lineaarportaalist, millel on võlliühendus, kelk ja lineaarjuhik](docs/robotic-beehive/img/20240531_094845.jpg)
 
-![](docs/robotic-beehive/img/20240531_094836.jpg)
+![Pealtvaade kuulkruviga portaali kelgust koos paigaldatud haaratsi ja servojuhtmega](docs/robotic-beehive/img/20240531_094836.jpg)
 
-![](docs/robotic-beehive/img/20240531_094821.jpg)
+![Kuulkruviga lineaarse täituri siinile kinnitatud FUYU samm-mootor koos neljajuhtmelise pistikuga](docs/robotic-beehive/img/20240531_094821.jpg)

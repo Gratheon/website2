@@ -12,7 +12,7 @@ See [https://github.com/Gratheon/models-beepose](https://github.com/Gratheon/mod
 
 Here is an example from [DeepBees – Building and Scaling Convolutional Neuronal Nets For Fast and Large-scale Visual Monitoring of Bee Hives](../../../research/papers/⭐️%20DeepBees%20–%20Building%20and%20Scaling%20Convolutional%20Neuronal%20Nets%20For%20Fast%20and%20Large-scale%20Visual%20Monitoring%20of%20Bee%20Hives.md) work. We want something similar - detecting legs, wings, how bees are moving.
 
-![](../img/Screenshot%202023-10-25%20at%2001.07.06.png)
+![DeepBees computer vision output showing bounding boxes, pose skeletons, and pollen classification scores on four honeybees](../img/Screenshot%202023-10-25%20at%2001.07.06.png)
 
 
 [**LabelBee: a web platform for large-scale semi-automated analysis of honeybee behavior from video**](../../../research/papers/⭐️%20LabelBee%20a%20web%20platform%20for%20large-scale%20semi-automated%20analysis%20of%20honeybee%20behavior%20from%20video.md) :

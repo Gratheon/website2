@@ -15,12 +15,12 @@ L’orientation matérielle est suivie dans la [documentation d’ingénierie de
 `status`: [TRL 2](https://www.nasa.gov/directorates/somd/space-communications-navigation-program/technology-readiness-levels/)
 
 <div style={{width:300}}>
-![](/products/robotic_beehive/img/Screenshot%202025-02-25%20at%2011.25.06.png)
+![Schéma d'une ruche robotisée dotée de deux rails de levage verticaux jaunes saisissant la hausse supérieure](/products/robotic_beehive/img/Screenshot%202025-02-25%20at%2011.25.06.png)
 </div>
 
 ## Vue d’ensemble
 
-![](/products/robotic_beehive/img/Screenshot%202025-02-25%20at%2021.42.01.png)
+![Modèle 3D conceptuel d'un châssis de ruche robotisée avec vis de levage verticales autour d'un corps de ruche](/products/robotic_beehive/img/Screenshot%202025-02-25%20at%2021.42.01.png)
 
 ### Problèmes ciblés
 Parmi les problèmes apicoles, ce produit aide particulièrement à traiter :
@@ -40,7 +40,7 @@ Une plateforme d’inspection robotisée coûtera plus de 2000 EUR. Sa valeur pr
 - les apiculteurs urbains ;
 - les programmes de parrainage de ruches d’entreprise.
 
-![](/about/img/president.png)
+![Le président Alar Karis tenant un cadre de ruche et une brosse à abeilles à côté d'un apiculteur devant le palais de Kadriorg](/about/img/president.png)
 
 Le président Alar Karis récoltant le miel des ruches du palais de Kadriorg. ([Photo : Office of the President](https://news.err.ee/1609070024/gallery-president-alar-karis-harvesting-honey-in-front-of-kadriorg-palace#lg=1&slide=1)) Un exemple de valeur de marque complémentaire potentielle.
 

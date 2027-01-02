@@ -18,12 +18,12 @@ status: complete
     - rain percentage
 - If there is a storm or heatwave reported by weather forecast, then user receives an alert (SMS or other configured channels)
 
-![](../../hobbyist-tier/img/screenshot-2024-12-02-at-03-34-33.png)
+![Gratheon Insights weather dashboard showing 30-day charts for solar radiation, wind gusts, rain, snowfall, pressure, pollution, and pollen](../../hobbyist-tier/img/screenshot-2024-12-02-at-03-34-33.png)
 ## User story
 
 - I created an apiary and set its location (X,Y) - its available in swarm-api service and its DB
 
-![](../../hobbyist-tier/img/screenshot-2024-06-20-at-14-25-52.png)
+![Database table view of swarm-api apiaries showing latitude and longitude coordinate columns](../../hobbyist-tier/img/screenshot-2024-06-20-at-14-25-52.png)
     
 - Now every day, we should evaluate a risk of storms and hurricanes that can damage hives
 - Need to find some existing public source of data for weather info

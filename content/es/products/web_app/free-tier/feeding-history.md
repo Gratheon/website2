@@ -19,7 +19,7 @@ Esta función está relacionada con el [diario de tratamientos contra varroa](/p
 - Más tarde añado dos tandas adicionales de `5 L`.
 - La aplicación muestra la `última alimentación` en la vista de lista del apiario para que pueda detectar colonias que necesitan seguimiento.
 
-![](/about/img/Screenshot%202024-07-19%20at%2001.06.39.png)
+![Tabla de colmenas del apiario con nombre, conteo de abejas, estado, último tratamiento y última inspección](/about/img/Screenshot%202024-07-19%20at%2001.06.39.png)
 
 - Puedo recibir una [alerta](../flexible-tier/alerts.md) si añadí menos de 10 L de jarabe en septiembre y han pasado 5 días desde la última alimentación.
 

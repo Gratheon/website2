@@ -15,13 +15,13 @@ sidebar_position: 5
 `status`: [TRL 2](https://www.nasa.gov/directorates/somd/space-communications-navigation-program/technology-readiness-levels/)
 
 <div style={{width:300}}>
-![](img/Screenshot%202025-02-25%20at%2011.25.06.png)
+![Схематическое изображение роботизированного улья с двумя жёлтыми вертикальными подъёмными направляющими у верхнего корпуса](img/Screenshot%202025-02-25%20at%2011.25.06.png)
 </div>
 
 
 ## Обзор
 
-![](img/Screenshot%202025-02-25%20at%2021.42.01.png)
+![3D-концепт каркаса роботизированного улья с вертикальными подъёмными винтами вокруг корпуса](img/Screenshot%202025-02-25%20at%2021.42.01.png)
 
 
 ### Фокус на проблеме

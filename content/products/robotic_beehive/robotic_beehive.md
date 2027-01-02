@@ -131,7 +131,7 @@ A robotic inspection platform will cost (>2000 EUR) and its main value is in dig
 
 <div class="knowledge-product-split__media">
 
-![](../../about/img/president.png)
+![President Alar Karis holding a comb frame and bee brush beside a beekeeper outside Kadriorg Palace](../../about/img/president.png)
 
 President Alar Karis harvesting honey from the Kadriorg Palace beehives. (<a href="https://news.err.ee/1609070024/gallery-president-alar-karis-harvesting-honey-in-front-of-kadriorg-palace#lg=1&amp;slide=1">Photo: Office of the President</a>) An example of a complementary brand partnership.
 

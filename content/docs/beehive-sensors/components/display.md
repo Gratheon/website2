@@ -6,9 +6,9 @@ hideNav: true
 https://www.aliexpress.com/item/1005006100081942.html
 https://github.com/blackhack/LCD_I2C
 
-![](docs/beehive-sensors/components/img/20250119_131627.webp)
+![ESP32 breakout board wired to a green backlit LCD1602 display showing Gratheon IoT Sensors](docs/beehive-sensors/components/img/20250119_131627.webp)
 
-![](docs/beehive-sensors/components/img/esp32_LCD_bb.webp)
+![Wiring diagram connecting an ESP32 board via GPIO 21 and GPIO 22 to an I2C LCD1602 display](docs/beehive-sensors/components/img/esp32_LCD_bb.webp)
 
 
 ```

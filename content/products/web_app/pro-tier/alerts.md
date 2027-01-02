@@ -34,7 +34,7 @@ We want to notify beekeeper in various cases/features. For that we need a generi
     - Alert is generated
         
     - alert is shown in the header
-        ![](../../../about/img/Screenshot%202024-06-20%20at%2014.40.44.png)
+        ![Notification bell icon with a red unread indicator dot next to the user avatar in the app header](../../../about/img/Screenshot%202024-06-20%20at%2014.40.44.png)
         
     - On click, alert popup appears
         

@@ -1,18 +1,18 @@
 Это список идей, выработанных методом мозгового штурма, о том, как перемещать кадры при съемке фотографий и автоматизировать проверки:
 
-![](docs/robotic-beehive/img/Screenshot%202023-11-15%20at%2022.04.35.png)
+![Трёхосевой линейный портал FUYU XYZ с шарико-винтовыми передачами, шаговыми двигателями и чёрными кабель-каналами](docs/robotic-beehive/img/Screenshot%202023-11-15%20at%2022.04.35.png)
 
 ## Аппаратное решение
 
 Копируем решение Юлии Торрас Амат в области биомедицинской инженерии.
 
-![](docs/robotic-beehive/img/Screenshot%202023-11-17%20at%2000.16.26.png)
+![Электронная схема подключения ПК с прошивкой Grbl, Arduino Nano, концевых выключателей, блока питания Meanwell 24V, трёх драйверов TB6600 и четырёх двигателей Nema23](docs/robotic-beehive/img/Screenshot%202023-11-17%20at%2000.16.26.png)
 
-![](docs/robotic-beehive/img/Screenshot%202023-11-17%20at%2000.01.03.png)
+![Блок-схема подключения ноутбука с Grbl, Arduino Nano, драйвера TB6600, блока питания Meanwell 24V и линейного портала Fuyu XYZ](docs/robotic-beehive/img/Screenshot%202023-11-17%20at%2000.01.03.png)
 
-![](docs/robotic-beehive/img/Screenshot%202023-11-17%20at%2000.20.08.png)
+![Блок-схема управления порталом от Universal G-Code Sender и прошивки Grbl к шаговым двигателям](docs/robotic-beehive/img/Screenshot%202023-11-17%20at%2000.20.08.png)
 
-![](docs/robotic-beehive/img/Screenshot%202023-11-16%20at%2023.55.38.png)
+![Сравнительная таблица драйверов шаговых двигателей TB6600 и DM542 с током, напряжением, разрешением и ценой](docs/robotic-beehive/img/Screenshot%202023-11-16%20at%2023.55.38.png)
 
 
 - Размер
@@ -52,8 +52,8 @@
 
 
 
-![](docs/robotic-beehive/img/Raspberry-Pi-Pinout-Random-Nerd-Tutorials.webp)
+![Схема распиновки 40-контактного разъёма GPIO платы Raspberry Pi 4 Model B](docs/robotic-beehive/img/Raspberry-Pi-Pinout-Random-Nerd-Tutorials.webp)
 
-![](docs/robotic-beehive/img/Screenshot%202023-12-29%20at%2016.59.55.png)
+![Скрипт на Python с библиотекой RPi.GPIO для вращения шагового двигателя по и против часовой стрелки через пины направления и импульсов](docs/robotic-beehive/img/Screenshot%202023-12-29%20at%2016.59.55.png)
 
-![](docs/robotic-beehive/img/FE0B4TLKF6TQ13E.webp)
+![Принципиальная схема подключения Raspberry Pi 3B, блока питания 24 В, преобразователя 3,3 В, драйвера TB6600 и шагового двигателя](docs/robotic-beehive/img/FE0B4TLKF6TQ13E.webp)

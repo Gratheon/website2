@@ -17,4 +17,4 @@ Another issue is that when colony becomes powerful and we do not do [Create colo
 - warn beekeeper if his drone cell ratio is too high - [Alerts](../flexible-tier/alerts.md)
 
 
-![](../../../../about/img/GNy4HtBWoAABRt6.jpg)
+![Beehive frame with honeybees, raised capped drone brood cells on the left, and worker brood in the center](../../../../about/img/GNy4HtBWoAABRt6.jpg)

@@ -11,7 +11,7 @@ layout: products
 `status`: [TRL 4](https://www.nasa.gov/directorates/somd/space-communications-navigation-program/technology-readiness-levels/) (прототип)
 
 
-![](img/Screenshot%202025-10-22%20at%2021.48.15.png)
+![Схема Gratheon Hive Sensors v2.0 сверху и сбоку с датчиками веса, ESP32, аккумуляторами 18650 и внутренними датчиками](img/Screenshot%202025-10-22%20at%2021.48.15.png)
 
 ## Обзор
 

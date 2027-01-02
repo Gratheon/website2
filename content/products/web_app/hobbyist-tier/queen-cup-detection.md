@@ -13,4 +13,4 @@ The problem is that in beekeeping, there are different types of queen cups. We n
 Create and train either two different models, or, better - one model with two classes.
 
 
-![](img/queen-cup.png)
+![Diagram distinguishing supersedure cells in mid-comb from swarm cells along the bottom edge, with a magnified queen cell](img/queen-cup.png)

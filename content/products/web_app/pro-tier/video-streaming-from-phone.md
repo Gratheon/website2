@@ -22,7 +22,7 @@ This assumes lots of things
 - Creates or opens a hive of his choice
     
 - Creates a hive base section
-![](../../../about/img/Screenshot%202024-07-24%20at%2022.31.19.png)
+![Hive section dropdown menu with Add base highlighted and an Add gate tooltip](../../../about/img/Screenshot%202024-07-24%20at%2022.31.19.png)
 
     
 - Navigates to this entrance section
@@ -31,4 +31,4 @@ This assumes lots of things
     
 - Clicks start stream, video should start be streaming and recording
     
-![](../../../about/img/Screenshot%202024-07-24%20at%2022.29.32.png)
+![Gratheon Beehive entrance camera page with camera selector, Start stream button, playback list, and video player](../../../about/img/Screenshot%202024-07-24%20at%2022.29.32.png)

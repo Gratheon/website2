@@ -13,4 +13,4 @@ Calendar view (of events, treatments, alerts)
     - if after 21 days queen is not mated - she won’t be able to lay eggs
 - From queen egg to first worker bee hatching = 46 days. So ~20 july is the latest time to have queen change (to reach september)
 
-![](../../../../about/img/graph.png)
+![Annual stacked area chart of worker bee age distribution and brood cells across spring turnover, main honey flow, and fall turnover](../../../../about/img/graph.png)

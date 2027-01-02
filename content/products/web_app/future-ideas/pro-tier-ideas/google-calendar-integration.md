@@ -16,23 +16,23 @@ To help beekeepers do [Varroa Treatment diary](../../free-tier/varroa-treatment-
 - If I authorized google calendar access, I get redirected back to same page, now instead of `Connect` button, I should see `Disconnect`
     - if I press `Disconnect`, we should cleanup stored tokens
 
-![](../../../../about/img/Screenshot%202024-06-20%20at%2014.00.19.png)
+![Highlighted Calendar sync menu item with a calendar icon](../../../../about/img/Screenshot%202024-06-20%20at%2014.00.19.png)
 
 
 example of the menu in Pipedrive app
 
-![](../../../../about/img/Screenshot%202024-06-20%20at%2014.00.27.png)
+![Calendar sync prompt in Pipedrive with an Add new account button](../../../../about/img/Screenshot%202024-06-20%20at%2014.00.27.png)
 
 an example of UI for Calendar sync in Pipedrive
 
-![](../../../../about/img/Screenshot%202024-06-20%20at%2014.02.48.png)
+![Connect your account modal dialog with email address field and Continue button](../../../../about/img/Screenshot%202024-06-20%20at%2014.02.48.png)
 
 
 An example dialog to enter custom email for calendar sync
 
 - Once we get tokes and access, we should select which `calendar` we use for our events in case user has multiple calendars, for example in google calendar I mean these below →
 
-![](../../../../about/img/Screenshot%202024-06-20%20at%2014.05.22.png)
+![Google Calendar sidebar showing a monthly calendar and a selectable list of user calendars](../../../../about/img/Screenshot%202024-06-20%20at%2014.05.22.png)
 
 ## User story: event sync
 

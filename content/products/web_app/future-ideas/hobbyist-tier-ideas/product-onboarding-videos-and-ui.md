@@ -23,6 +23,6 @@ Created → [Product onboarding guide](https://www.notion.so/Product-onboarding-
     
     Example of design how videos can be embedded (in Pipedrive)
     
-    ![](../../../../about/img/Screenshot%202024-07-08%20at%2020.28.23.png)
+    ![Embedded tutorial video thumbnail over a template gallery with a green play button and 00:39 badge](../../../../about/img/Screenshot%202024-07-08%20at%2020.28.23.png)
 
-![](../../../../about/img/Screenshot%202024-07-08%20at%2020.30.07.png)
+![Pipedrive onboarding carousel showing a mock interface preview with a Watch video button below](../../../../about/img/Screenshot%202024-07-08%20at%2020.30.07.png)

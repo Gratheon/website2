@@ -13,4 +13,4 @@ We want AI to give assistance to a beekeeper based on overall status of the beeh
 - Produce a recommendation
 - Show in web-app
 
-![](../../../about/img/Screenshot%202023-10-20%20at%2020.25.45.png)
+![ChatGPT conversation generating ten beekeeping recommendations from hive inspection data](../../../about/img/Screenshot%202023-10-20%20at%2020.25.45.png)

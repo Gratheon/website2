@@ -6,7 +6,7 @@ hideNav: true
 ---
 https://www.aliexpress.com/item/1005006827930173.html
 [https://www.amazon.de/-/en/gp/product/B079FQNJJH/](https://www.amazon.de/-/en/gp/product/B079FQNJJH/)
-![](docs/img/612ornIvHHL._SL1000_.jpg)
+![Балочный алюминиевый тензодатчик с проводами рядом с зелёной платой усилителя HX711 и штыревыми разъёмами](docs/img/612ornIvHHL._SL1000_.jpg)
 ### Подключение
 
 #### Подключение одного тензодатчика
@@ -204,7 +204,7 @@ GND → All HX711 GND pins
 
 
 
-![](docs/img/HX711.png)
+![Алюминиевый балочный тензодатчик, подключённый к модулю HX711 и Arduino Pro Mini на макетной плате](docs/img/HX711.png)
 
 
 ## Возможности

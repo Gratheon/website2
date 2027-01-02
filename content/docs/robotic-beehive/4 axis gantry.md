@@ -1,18 +1,18 @@
 This is a list of brainstormed ideas on how to move frames to take photos to automate inspections:
 
-![](docs/robotic-beehive/img/Screenshot%202023-11-15%20at%2022.04.35.png)
+![FUYU XYZ ball-screw linear gantry with stepper motors and black cable drag chains](docs/robotic-beehive/img/Screenshot%202023-11-15%20at%2022.04.35.png)
 
 ## Hardware solution
 
 We’re copy-pasting a solution by Júlia Torras Amat in the area of Biomedical Engineering Degree
 
-![](docs/robotic-beehive/img/Screenshot%202023-11-17%20at%2000.16.26.png)
+![Electronics schematic connecting a PC running Grbl, Arduino Nano, limit switches, Meanwell 24V supply, three TB6600 drivers, and four Nema23 motors](docs/robotic-beehive/img/Screenshot%202023-11-17%20at%2000.16.26.png)
 
-![](docs/robotic-beehive/img/Screenshot%202023-11-17%20at%2000.01.03.png)
+![Block diagram connecting Grbl laptop, Arduino Nano, TB6600 driver, Meanwell 24V supply, and Fuyu XYZ stage](docs/robotic-beehive/img/Screenshot%202023-11-17%20at%2000.01.03.png)
 
-![](docs/robotic-beehive/img/Screenshot%202023-11-17%20at%2000.20.08.png)
+![Block diagram of gantry control chain from Universal G-Code Sender and Grbl firmware to stepper motors](docs/robotic-beehive/img/Screenshot%202023-11-17%20at%2000.20.08.png)
 
-![](docs/robotic-beehive/img/Screenshot%202023-11-16%20at%2023.55.38.png)
+![Comparison table of TB6600 and DM542 stepper motor drivers showing current, voltage, resolution, and price](docs/robotic-beehive/img/Screenshot%202023-11-16%20at%2023.55.38.png)
 
 
 - Size
@@ -52,8 +52,8 @@ When choosing the appropriate driver for the system, it must be done according t
 
 
 
-![](docs/robotic-beehive/img/Raspberry-Pi-Pinout-Random-Nerd-Tutorials.webp)
+![Raspberry Pi 4 Model B 40-pin GPIO pinout reference diagram](docs/robotic-beehive/img/Raspberry-Pi-Pinout-Random-Nerd-Tutorials.webp)
 
-![](docs/robotic-beehive/img/Screenshot%202023-12-29%20at%2016.59.55.png)
+![Python script using RPi.GPIO to step a motor clockwise and counterclockwise via direction and pulse pins](docs/robotic-beehive/img/Screenshot%202023-12-29%20at%2016.59.55.png)
 
-![](docs/robotic-beehive/img/FE0B4TLKF6TQ13E.webp)
+![Wiring schematic connecting a Raspberry Pi 3B GPIO header, 24 VDC power supply, 3.3 V converter, TB6600 driver, and stepper motor](docs/robotic-beehive/img/FE0B4TLKF6TQ13E.webp)

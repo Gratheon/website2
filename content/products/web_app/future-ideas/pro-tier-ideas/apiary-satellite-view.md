@@ -4,10 +4,10 @@ title: "🛰️ Apiary satellite view"
 
 See also [Pollination optimization with hive placement recommendation](pollination-optimization-with-hive-placement-recommendation.md)
 
-![](../../../../about/img/Screenshot%202023-11-02%20at%2012.09.17.png)
+![Satellite map of an orchard with three yellow circles marking hive placement zones](../../../../about/img/Screenshot%202023-11-02%20at%2012.09.17.png)
 [beehero.io](http://beehero.io) hive placement optimization
 
-![](../../../../about/img/stories-3.jpg.webp)
+![Color-coded satellite crop classification map distinguishing alfalfa, corn, soybeans, wheat, sunflower, and wheat barley fields](../../../../about/img/stories-3.jpg.webp)
 eosdata field classification
 
 ## References and potential data sources

@@ -33,16 +33,16 @@ Mõned ideed
 
 Rohkem [R**obotic Beehive**] jaoks (https://www.notion.so/Robotic-Beehive-fd9559a2950b44bc8291972299ced18e?pvs=21)
 
-![](docs/img/pro-1.jpg)
+![Sooja tooniga vahelduva mustriga puitliistudest paneelid klassikalise korpuse disaininäidisena](docs/img/pro-1.jpg)
 
-![](docs/img/Color-Evolution_All-Species-2.jpg)
+![Puidu ilmastikumõju värvimuutuse tabel 0% kuni 100% saare, männi, oksavaba männi, kuuse ja punase tamme jaoks](docs/img/Color-Evolution_All-Species-2.jpg)
 
 ## 3. Loodusest inspireeritud, jätkusuutlik
-![](docs/img/439319727_375865652105538_2137747319015441158_n.jpg)
+![Loodusest inspireeritud puidust kiiktool puitraami ja laotud okstega](docs/img/439319727_375865652105538_2137747319015441158_n.jpg)
 
 ## 4. Mänguline / Lego meeldib
 
-![](docs/img/Screenshot%202024-07-19%20at%2002.05.58.png)
+![Värvilistest LEGO klotsidest ehitatud mesitaru puidust alusel õues](docs/img/Screenshot%202024-07-19%20at%2002.05.58.png)
 
 <iframe width="100%" height="400" src="https://www.youtube.com/embed/BFh3cO8KrgY" title="Real Beehive Built From LEGO!" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

@@ -68,7 +68,7 @@ Regulatory compliance feature required for Google Play Store distribution. Imple
 - Click Delete Account to remove all of the data
 - Its not reversible, data will be removed
 
-![](../../../about/img/Screenshot%202024-06-02%20at%2014.13.40.png)
+![Danger Zone panel with Delete Account button and irreversibility warning](../../../about/img/Screenshot%202024-06-02%20at%2014.13.40.png)
 
 ---
 **Last Updated**: November 18, 2025

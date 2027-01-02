@@ -8,7 +8,7 @@ layout: products
 
 💡 Entrance Observer est un ensemble de caméras et d’appareils matériels qui analyse l’entrée de la ruche. Il enregistre un flux vidéo, exécute une analyse IA, puis envoie les métriques et vidéos à notre [application web](/fr/products/web_app/) pour la prévisualisation et les alertes.
 
-![](/products/entrance_observer/img/Screenshot%202025-10-22%20at%2020.43.55.png)
+![Schéma de face et de profil du Gratheon Entrance Observer v4.0 avec caméra au-dessus de l'entrée et boîtier de calcul à la base](/products/entrance_observer/img/Screenshot%202025-10-22%20at%2020.43.55.png)
 
 Consultez et installez notre [code open source **entrance-observer**](https://github.com/Gratheon/entrance-observer/).
 
@@ -53,11 +53,11 @@ Parmi les problèmes apicoles, ce produit aide particulièrement à détecter ou
 - Programmes de parrainage de ruches d’entreprise
 
 ### Historique des versions
-![](/about/img/436202645_10161734083722973_395574856169740131_n.jpg)
+![Prototype v4 d'Entrance Observer sur une ruche : boîtier de caméra noir orienté vers une planche d'envol blanche](/about/img/436202645_10161734083722973_395574856169740131_n.jpg)
 Prototype v4 en test terrain. La caméra dispose d’un boîtier de protection. Le cône de protection de la planche d’envol manque encore, car il nécessite un éclairage artificiel.
 
-![](/about/img/gatehousev3.jpg)
+![Prototype v3 d'Entrance Observer : caméra et boîtier de calcul vert au-dessus d'un cône de protection blanc sur la planche d'envol](/about/img/gatehousev3.jpg)
 Prototype v3. Ajout d’un cône de protection. L’idée est maintenant de séparer le bloc CPU/GPU et de le placer dans le toit de la ruche, d’avoir moins d’appareils à l’entrée, d’intégrer la caméra au cône et d’éloigner l’antenne Wi-Fi ainsi que l’alimentation des abeilles.
 
-![](/about/img/1000004899.jpg)
+![Prototype v1 d'Entrance Observer : caméra avec objectif montée sur le boîtier vert Jetson Orin Nano dans un cadre noir](/about/img/1000004899.jpg)
 Prototype v1. Caméra au centre sur monopode, Jetson Orin Nano au centre, câblage et antennes orientés vers le bas.

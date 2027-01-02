@@ -7,7 +7,7 @@ layout: products
 Als kostengünstigere Lösung für große Bienenstände möchten wir Funktionen des [robotischen Bienenstocks](/de/products/robotic_beehive/) wiederverwenden und mit der Fähigkeit kombinieren, sich im Bienenstand zu bewegen, um Beuten nach Bedarf oder nach Zeitplan zu kontrollieren.
 
 <div style={{width:300}}>
-![](/products/robotic_apiary/img/Screenshot%202025-02-14%20at%2018.27.24.png)
+![Minimalistisches Schema von drei Bienenstöcken auf einer fahrbaren Plattform für den robotischen Bienenstand](/products/robotic_apiary/img/Screenshot%202025-02-14%20at%2018.27.24.png)
 </div>
 
 `status`: [TRL 1](https://www.nasa.gov/directorates/somd/space-communications-navigation-program/technology-readiness-levels/)
@@ -33,7 +33,7 @@ Von allen imkerlichen Problemen unterstützt dieses Produkt besonders bei:
 ## Vision
 Wir wollen eine Weiterentwicklung des [robotischen Bienenstocks](/de/products/robotic_beehive/) nutzen, ihn aber **zwischen Beuten beweglich** machen. Das Design ist noch nicht festgelegt und die Architektur soll im Team entschieden werden.
 
-![](/about/img/18e526470a518ddea9ae6e8c8154434f.What-is-an-apiary-1024x675.webp)
+![Fünf bunte Holzbeuten in einer Reihe auf einem Gestell vor grünen Bäumen](/about/img/18e526470a518ddea9ae6e8c8154434f.What-is-an-apiary-1024x675.webp)
 
 Bienenstand: Traditionell stehen Beuten oft in einer Reihe. Quelle: [https://beeswiki.com/what-is-an-apiary/](https://beeswiki.com/what-is-an-apiary/)
 
@@ -53,7 +53,7 @@ Bienenstand: Traditionell stehen Beuten oft in einer Reihe. Quelle: [https://bee
 
 ## Mit dem Auto beweglich
 Beispiel dafür, was Imker heute selbst bauen:
-![](/products/robotic_apiary/img/468428721_1783934302344168_5103667842374827413_n.jpg)
+![Gelb-blaue Holzbeuten in einer Reihe auf einem gelben Doppelachsanhänger auf einer Waldlichtung](/products/robotic_apiary/img/468428721_1783934302344168_5103667842374827413_n.jpg)
 
-![](/products/robotic_apiary/img/468456177_1783934262344172_6683024661505151342_n.jpg)
+![Gelber Stahl-Imkereianhänger auf einer Wiese mit zwei Reihen hölzerner Bienenstöcke](/products/robotic_apiary/img/468456177_1783934262344172_6683024661505151342_n.jpg)
 Quelle: https://www.facebook.com/groups/1565659347190712/posts/2000328063723836

@@ -15,12 +15,12 @@
 - ФАНУК
 - [UFactory](https://www.ufactory.cc/cost-effective-cobot-robots/) ~ 5300 евро
 
-![](docs/robotic-beehive/img/Screenshot%202023-11-16%20at%2023.53.51.png)
+![Сравнительная таблица XYZ-порталов Igus, Fuyu FSK40 и Toseastars по ходу осей, двигателям, нагрузке и цене](docs/robotic-beehive/img/Screenshot%202023-11-16%20at%2023.53.51.png)
 
-![](docs/robotic-beehive/img/1730367851883.jpg)
+![Жёлтый гусеничный автономный инспекционный робот ExR-2 с камерой и сенсорным модулем на выставочном стенде](docs/robotic-beehive/img/1730367851883.jpg)
 
-![](docs/robotic-beehive/img/1730367833273.jpg)
+![Многозвенный шарнирный роботизированный манипулятор Hibot Float Arm на выставочном стенде](docs/robotic-beehive/img/1730367833273.jpg)
 
-![](docs/robotic-beehive/img/1730367850604.jpg)
+![Четырёхколёсная мобильная платформа Clearpath Robotics с роборукой Dobot Magician E6 на улице](docs/robotic-beehive/img/1730367850604.jpg)
 
-![](docs/robotic-beehive/img/1730367851650.jpg)
+![Зелёно-чёрный гусеничный инспекционный робот Taurob с сенсорной башней перед док-станцией](docs/robotic-beehive/img/1730367851650.jpg)

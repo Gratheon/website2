@@ -15,12 +15,12 @@ Die Hardware-Richtung wird in der englischen [Engineering-Dokumentation zum robo
 `status`: [TRL 2](https://www.nasa.gov/directorates/somd/space-communications-navigation-program/technology-readiness-levels/)
 
 <div style={{width:300}}>
-![](/products/robotic_beehive/img/Screenshot%202025-02-25%20at%2011.25.06.png)
+![Schematische Darstellung eines robotischen Bienenstocks mit zwei gelben vertikalen Hebeschienen am oberen Kasten](/products/robotic_beehive/img/Screenshot%202025-02-25%20at%2011.25.06.png)
 </div>
 
 ## Überblick
 
-![](/products/robotic_beehive/img/Screenshot%202025-02-25%20at%2021.42.01.png)
+![3D-Konzeptmodell eines robotischen Bienenstockrahmens mit vertikalen Hubspindeln um eine Beute](/products/robotic_beehive/img/Screenshot%202025-02-25%20at%2021.42.01.png)
 
 ### Problemfokus
 Von allen imkerlichen Problemen unterstützt dieses Produkt besonders bei:
@@ -40,7 +40,7 @@ Eine robotische Durchsichtsplattform wird mehr als 2000 EUR kosten. Ihr Hauptwer
 - Stadtimker
 - Corporate-Hive-Sponsorship-Programme
 
-![](/about/img/president.png)
+![Präsident Alar Karis mit einer Wabe und Bienenbesen neben einem Imker vor dem Schloss Kadriorg](/about/img/president.png)
 
 Präsident Alar Karis bei der Honigernte an den Beuten des Schlosses Kadriorg. ([Foto: Office of the President](https://news.err.ee/1609070024/gallery-president-alar-karis-harvesting-honey-in-front-of-kadriorg-palace#lg=1&slide=1)) Ein Beispiel für eine mögliche ergänzende Markenwirkung.
 

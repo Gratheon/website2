@@ -11,7 +11,7 @@ Der Live-Königinnenfinder hilft Imkern, Königinnen während der Durchsicht mit
 
 Öffnen Sie die Gratheon-App, richten Sie die Kamera auf eine Wabe, und der Detektor markiert königinnenähnliche Treffer während der Kontrolle mit einem Rahmen.
 
-![](/blog/img/live-queen-finder-mobile.jpg)
+![Mobile Ansicht des Gratheon Live-Königinnenfinders mit Live-Wabenbild und blauem Erkennungsrahmen queen 82%](/blog/img/live-queen-finder-mobile.jpg)
 
 ### 🎭 Nutzergeschichte
 
@@ -35,7 +35,7 @@ Der Live-Königinnenfinder hilft Imkern, Königinnen während der Durchsicht mit
 
 Direktlink: [app.gratheon.com/warehouse/queens/detect](https://app.gratheon.com/warehouse/queens/detect)
 
-![](/blog/img/live-queen-finder-detection.png)
+![Gratheon Queen-Finder-Weboberfläche mit blauem Erkennungsrahmen bei 85 % Konfidenz und Live-Ergebnissen](/blog/img/live-queen-finder-detection.png)
 
 ### 🔧 Technischer Überblick
 

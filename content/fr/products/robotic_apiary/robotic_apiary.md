@@ -7,7 +7,7 @@ layout: products
 Comme solution plus rentable pour les grands ruchers, nous voulons réutiliser les fonctionnalités de la [ruche robotisée](/fr/products/robotic_beehive/) et lui ajouter la capacité de se déplacer dans le rucher afin d’inspecter les ruches à la demande ou selon un planning.
 
 <div style={{width:300}}>
-![](/products/robotic_apiary/img/Screenshot%202025-02-14%20at%2018.27.24.png)
+![Schéma minimaliste de trois ruches posées sur une plateforme mobile sur roues](/products/robotic_apiary/img/Screenshot%202025-02-14%20at%2018.27.24.png)
 </div>
 
 `status`: [TRL 1](https://www.nasa.gov/directorates/somd/space-communications-navigation-program/technology-readiness-levels/)
@@ -34,7 +34,7 @@ Parmi les problèmes apicoles, ce produit aide particulièrement à traiter :
 
 Nous utiliserons une amélioration de la [ruche robotisée](/fr/products/robotic_beehive/) avec une capacité de déplacement **entre les ruches**. La conception n’est pas encore arrêtée et l’architecture reste à décider par l’équipe.
 
-![](/about/img/18e526470a518ddea9ae6e8c8154434f.What-is-an-apiary-1024x675.webp)
+![Cinq ruches en bois colorées alignées sur un support devant des arbres verts](/about/img/18e526470a518ddea9ae6e8c8154434f.What-is-an-apiary-1024x675.webp)
 
 Un rucher : traditionnellement, les ruches sont placées en ligne. Source : [https://beeswiki.com/what-is-an-apiary/](https://beeswiki.com/what-is-an-apiary/)
 
@@ -58,8 +58,8 @@ Un rucher : traditionnellement, les ruches sont placées en ligne. Source : [htt
 
 Exemples de solutions que les apiculteurs construisent déjà eux-mêmes :
 
-![](/products/robotic_apiary/img/468428721_1783934302344168_5103667842374827413_n.jpg)
+![Ruches en bois jaunes et bleues alignées sur une remorque jaune à double essieu dans une clairière boisée](/products/robotic_apiary/img/468428721_1783934302344168_5103667842374827413_n.jpg)
 
-![](/products/robotic_apiary/img/468456177_1783934262344172_6683024661505151342_n.jpg)
+![Remorque apicole en acier jaune garée sur l'herbe portant deux rangées de ruches en bois](/products/robotic_apiary/img/468456177_1783934262344172_6683024661505151342_n.jpg)
 
 Source : https://www.facebook.com/groups/1565659347190712/posts/2000328063723836

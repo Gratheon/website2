@@ -29,16 +29,16 @@
 
 Еще для [Р**оботический улей**](https://www.notion.so/Robotic-Beehive-fd9559a2950b44bc8291972299ced18e?pvs=21)
 
-![](docs/img/pro-1.jpg)
+![Деревянные реечные панели тёплого оттенка с чередующимся узором как пример классического дизайна корпуса](docs/img/pro-1.jpg)
 
-![](docs/img/Color-Evolution_All-Species-2.jpg)
+![Таблица изменения цвета древесины при выветривании от 0% до 100% для ясеня, сосны, безсучковой сосны, ели и красного дуба](docs/img/Color-Evolution_All-Species-2.jpg)
 
 ## 3. Вдохновленный природой, устойчивый
-![](docs/img/439319727_375865652105538_2137747319015441158_n.jpg)
+![Вдохновлённое природой деревянное кресло-качалка с каркасом из брусков и сложенных веток](docs/img/439319727_375865652105538_2137747319015441158_n.jpg)
 
 ## 4. Игривый / похожий на Лего
 
-![](docs/img/Screenshot%202024-07-19%20at%2002.05.58.png)
+![Разноцветный улей, собранный из кубиков LEGO, на деревянной подставке на улице](docs/img/Screenshot%202024-07-19%20at%2002.05.58.png)
 
 <iframe width="100%" height="400" src="https://www.youtube.com/embed/BFh3cO8KrgY" title="Real Beehive Built From LEGO!" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

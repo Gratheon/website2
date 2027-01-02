@@ -5,7 +5,7 @@ title: "Õhukvaliteedi andur"
 Õhukvaliteedi andur (TZT MQ135 MQ-135)
 https://www.aliexpress.com/item/1005005264725457.html?spm=a2g0o.order_list.order_list_main.95.768b1802ichOiR
 
-![](docs/img/Screenshot%202024-07-21%20at%2002.03.38.png)
+![MQ-135 õhukvaliteedi gaasianduri mooduli esi- ja tagakülg](docs/img/Screenshot%202024-07-21%20at%2002.03.38.png)
 
 Toote ülevaade:
 

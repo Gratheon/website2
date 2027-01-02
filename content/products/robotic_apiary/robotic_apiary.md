@@ -7,7 +7,7 @@ layout: products
 As a more cost-effective solution for large apiaries, we want to reuse [Robotic Beehive](../robotic_beehive/robotic_beehive.md)  functionality and equip it with ability to move around the apiary to inspect hives on-demand or on-schedule.
 
 <div style={{width:300}}>
-![](img/Screenshot%202025-02-14%20at%2018.27.24.png)
+![Minimalist diagram of three hives mounted on a wheeled robotic apiary platform](img/Screenshot%202025-02-14%20at%2018.27.24.png)
 </div>
 
 `status`: [TRL 1](https://www.nasa.gov/directorates/somd/space-communications-navigation-program/technology-readiness-levels/)
@@ -37,7 +37,7 @@ Out of all beekeeping issues, this product is helping with these:
 
 We’ll use an improvement over [Robotic Beehive](../robotic_beehive/robotic_beehive.md) but have it **movable between hives**. Design is not set yet and its up for the team to decide on the architecture
 
-![](../../about/img/18e526470a518ddea9ae6e8c8154434f.What-is-an-apiary-1024x675.webp)
+![Five colorful wooden beehives in a row on a stand in front of green trees](../../about/img/18e526470a518ddea9ae6e8c8154434f.What-is-an-apiary-1024x675.webp)
 
 Apiary - beehives traditionally are positioned in a line Source - [https://beeswiki.com/what-is-an-apiary/](https://beeswiki.com/what-is-an-apiary/)
 
@@ -60,6 +60,6 @@ Apiary - beehives traditionally are positioned in a line Source - [https://beesw
 ## Moveable with a car
 
 Example of what beekeepers currently build themselves:
-![](img/468428721_1783934302344168_5103667842374827413_n.jpg)
+![Yellow-and-blue wooden beehives lined up on a yellow dual-axle trailer in a wooded clearing](img/468428721_1783934302344168_5103667842374827413_n.jpg)
 
-![](img/468456177_1783934262344172_6683024661505151342_n.jpg)source - https://www.facebook.com/groups/1565659347190712/posts/2000328063723836
+![Yellow steel beekeeping trailer parked on grass carrying rows of wooden beehives](img/468456177_1783934262344172_6683024661505151342_n.jpg)source - https://www.facebook.com/groups/1565659347190712/posts/2000328063723836

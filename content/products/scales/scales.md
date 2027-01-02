@@ -133,7 +133,7 @@ Drag to orbit, point at a part to see what it does, and press *Explode* to open 
 ### Prototype photos
 
 <div class="photo-grid photo-grid--3" role="group" aria-label="Beehive scale prototype photos">
-![](../../about/img/20240726_000022.webp)
-![](img/20250119_131627.webp)
-![](img/0.jpg)
+![Testing a temperature sensor probe connected to an ESP32 board with readings in Serial Monitor](../../about/img/20240726_000022.webp)
+![ESP32 breakout board wired to a green backlit LCD1602 display showing Gratheon IoT Sensors](img/20250119_131627.webp)
+![Beehive scale prototype on a cutting mat: aluminum frame with four load cells wired to an ESP32](img/0.jpg)
 </div>

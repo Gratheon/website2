@@ -5,7 +5,7 @@ items: "4"
 ---
 https://www.aliexpress.com/item/1005006827930173.html
 [https://www.amazon.de/-/en/gp/product/B079FQNJJH/](__ETDOCS_URL_00006__)
-![](docs/img/612ornIvHHL._SL1000_.jpg)
+![Lati tüüpi alumiiniumist koormusandur juhtmetega rohelise HX711 võimendiplaadi ja tihvtpistikute kõrval](docs/img/612ornIvHHL._SL1000_.jpg)
 ### Juhtmed
 
 #### Single Load Cell Setup
@@ -203,7 +203,7 @@ GND → All HX711 GND pins
 
 
 
-![](docs/img/HX711.png)
+![Lati tüüpi alumiiniumist koormusandur ühendatud makettplaadil HX711 võimendimooduli ja Arduino Pro Miniga](docs/img/HX711.png)
 
 
 ## Omadused

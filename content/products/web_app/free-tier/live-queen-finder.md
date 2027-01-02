@@ -10,7 +10,7 @@ Live Queen Finder helps beekeepers spot queen bees during hive inspections using
 
 Open the Gratheon app, point the camera at a frame, and the detector draws a box around queen-like detections while you inspect.
 
-![](../../../about/blog/img/live-queen-finder-mobile.jpg)
+![Gratheon mobile Queen finder view with a live frame photo and a blue queen 82% detection box](../../../about/blog/img/live-queen-finder-mobile.jpg)
 
 ### 🎭 User Story
 
@@ -34,7 +34,7 @@ Open the Gratheon app, point the camera at a frame, and the detector draws a box
 
 Direct link: [app.gratheon.com/warehouse/queens/detect](https://app.gratheon.com/warehouse/queens/detect)
 
-![](../../../about/blog/img/live-queen-finder-detection.png)
+![Gratheon Queen finder web interface showing a blue detection box with 85% confidence and live results](../../../about/blog/img/live-queen-finder-detection.png)
 
 ### 🔧 Technical Overview
 

@@ -10,7 +10,7 @@ Reaalajas mesilasema leidja aitab mesinikel leida mesilasema taruinspektsiooni a
 
 Ava Gratheoni rakendus, suuna kaamera raamile ning detektor joonistab kasti võimalike mesilasemade ümber, samal ajal kui sa taru kontrollid.
 
-![](/blog/img/live-queen-finder-mobile.jpg)
+![Gratheoni mobiilirakenduse Queen finder vaade reaalajas raamipildi ja sinise queen 82% tuvastuskastiga](/blog/img/live-queen-finder-mobile.jpg)
 
 ### 🎭 Kasutajalugu
 
@@ -34,7 +34,7 @@ Ava Gratheoni rakendus, suuna kaamera raamile ning detektor joonistab kasti või
 
 Otselink: [app.gratheon.com/warehouse/queens/detect](https://app.gratheon.com/warehouse/queens/detect)
 
-![](/blog/img/live-queen-finder-detection.png)
+![Gratheon Queen finderi veebiliides sinise tuvastuskastiga 85% kindlusega ja reaalajas tulemustega](/blog/img/live-queen-finder-detection.png)
 
 ### 🔧 Tehniline ülevaade
 

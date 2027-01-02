@@ -8,7 +8,7 @@ hideNav: true
 
 https://www.aliexpress.com/item/1005006422498371.html?spm=a2g0o.order_list.order_list_main.65.768b1802ichOiR
 
-![](docs/img/Screenshot%202024-07-21%20at%2001.43.48.png)
+![30-контактная плата разработки ESP32 с USB Type-C и чипом CH340C рядом с платой-адаптером с винтовыми клеммами](docs/img/Screenshot%202024-07-21%20at%2001.43.48.png)
 
 Комплект может включать плату расширения ESP32 Breakout Board GPIO 1-to-2 и плату ESP32 CP2102 NodeMCU-32S Lua 30Pin с WiFi и Bluetooth.
 

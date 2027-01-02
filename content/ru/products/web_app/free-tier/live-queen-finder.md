@@ -10,7 +10,7 @@ Live Queen Finder помогает пчеловодам находить мат�
 
 Откройте приложение Gratheon, наведите камеру на рамку, и детектор будет рисовать рамку вокруг объектов, похожих на матку, пока вы проводите осмотр.
 
-![](/blog/img/live-queen-finder-mobile.jpg)
+![Мобильный интерфейс Queen finder в Gratheon с живым изображением рамки и синей рамкой детекции queen 82%](/blog/img/live-queen-finder-mobile.jpg)
 
 ### 🎭 Пользовательская история
 
@@ -34,7 +34,7 @@ Live Queen Finder помогает пчеловодам находить мат�
 
 Прямая ссылка: [app.gratheon.com/warehouse/queens/detect](https://app.gratheon.com/warehouse/queens/detect)
 
-![](/blog/img/live-queen-finder-detection.png)
+![Веб-интерфейс Gratheon Queen finder с синей рамкой детекции с уверенностью 85% и панелью живых результатов](/blog/img/live-queen-finder-detection.png)
 
 ### 🔧 Технический обзор
 
